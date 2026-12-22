@@ -1,0 +1,580 @@
+{
+ "detector": "detect.py",
+ "splits": [
+  "dev"
+ ],
+ "labels": {
+  "u0040": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no text taken from the response near the call",
+   "sites": [
+    {
+     "line": 1738,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0041": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0042": {
+   "label": "unknown",
+   "evidence": [
+    103
+   ],
+   "why": "stop_reason handed to the caller",
+   "sites": [
+    {
+     "line": 44,
+     "label": "unknown",
+     "evidence": [
+      103
+     ],
+     "why": "stop_reason handed to the caller"
+    }
+   ]
+  },
+  "u0043": {
+   "label": "handled",
+   "evidence": [
+    193,
+    196
+   ],
+   "why": "stop_reason branch before the text is returned",
+   "sites": [
+    {
+     "line": 167,
+     "label": "handled",
+     "evidence": [
+      193,
+      196
+     ],
+     "why": "stop_reason branch before the text is returned"
+    }
+   ]
+  },
+  "u0044": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    283
+   ],
+   "why": "text used with no stop_reason branch (via helper post() at line 445)",
+   "sites": [
+    {
+     "line": 278,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      283
+     ],
+     "why": "text used with no stop_reason branch (via helper post() at line 445)"
+    },
+    {
+     "line": 324,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      354
+     ],
+     "why": "text used with no stop_reason branch (via helper post() at line 445)"
+    },
+    {
+     "line": 450,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0045": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0046": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no text taken from the response near the call",
+   "sites": [
+    {
+     "line": 118,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0047": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0048": {
+   "label": "ignored_but_error",
+   "evidence": [
+    151,
+    162
+   ],
+   "why": "text strictly parsed, failure is an error",
+   "sites": [
+    {
+     "line": 144,
+     "label": "ignored_but_error",
+     "evidence": [
+      151,
+      162
+     ],
+     "why": "text strictly parsed, failure is an error"
+    }
+   ]
+  },
+  "u0049": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no text taken from the response near the call",
+   "sites": [
+    {
+     "line": 18,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0050": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    276
+   ],
+   "why": "text used with no stop_reason branch",
+   "sites": [
+    {
+     "line": 271,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 274,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      276
+     ],
+     "why": "text used with no stop_reason branch"
+    }
+   ]
+  },
+  "u0051": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0052": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    296
+   ],
+   "why": "text used with no stop_reason branch (file level)",
+   "sites": [
+    {
+     "line": 16,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      296
+     ],
+     "why": "text used with no stop_reason branch"
+    }
+   ]
+  },
+  "u0053": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    84,
+    90
+   ],
+   "why": "text returned before the refusal check",
+   "sites": [
+    {
+     "line": 13,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 52,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      84,
+      90
+     ],
+     "why": "text returned before the refusal check"
+    }
+   ]
+  },
+  "u0054": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0055": {
+   "label": "handled",
+   "evidence": [
+    323,
+    327
+   ],
+   "why": "stop_reason branch before the text is returned",
+   "sites": [
+    {
+     "line": 55,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 314,
+     "label": "handled",
+     "evidence": [
+      323,
+      327
+     ],
+     "why": "stop_reason branch before the text is returned"
+    }
+   ]
+  },
+  "u0056": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    461
+   ],
+   "why": "text used with no stop_reason branch",
+   "sites": [
+    {
+     "line": 334,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      461
+     ],
+     "why": "text used with no stop_reason branch"
+    }
+   ]
+  },
+  "u0057": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    82
+   ],
+   "why": "text used with no stop_reason branch",
+   "sites": [
+    {
+     "line": 76,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      82
+     ],
+     "why": "text used with no stop_reason branch"
+    }
+   ]
+  },
+  "u0058": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no text taken from the response near the call",
+   "sites": [
+    {
+     "line": 49,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 57,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 65,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 73,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 81,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 89,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 97,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 105,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 113,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 121,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0059": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0060": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    115
+   ],
+   "why": "text used with no stop_reason branch",
+   "sites": [
+    {
+     "line": 36,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      115
+     ],
+     "why": "text used with no stop_reason branch"
+    }
+   ]
+  },
+  "u0061": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0062": {
+   "label": "ignored_text_accepted",
+   "evidence": [
+    601
+   ],
+   "why": "text used with no stop_reason branch",
+   "sites": [
+    {
+     "line": 442,
+     "label": "ignored_text_accepted",
+     "evidence": [
+      601
+     ],
+     "why": "text used with no stop_reason branch"
+    },
+    {
+     "line": 1014,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0063": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "emits Messages API responses or serves HTTP itself (mock, gateway or translator)",
+   "sites": []
+  },
+  "u0064": {
+   "label": "unknown",
+   "evidence": [
+    126
+   ],
+   "why": "serves /v1/messages itself (proxy or gateway)",
+   "sites": []
+  },
+  "u0065": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0066": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0067": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0068": {
+   "label": "handled",
+   "evidence": [
+    396,
+    398
+   ],
+   "why": "stop_reason branch before the text is returned",
+   "sites": [
+    {
+     "line": 383,
+     "label": "handled",
+     "evidence": [
+      396,
+      398
+     ],
+     "why": "stop_reason branch before the text is returned"
+    }
+   ]
+  },
+  "u0069": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0070": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "emits Messages API responses or serves HTTP itself (mock, gateway or translator)",
+   "sites": []
+  },
+  "u0071": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0072": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0073": {
+   "label": "handled",
+   "evidence": [
+    785,
+    792
+   ],
+   "why": "stop_reason branch before the text is returned",
+   "sites": [
+    {
+     "line": 760,
+     "label": "handled",
+     "evidence": [
+      785,
+      792
+     ],
+     "why": "stop_reason branch before the text is returned"
+    }
+   ]
+  },
+  "u0074": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0075": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no text taken from the response near the call",
+   "sites": [
+    {
+     "line": 133,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    },
+    {
+     "line": 157,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0076": {
+   "label": "unknown",
+   "evidence": [
+    332
+   ],
+   "why": "stop_reason handed to the caller",
+   "sites": [
+    {
+     "line": 272,
+     "label": "unknown",
+     "evidence": [
+      332
+     ],
+     "why": "stop_reason handed to the caller"
+    }
+   ]
+  },
+  "u0077": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no Messages API call in code",
+   "sites": []
+  },
+  "u0078": {
+   "label": "unknown",
+   "evidence": [],
+   "why": "no text taken from the response near the call",
+   "sites": [
+    {
+     "line": 51,
+     "label": "unknown",
+     "evidence": [],
+     "why": "no text taken from the response near the call"
+    }
+   ]
+  },
+  "u0079": {
+   "label": "handled",
+   "evidence": [
+    592,
+    475
+   ],
+   "why": "stop_reason branch elsewhere in the file",
+   "sites": [
+    {
+     "line": 294,
+     "label": "handled",
+     "evidence": [
+      592,
+      475
+     ],
+     "why": "stop_reason branch elsewhere in the file"
+    }
+   ]
+  }
+ }
+}

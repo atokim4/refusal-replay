@@ -1,0 +1,20 @@
+units 40  exact agreement 31/40
+ref \ det                    handled  ignored_te  ignored_bu     unknown
+handled                            7           1           0           0
+ignored_text_accepted              0           8           0           5
+ignored_but_error                  0           0           1           1
+unknown                            1           1           0          15
+handled                  precision 7/8  recall 7/8
+ignored_text_accepted    precision 8/10  recall 8/13
+ignored_but_error        precision 1/1  recall 1/2
+unknown                  precision 15/21  recall 15/17
+decidable by both: 17; ignored-vs-handled agreement 16/17
+u0081 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0083 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0088 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0095 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0101 ref unknown | det ignored_text_accepted [55] streamed text with no stop_reason branch
+u0106 ref ignored_but_error | det unknown [355] serves /v1/messages itself (proxy or gateway)
+u0109 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0111 ref handled | det ignored_text_accepted [168] text used with no stop_reason branch
+u0113 ref unknown | det handled [2006, 1643] stop_reason branch elsewhere in the file

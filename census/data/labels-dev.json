@@ -1,0 +1,166 @@
+{
+ "labeller": "run-2 main agent (dev split, used for detector development)",
+ "protocol": "PROTOCOL.md 2026-12-22",
+ "labels": {
+  "u0040": {
+   "label": "unknown",
+   "evidence": "docs/dashboard page text; ids in prose"
+  },
+  "u0041": {
+   "label": "unknown",
+   "evidence": "streaming adapter: SSE events converted into ChatCompletionMessage stream by other code (l.69)"
+  },
+  "u0042": {
+   "label": "unknown",
+   "evidence": "adapter returns finish_reason=stop_reason to caller (l.103,109)"
+  },
+  "u0043": {
+   "label": "handled",
+   "evidence": "stop_reason !== \"end_turn\" -> error l.193 before text l.196"
+  },
+  "u0044": {
+   "label": "ignored_text_accepted",
+   "evidence": "complete(): text joined and returned l.279-289; only max_tokens checked on structured path l.335"
+  },
+  "u0045": {
+   "label": "unknown",
+   "evidence": "model catalogue generator, no Messages call"
+  },
+  "u0046": {
+   "label": "unknown",
+   "evidence": "Bedrock request preparation/signing only"
+  },
+  "u0047": {
+   "label": "unknown",
+   "evidence": "client for PageIndex own API; claude id in docstring example"
+  },
+  "u0048": {
+   "label": "ignored_but_error",
+   "evidence": "text l.151 strictly json.loads l.163, exception -> logged, batch skipped"
+  },
+  "u0049": {
+   "label": "unknown",
+   "evidence": "raw response handed to composio.provider.handle_tool_calls l.28"
+  },
+  "u0050": {
+   "label": "ignored_text_accepted",
+   "evidence": "stop_reason allowlist only logs warning l.302-305; answer returned l.308"
+  },
+  "u0051": {
+   "label": "unknown",
+   "evidence": "proxy relay (shunt), forwards upstream body"
+  },
+  "u0052": {
+   "label": "ignored_text_accepted",
+   "evidence": "text accumulated l.296, returned l.308, no stop_reason check"
+  },
+  "u0053": {
+   "label": "ignored_text_accepted",
+   "evidence": "first non-empty text returned l.84 before refusal check l.90 (partway refusal returns cut-off text)"
+  },
+  "u0054": {
+   "label": "unknown",
+   "evidence": "provider/model list constants"
+  },
+  "u0055": {
+   "label": "handled",
+   "evidence": "stop_reason == \"refusal\" l.323 before text l.326"
+  },
+  "u0056": {
+   "label": "ignored_text_accepted",
+   "evidence": "Claude chat(): text blocks collected and returned (~l.457), no stop_reason"
+  },
+  "u0057": {
+   "label": "ignored_text_accepted",
+   "evidence": "text joined and returned l.82"
+  },
+  "u0058": {
+   "label": "unknown",
+   "evidence": "endpoint config"
+  },
+  "u0059": {
+   "label": "unknown",
+   "evidence": "gateway request prep"
+  },
+  "u0060": {
+   "label": "ignored_but_error",
+   "evidence": "_call returns text l.123 (max_tokens only l.111); both consumers strictly json.loads, failure -> fail closed l.148/244-248"
+  },
+  "u0061": {
+   "label": "unknown",
+   "evidence": "interceptor reassembles SSE for logging/viewer (l.191,276), no answer use"
+  },
+  "u0062": {
+   "label": "ignored_text_accepted",
+   "evidence": "endpoint test: content[0].text l.600-603 reported as success message l.636-639, no stop_reason"
+  },
+  "u0063": {
+   "label": "unknown",
+   "evidence": "acceptance script; reply parsing lives in another module (parseAnthropicReply import l.12)"
+  },
+  "u0064": {
+   "label": "unknown",
+   "evidence": "Claude Code session (Agent SDK result), not a Messages call"
+  },
+  "u0065": {
+   "label": "unknown",
+   "evidence": "observability normaliser forwards finish=stop_reason in Turn l.171"
+  },
+  "u0066": {
+   "label": "unknown",
+   "evidence": "model id mapping only"
+  },
+  "u0067": {
+   "label": "unknown",
+   "evidence": "model preference storage, no call"
+  },
+  "u0068": {
+   "label": "handled",
+   "evidence": "stop_reason == \"refusal\" l.396 before text l.398"
+  },
+  "u0069": {
+   "label": "unknown",
+   "evidence": "gateway adapter, events forwarded to sink"
+  },
+  "u0070": {
+   "label": "unknown",
+   "evidence": "mock Anthropic server for a dev model check"
+  },
+  "u0071": {
+   "label": "unknown",
+   "evidence": "model catalogue (Kotlin)"
+  },
+  "u0072": {
+   "label": "unknown",
+   "evidence": "gateway request translation"
+  },
+  "u0073": {
+   "label": "handled",
+   "evidence": "refusal l.785 + allowlist l.790 before text l.792"
+  },
+  "u0074": {
+   "label": "unknown",
+   "evidence": "model constants"
+  },
+  "u0075": {
+   "label": "unknown",
+   "evidence": "adapter returns finish_reason=stop_reason l.102"
+  },
+  "u0076": {
+   "label": "unknown",
+   "evidence": "output returned with stopReason forwarded to caller l.332,911"
+  },
+  "u0077": {
+   "label": "unknown",
+   "evidence": "Claude Agent SDK options, no Messages call"
+  },
+  "u0078": {
+   "label": "unknown",
+   "evidence": "gateway config"
+  },
+  "u0079": {
+   "label": "handled",
+   "evidence": "streaming: message_delta StopReasonRefusal -> w.Incomplete(content_filter) l.494-495,592"
+  }
+ }
+}

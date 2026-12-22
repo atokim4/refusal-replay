@@ -1,0 +1,11 @@
+units 40  exact agreement 36/40
+ref \ det                    handled  ignored_te  ignored_bu     unknown
+handled                            6           0           0           0
+ignored_text_accepted              0          11           1           2
+ignored_but_error                  0           0           0           1
+unknown                            0           0           0          19
+handled                  precision 6/6  recall 6/6
+ignored_text_accepted    precision 11/11  recall 11/14
+ignored_but_error        precision 0/1  recall 0/1
+unknown                  precision 19/22  recall 19/19
+decidable by both: 18; ignored-vs-handled agreement 18/18

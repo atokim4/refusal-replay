@@ -1,0 +1,24 @@
+units 40  exact agreement 27/40
+ref \ det                    handled  ignored_te  ignored_bu     unknown
+handled                            1           1           0           4
+ignored_text_accepted              0           8           1           5
+ignored_but_error                  0           0           0           1
+unknown                            0           1           0          18
+handled                  precision 1/1  recall 1/6
+ignored_text_accepted    precision 8/10  recall 8/14
+ignored_but_error        precision 0/1  recall 0/1
+unknown                  precision 18/28  recall 18/19
+decidable by both: 11; ignored-vs-handled agreement 10/11
+u0003 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0006 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0011 ref ignored_text_accepted | det unknown [4976] stop_reason handed to the caller
+u0017 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0023 ref handled | det ignored_text_accepted [312] text used with no stop_reason branch
+u0026 ref unknown | det ignored_text_accepted [428] text used with no stop_reason branch
+u0027 ref ignored_text_accepted | det unknown [] no text taken from the response near the call
+u0030 ref handled | det unknown [] no text taken from the response near the call
+u0031 ref ignored_text_accepted | det ignored_but_error [281, 282] text strictly parsed, failure is an error
+u0035 ref ignored_but_error | det unknown [] no text taken from the response near the call
+u0036 ref handled | det unknown [] no Messages API call in code
+u0037 ref handled | det unknown [] no text taken from the response near the call
+u0039 ref handled | det unknown [] no text taken from the response near the call

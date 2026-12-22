@@ -1,0 +1,6174 @@
+{
+ "seed": "claude-refusal-census-2026-12-22",
+ "source": "data/discover-20261222.json",
+ "excluded_repos": [
+  "github.com/anthropics/anthropic-sdk-go",
+  "github.com/anthropics/anthropic-sdk-typescript",
+  "github.com/anthropics/claude-cookbooks",
+  "github.com/anthropics/claude-plugins-official",
+  "github.com/anthropics/claude-quickstarts",
+  "github.com/anthropics/cwc-workshops"
+ ],
+ "units": [
+  {
+   "repo": "github.com/promptfoo/promptfoo",
+   "path": "src/providers/anthropic/claudeCodeAuth.ts",
+   "commit": "f248b59b641d350a86b1776a40d4e01a9b8ec395",
+   "stars": 28700,
+   "lastCommit": "2026-12-22T11:04:38.563623Z",
+   "files_in_repo": 1,
+   "id": "u0000",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/provos/ironcurtain",
+   "path": "src/config/model-provider.ts",
+   "commit": "abf2b44c2e1b6138ede2d0b46337c684258088d0",
+   "stars": 690,
+   "lastCommit": "2026-12-22T05:36:27.001308Z",
+   "files_in_repo": 1,
+   "id": "u0001",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/huanfeng/WindInput",
+   "path": "scripts/comment_dicts/ai_fill.py",
+   "commit": "4a540f52f92b6d571e44cb7f2e1ed269fad05143",
+   "stars": 2018,
+   "lastCommit": "2026-12-22T11:05:07.515052Z",
+   "files_in_repo": 1,
+   "id": "u0002",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/fschutt/azul",
+   "path": "doc/src/gene2e.rs",
+   "commit": "8f130ff6e687709593e27d8dec48707c5337f282",
+   "stars": 6145,
+   "lastCommit": "2026-12-22T11:05:23.432334Z",
+   "files_in_repo": 1,
+   "id": "u0003",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/zeroclaw-labs/zeroclaw",
+   "path": "crates/zeroclaw-runtime/src/daemon/mod.rs",
+   "commit": "2bc66b03037b0b62c83ab7d59c912461983941fa",
+   "stars": 33868,
+   "lastCommit": "2026-12-22T11:05:20.723351Z",
+   "files_in_repo": 5,
+   "id": "u0004",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/bojieli/ai-agent-book",
+   "path": "chapter5/coding-agent/agent.py",
+   "commit": "2531d2b58129fb6d625ddcb6f924e068b8fcd076",
+   "stars": 61892,
+   "lastCommit": "2026-12-22T08:02:02.81209Z",
+   "files_in_repo": 1,
+   "id": "u0005",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/todoist/todoist-mcp",
+   "path": "scripts/eval-instructions.ts",
+   "commit": "ba262902613daae6fa217ffe26ea419fd719cd04",
+   "stars": 570,
+   "lastCommit": "2026-12-22T10:30:12.459106Z",
+   "files_in_repo": 1,
+   "id": "u0006",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/teamchong/pxpipe",
+   "path": "eval/patch-probe/count-tokens-sweep.mjs",
+   "commit": "c47b415e8ce19b6b777c375112a6ccd3e5204700",
+   "stars": 8087,
+   "lastCommit": "2026-12-22T09:21:36.229136Z",
+   "files_in_repo": 6,
+   "id": "u0007",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/GUYI-AI/gugu",
+   "path": "packages/session-plugins/src/agents/impl/claude/index.ts",
+   "commit": "f35956f2c462794e1d7e3d11067e24ef294a4f27",
+   "stars": 522,
+   "lastCommit": "2026-12-22T10:43:35.666346Z",
+   "files_in_repo": 2,
+   "id": "u0008",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/Abraxas-365/langchain-rust",
+   "path": "src/llm/claude/client.rs",
+   "commit": "67b8725adc213e5dda19c4c9f5d7f85810ed7cde",
+   "stars": 1386,
+   "lastCommit": "2026-12-22T10:12:14.15974Z",
+   "files_in_repo": 1,
+   "id": "u0009",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/qwersyk/Newelle",
+   "path": "src/handlers/llm/claude_handler.py",
+   "commit": "6223b3e2b1c14d1ff53efe9d90dcc6d85adc2818",
+   "stars": 1519,
+   "lastCommit": "2026-12-22T05:31:23.269464Z",
+   "files_in_repo": 1,
+   "id": "u0010",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/Skyvern-AI/skyvern",
+   "path": "skyvern/forge/sdk/api/llm/api_handler_factory.py",
+   "commit": "ecd8511407bd08f4e069616c6bf82d192a6bbe9d",
+   "stars": 23733,
+   "lastCommit": "2026-12-22T11:04:09.403798Z",
+   "files_in_repo": 2,
+   "id": "u0011",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/openbot-hub/openbot",
+   "path": "scripts/workspace-symlink-roots-e2e.ts",
+   "commit": "a0d1f3ccb933bb4978b5f4319808daa64b56cfdf",
+   "stars": 18623,
+   "lastCommit": "2026-12-22T11:06:12.349675Z",
+   "files_in_repo": 2,
+   "id": "u0012",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/sherwinvishesh/Intelligent-Model-Router",
+   "path": "python/src/intelligent_model_router/proxy/server.py",
+   "commit": "8ed593b1e71ee126e575ea1c5d1841eda2f6412b",
+   "stars": 1111,
+   "lastCommit": "2026-12-22T05:29:13.188326Z",
+   "files_in_repo": 2,
+   "id": "u0013",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/ahmedkhaleel2004/gitdiagram",
+   "path": "experiments/video-hillclimb/judge.ts",
+   "commit": "02342694bdff3e6f140536a0671cc73a03e5085c",
+   "stars": 20444,
+   "lastCommit": "2026-12-22T09:55:02.550201Z",
+   "files_in_repo": 10,
+   "id": "u0014",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/AAswordman/Operit2",
+   "path": "core/crates/runtime/application/src/data/preferences/ModelConfigManager.rs",
+   "commit": "d0b6abfcd38816b7fb448c7a1a34455f3de77545",
+   "stars": 1145,
+   "lastCommit": "2026-12-22T10:56:05.050072Z",
+   "files_in_repo": 2,
+   "id": "u0015",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/yetone/magpie",
+   "path": "internal/provider/presets.go",
+   "commit": "c1505b75915454eaec64f58b34c08545516709d0",
+   "stars": 51048,
+   "lastCommit": "2026-12-22T11:03:47.359665Z",
+   "files_in_repo": 7,
+   "id": "u0016",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/dyxang/Fantasy-Map-Generator-Chinese",
+   "path": "src/controllers/ai-generator.ts",
+   "commit": "6f36826e57efd2232c9efb1f4f406bd225e032e3",
+   "stars": 176,
+   "lastCommit": "2026-12-22T10:36:16.556775Z",
+   "files_in_repo": 2,
+   "id": "u0017",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/bkaankose/Wino-Mail",
+   "path": "scripts/localization/translate_resources.py",
+   "commit": "c67fe937a6bcb2616c8cd51a6cac604e606755f1",
+   "stars": 1735,
+   "lastCommit": "2026-12-22T10:54:10.719043Z",
+   "files_in_repo": 1,
+   "id": "u0018",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/experientiallabs/experiential",
+   "path": "agent/src/gateway/models.ts",
+   "commit": "427402b3aac8886fbd02aeabc0960ec2e5f646f5",
+   "stars": 25280,
+   "lastCommit": "2026-12-22T11:02:02.273456Z",
+   "files_in_repo": 1,
+   "id": "u0019",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/gitkraken/vscode-gitlens",
+   "path": "packages/plus/ai/src/providers/anthropicProvider.ts",
+   "commit": "9860108cccaebea1b34d896f0ce7ee50132c9df3",
+   "stars": 9995,
+   "lastCommit": "2026-12-22T10:44:30.845182Z",
+   "files_in_repo": 1,
+   "id": "u0020",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/Continuum-AI-Corp/OrcaReplay",
+   "path": "packages/proxy/src/server.ts",
+   "commit": "a9178ca26af95cfd3231b8eb2da4ae11dbbd0a84",
+   "stars": 1244,
+   "lastCommit": "2026-12-22T05:56:32.23017Z",
+   "files_in_repo": 2,
+   "id": "u0021",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/zilliztech/memsearch",
+   "path": "src/memsearch/compact.py",
+   "commit": "125f4a4f6fc00b850d441efec37b070fe7ec6a8c",
+   "stars": 3096,
+   "lastCommit": "2026-12-22T06:40:51.79042Z",
+   "files_in_repo": 2,
+   "id": "u0022",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/slothflowlabs/duckle",
+   "path": "crates/duckle-mcp/src/llm.rs",
+   "commit": "6ebfa4a6df93207a5f8535fbacf8ddedc080763e",
+   "stars": 1624,
+   "lastCommit": "2026-12-22T09:01:20.2354Z",
+   "files_in_repo": 1,
+   "id": "u0023",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/cobusgreyling/loop-engineering",
+   "path": "tools/loop-init/dist/cli.js",
+   "commit": "90b78bd14f15b38733aa68542ee68f306e4735b0",
+   "stars": 11953,
+   "lastCommit": "2026-12-22T10:29:54.95705Z",
+   "files_in_repo": 2,
+   "id": "u0024",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/prime-radiant-inc/evener",
+   "path": "llm/providers/chatcompletions/models.go",
+   "commit": "5e57c3b0ffc667f5787a95774d5948de0a46cb91",
+   "stars": 251,
+   "lastCommit": "2026-12-22T10:57:55.556316Z",
+   "files_in_repo": 1,
+   "id": "u0025",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/thunderbird/thunderbolt",
+   "path": "e2e/fake-provider.ts",
+   "commit": "0ce81bde7c1d97aef02d1e1dae592b8372e41449",
+   "stars": 4842,
+   "lastCommit": "2026-12-22T08:52:37.670828Z",
+   "files_in_repo": 2,
+   "id": "u0026",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/alexsergivan/kwant",
+   "path": "src/documents/reader.rs",
+   "commit": "b774840d48d5225266a0216070e703306b0dc5af",
+   "stars": 735,
+   "lastCommit": "2026-12-22T11:01:23.136475Z",
+   "files_in_repo": 2,
+   "id": "u0027",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/langchain-ai/langchainjs",
+   "path": "libs/providers/langchain-anthropic/src/utils/prompts.ts",
+   "commit": "7a9f61a5f8d72985fd65065f44668db844d2036b",
+   "stars": 18404,
+   "lastCommit": "2026-12-22T11:03:44.884178Z",
+   "files_in_repo": 2,
+   "id": "u0028",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/Arize-ai/phoenix",
+   "path": "src/phoenix/server/api/helpers/chat_clients.py",
+   "commit": "ab69d292440ad398423ad401d337291a1364b191",
+   "stars": 12754,
+   "lastCommit": "2026-12-22T11:06:11.975097Z",
+   "files_in_repo": 2,
+   "id": "u0029",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/kovidgoyal/calibre",
+   "path": "src/calibre/ai/anthropic/backend.py",
+   "commit": "14abc947722c3db67e4fdac52105e09c3ccc9c79",
+   "stars": 26816,
+   "lastCommit": "2026-12-22T10:44:32.310473Z",
+   "files_in_repo": 1,
+   "id": "u0030",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/SirAllap/agentglass",
+   "path": "server/src/walkthrough.ts",
+   "commit": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+   "stars": 351,
+   "lastCommit": "2026-12-22T06:45:09.52184Z",
+   "files_in_repo": 1,
+   "id": "u0031",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/mnfst/llm-gateway",
+   "path": "packages/backend/src/routing/bedrock-runtime-capabilities.ts",
+   "commit": "2149d18584bcf41984fd642526fb323f655baf4b",
+   "stars": 7718,
+   "lastCommit": "2026-12-22T11:01:48.209159Z",
+   "files_in_repo": 1,
+   "id": "u0032",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/BigPizzaV3/CodexPlusPlus",
+   "path": "crates/codex-plus-core/src/gateway/subscriptions/factory.rs",
+   "commit": "fab1464f09a8e063b306b3b66c947165464b3c58",
+   "stars": 33865,
+   "lastCommit": "2026-12-22T11:06:12.628472Z",
+   "files_in_repo": 5,
+   "id": "u0033",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/simstudioai/sim",
+   "path": "apps/sim/providers/kie/transport.ts",
+   "commit": "ac82d02a4d70ffd23215d114d0b4cb8bd83067db",
+   "stars": 30339,
+   "lastCommit": "2026-12-22T10:48:38.667111Z",
+   "files_in_repo": 1,
+   "id": "u0034",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/sarthakguptadev/AppuBot",
+   "path": "apps/desktop/src/main/core/services/heyAppu/decider/anthropicKey.ts",
+   "commit": "fbf8c4528884411279b04430c43a6fe9aa654761",
+   "stars": 175,
+   "lastCommit": "2026-12-22T10:57:51.903836Z",
+   "files_in_repo": 3,
+   "id": "u0035",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/stride3d/stride",
+   "path": ".github/triage/triage.cs",
+   "commit": "ceaa17156bb282c4e3fd73d2330ec1f5f56b4ea1",
+   "stars": 8022,
+   "lastCommit": "2026-12-22T09:51:42.96802Z",
+   "files_in_repo": 1,
+   "id": "u0036",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/google/langfun",
+   "path": "langfun/core/llms/anthropic.py",
+   "commit": "dd3778dc5997d7b9445dd0ccd1468b306605e14b",
+   "stars": 922,
+   "lastCommit": "2026-12-22T06:28:36.386335Z",
+   "files_in_repo": 1,
+   "id": "u0037",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/agentes-chat/agentes-chat",
+   "path": "packages/engine/eval/browser/ab.ts",
+   "commit": "1fca8b3950a2885da47ece3d00ced7c02d3fb4fb",
+   "stars": 2428,
+   "lastCommit": "2026-12-22T11:04:09.14875Z",
+   "files_in_repo": 7,
+   "id": "u0038",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/rudra496/StealthHumanizer",
+   "path": "lib/providers.ts",
+   "commit": "b33c60dbe0cd344030173066caaf9317b667e2df",
+   "stars": 274,
+   "lastCommit": "2026-12-22T09:07:00.89769Z",
+   "files_in_repo": 1,
+   "id": "u0039",
+   "split": "heldout"
+  },
+  {
+   "repo": "github.com/Lore-Hex/quill-router",
+   "path": "src/trusted_router/dashboard.py",
+   "commit": "e3b417cf8aeb23c981be6e05cdbb8454cc519215",
+   "stars": 868,
+   "lastCommit": "2026-12-22T11:04:21.495227Z",
+   "files_in_repo": 2,
+   "id": "u0040",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/tailcallhq/forgecode",
+   "path": "crates/forge_repo/src/provider/anthropic.rs",
+   "commit": "a22b49288856d5b3f3ca57e8532683d54a662c8c",
+   "stars": 7640,
+   "lastCommit": "2026-12-22T09:25:13.421244Z",
+   "files_in_repo": 1,
+   "id": "u0041",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/PKU-YuanGroup/OpenAI4S",
+   "path": "openai4s/llm/providers/anthropic.py",
+   "commit": "f8fccbc55c8b8dd9b89512092e3e770467d4aec2",
+   "stars": 685,
+   "lastCommit": "2026-12-22T10:07:18.040787Z",
+   "files_in_repo": 1,
+   "id": "u0042",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/Agenta-AI/agenta",
+   "path": "web/packages/agenta-i18n/scripts/translate.ts",
+   "commit": "5fdadf446b7f917d5ab4e593e9404f8d9ff283d8",
+   "stars": 5008,
+   "lastCommit": "2026-12-22T10:15:18.538416Z",
+   "files_in_repo": 1,
+   "id": "u0043",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/akitaonrails/ai-memory",
+   "path": "crates/ai-memory-llm/src/anthropic.rs",
+   "commit": "3881af296e097ef1541798921aae38484b89137a",
+   "stars": 17227,
+   "lastCommit": "2026-12-22T09:57:14.570108Z",
+   "files_in_repo": 2,
+   "id": "u0044",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/open-gsd/gsd-pi",
+   "path": "packages/pi-ai/scripts/generate-models.ts",
+   "commit": "86c1c3b90752b1143353324b86bfcbe96ce24653",
+   "stars": 1445,
+   "lastCommit": "2026-12-22T09:34:33.413146Z",
+   "files_in_repo": 2,
+   "id": "u0045",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/mistralai/mistral-vibe",
+   "path": "harness/runtimes/python/python/mistralai_vibe_local_harness/vibe/adapters/generic/_bedrock.py",
+   "commit": "c3b1461b22133d2b6154b2ad0c54ca74c6c6320b",
+   "stars": 5704,
+   "lastCommit": "2026-12-22T09:30:30.935401Z",
+   "files_in_repo": 1,
+   "id": "u0046",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/VectifyAI/PageIndex",
+   "path": "pageindex/client.py",
+   "commit": "75804be856f44098d955f677d2b6ac83e8a5a4dd",
+   "stars": 41412,
+   "lastCommit": "2026-12-22T10:12:13.629353Z",
+   "files_in_repo": 1,
+   "id": "u0047",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/fabio-rovai/open-ontologies",
+   "path": "benchmark/oaei/run_oaei_llm_benchmark.py",
+   "commit": "b4cf85499f18f64f35c6e3e7a065b7a9c0bc46c3",
+   "stars": 3466,
+   "lastCommit": "2026-12-22T10:09:07.932862Z",
+   "files_in_repo": 3,
+   "id": "u0048",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/ComposioHQ/composio",
+   "path": "python/providers/anthropic/anthropic_demo.py",
+   "commit": "6f333e3d67e715e1a7d30db18c7d914a78818aa8",
+   "stars": 31703,
+   "lastCommit": "2026-12-22T10:09:36.843452Z",
+   "files_in_repo": 2,
+   "id": "u0049",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/open-compass/VLMEvalKit",
+   "path": "vlmeval/api/claude_sdk.py",
+   "commit": "3af744d122d4fff02dbd3edd663b34ca78957e7a",
+   "stars": 4523,
+   "lastCommit": "2026-12-22T10:18:54.957738Z",
+   "files_in_repo": 1,
+   "id": "u0050",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/pleaseai/shunt",
+   "path": "src/adapters/anthropic/mod.rs",
+   "commit": "d2ddc71cae770fc6101a7695c57a7d13bf8d1d65",
+   "stars": 277,
+   "lastCommit": "2026-12-22T08:58:04.929817Z",
+   "files_in_repo": 2,
+   "id": "u0051",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/get-bb/bb",
+   "path": "plugins/bb-harness/src/web-search.ts",
+   "commit": "feac1ee3f2bd688486932c96b30e91faefe5bd5f",
+   "stars": 6966,
+   "lastCommit": "2026-12-22T08:10:56.895572Z",
+   "files_in_repo": 1,
+   "id": "u0052",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/allisonhere/tidemail",
+   "path": "internal/ai/claude.go",
+   "commit": "7c2a92bf56dace7b0cfe2216ad92026bec9c3604",
+   "stars": 324,
+   "lastCommit": "2026-12-22T07:49:50.950873Z",
+   "files_in_repo": 1,
+   "id": "u0053",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/openkursar/hello-halo",
+   "path": "src/shared/constants/providers.ts",
+   "commit": "7214f228993282bc2b28910346302280d5fd0ca9",
+   "stars": 1958,
+   "lastCommit": "2026-12-22T10:53:56.344309Z",
+   "files_in_repo": 1,
+   "id": "u0054",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/ROCm/FastFlowLM",
+   "path": ".github/script/ci/auto_label.py",
+   "commit": "f44769b70eb0015ffda8d7da9d61c89c9c2ea253",
+   "stars": 2212,
+   "lastCommit": "2026-12-22T11:04:31.051345Z",
+   "files_in_repo": 1,
+   "id": "u0055",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/Agions/sielmi",
+   "path": "src-tauri/crates/script/src/lib.rs",
+   "commit": "5525889d699072e44ed7e31388ace97d5e922933",
+   "stars": 479,
+   "lastCommit": "2026-12-22T07:50:45.604261Z",
+   "files_in_repo": 1,
+   "id": "u0056",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/sahibzada-allahyar/Formal-Verification-RSI",
+   "path": "millennium_rsi/llm.py",
+   "commit": "7e6239114e8f26f489109dbaf05b4ff3e2665fe2",
+   "stars": 2970,
+   "lastCommit": "2026-12-22T03:46:09.061233Z",
+   "files_in_repo": 2,
+   "id": "u0057",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/chatfire-AI/huobao-canvas",
+   "path": "apps/web/src/config/providers/anthropic.js",
+   "commit": "2793e8cca5082940b1c562cba478cf29ca4239a5",
+   "stars": 969,
+   "lastCommit": "2026-12-22T10:43:52.366838Z",
+   "files_in_repo": 1,
+   "id": "u0058",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/dofastted/vm2api",
+   "path": "crates/gateway/gateway-upstream/src/unified/request_prep.rs",
+   "commit": "baf3289c4120c7523b760d92ddf3e8545977ec67",
+   "stars": 2382,
+   "lastCommit": "2026-12-22T11:03:18.974967Z",
+   "files_in_repo": 10,
+   "id": "u0059",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/netbox-community/netbox",
+   "path": ".github/scripts/triage_issue.py",
+   "commit": "22c4bfbcf52827489013e459f7df6b494b00fef1",
+   "stars": 22168,
+   "lastCommit": "2026-12-22T10:43:41.377673Z",
+   "files_in_repo": 1,
+   "id": "u0060",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/weiesky/cc-viewer",
+   "path": "packages/app/server/lib/interceptor-core.js",
+   "commit": "8cf98de22534b744514e224f1501bd9aa017464c",
+   "stars": 1091,
+   "lastCommit": "2026-12-22T10:49:11.440379Z",
+   "files_in_repo": 1,
+   "id": "u0061",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/lich0821/ccNexus",
+   "path": "internal/service/endpoint.go",
+   "commit": "1a54d6f38dbc6f8d3733d88fe2f9ad3a5936a9fe",
+   "stars": 957,
+   "lastCommit": "2026-12-22T05:51:57.834576Z",
+   "files_in_repo": 1,
+   "id": "u0062",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/mario-andreschak/FLUJO",
+   "path": "scripts/compaction-action-acceptance.mjs",
+   "commit": "bedb959a7be19350c7a2ae3cf324a74a3c9fb35f",
+   "stars": 677,
+   "lastCommit": "2026-12-22T11:03:25.769796Z",
+   "files_in_repo": 3,
+   "id": "u0063",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/chipfighter/context-attachment-manager",
+   "path": "spike/src/v13-claude-pdf.ts",
+   "commit": "57f20ee332deaae8ab6257fd85832e1a1b87a987",
+   "stars": 897,
+   "lastCommit": "2026-12-22T08:12:40.587386Z",
+   "files_in_repo": 2,
+   "id": "u0064",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/Leanmcp/gateway-skills",
+   "path": "skills/research-observability/scripts/obs_adapters.py",
+   "commit": "7a708ce17d05bd390da88b2350f4b794d9427f18",
+   "stars": 2126,
+   "lastCommit": "2026-12-22T10:23:29.085984Z",
+   "files_in_repo": 1,
+   "id": "u0065",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/reposwarm/reposwarm",
+   "path": "src/model_ids.py",
+   "commit": "5ee1c8934513dbbb0a0fec1ef88a14b95929921c",
+   "stars": 325,
+   "lastCommit": "2026-12-22T08:55:39.066155Z",
+   "files_in_repo": 1,
+   "id": "u0066",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/LTplus-AG/ifc-lite",
+   "path": "apps/viewer/src/services/playground-model.ts",
+   "commit": "833050bb27d7d99c04969c75cf4f1b70e78fb84f",
+   "stars": 536,
+   "lastCommit": "2026-12-22T11:02:07.033672Z",
+   "files_in_repo": 1,
+   "id": "u0067",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/Ar9av/obsidian-wiki",
+   "path": "obsidian_wiki/ui_tools.py",
+   "commit": "83162edadca91131b95d1fa4ff87b094027b5bb8",
+   "stars": 4064,
+   "lastCommit": "2026-12-22T07:42:21.636914Z",
+   "files_in_repo": 1,
+   "id": "u0068",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/OnyxAxisOwO/ObsidianArc",
+   "path": "internal/adapter/adapter.go",
+   "commit": "463777184e478b82ff3f1457f82f55ad5f718587",
+   "stars": 756,
+   "lastCommit": "2026-12-22T06:58:09.321293Z",
+   "files_in_repo": 1,
+   "id": "u0069",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/diggerhq/opencomputer",
+   "path": "computer/src/dev/model-check.ts",
+   "commit": "fd0d0bbe824f77739986305879c1199ce7bd6bc4",
+   "stars": 2128,
+   "lastCommit": "2026-12-22T10:57:17.588527Z",
+   "files_in_repo": 1,
+   "id": "u0070",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/OpenMinis/OpenMinis",
+   "path": "src/android/app/src/main/java/com/openminis/app/data/model/LLMModel.kt",
+   "commit": "91901db77349579890c2449d607a19e93caf5274",
+   "stars": 6806,
+   "lastCommit": "2026-12-22T09:45:10.906334Z",
+   "files_in_repo": 2,
+   "id": "u0071",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/ENTERPILOT/GoModel",
+   "path": "internal/providers/anthropic/request_translation.go",
+   "commit": "73fd97889099b1f3819d58a9a66de0fb20e3335d",
+   "stars": 1485,
+   "lastCommit": "2026-12-22T09:04:44.590226Z",
+   "files_in_repo": 1,
+   "id": "u0072",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/zachlagden/Pi-hole-Optimized-Blocklists",
+   "path": ".github/triage/triage/ai_review.py",
+   "commit": "d96bc8a163c8dc28e3d3763dd129fa02edabd672",
+   "stars": 602,
+   "lastCommit": "2026-12-22T10:10:39.744971Z",
+   "files_in_repo": 1,
+   "id": "u0073",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/archestra-ai/archestra",
+   "path": "platform/shared/model-constants.ts",
+   "commit": "9814e6924707f37192038c41c6a963abef1c6dc4",
+   "stars": 4502,
+   "lastCommit": "2026-12-22T11:03:58.320586Z",
+   "files_in_repo": 1,
+   "id": "u0074",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/msoedov/agentic_security",
+   "path": "agentic_security/llm_providers/anthropic_provider.py",
+   "commit": "79fa2de761cdab545a7cd75f9476c37ab32b20f9",
+   "stars": 2089,
+   "lastCommit": "2026-12-22T10:44:22.371557Z",
+   "files_in_repo": 3,
+   "id": "u0075",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/ruvnet/ruflo",
+   "path": "v3/@claude-flow/cli/src/mcp-tools/agent-execute-core.ts",
+   "commit": "497369ce8b090225285708bc6aaa2e2f89926465",
+   "stars": 84888,
+   "lastCommit": "2026-12-22T11:05:44.194386Z",
+   "files_in_repo": 1,
+   "id": "u0076",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/thedotmack/claude-mem",
+   "path": "src/sdk/hardened-options.ts",
+   "commit": "ca767124e6c71dfce2b30241bda64d73cdebaaeb",
+   "stars": 123732,
+   "lastCommit": "2026-12-22T11:04:09.390694Z",
+   "files_in_repo": 2,
+   "id": "u0077",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/theagentrouter/agent-router",
+   "path": "cmd/aigw/interactive.go",
+   "commit": "13cf7d5a38830e4399017a6a1360310ca833b12f",
+   "stars": 2547,
+   "lastCommit": "2026-12-22T11:03:42.555328Z",
+   "files_in_repo": 1,
+   "id": "u0078",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/GetStream/Agents",
+   "path": "acceleration/internal/llm/anthropic/messages.go",
+   "commit": "0c278ce803c2bb355c9795702c4913d824b61cbb",
+   "stars": 8255,
+   "lastCommit": "2026-12-22T11:02:15.147791Z",
+   "files_in_repo": 1,
+   "id": "u0079",
+   "split": "dev"
+  },
+  {
+   "repo": "github.com/zulip/zulip",
+   "path": "tools/triage_bot/triage_bot.py",
+   "commit": "b0ed563f3fde3ef3ba836aecc3974a99fc596b58",
+   "stars": 26504,
+   "lastCommit": "2026-12-22T11:04:38.477039Z",
+   "files_in_repo": 1,
+   "id": "u0080",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/livekit/agents",
+   "path": "livekit-plugins/livekit-plugins-anthropic/livekit/plugins/anthropic/llm.py",
+   "commit": "949bea17ee0fef6df281926dc9b1508abef9d9fd",
+   "stars": 15958,
+   "lastCommit": "2026-12-22T11:05:02.89299Z",
+   "files_in_repo": 1,
+   "id": "u0081",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MacRimi/ProxMenux",
+   "path": "AppImage/scripts/ai_providers/anthropic_provider.py",
+   "commit": "218b902602db7dc98349fe4cac8edfa9ed0bb76c",
+   "stars": 3456,
+   "lastCommit": "2026-12-22T10:38:49.737207Z",
+   "files_in_repo": 1,
+   "id": "u0082",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mohitagw15856/pm-claude-skills",
+   "path": "training/teacher-pass.mjs",
+   "commit": "a589fcabc03f3e6fc14dad86ee5eae758889e010",
+   "stars": 1714,
+   "lastCommit": "2026-12-22T10:49:23.468344Z",
+   "files_in_repo": 8,
+   "id": "u0083",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lthoangg/openagentd",
+   "path": "appv3/crates/providers/src/anthropic.rs",
+   "commit": "578f6dfb3c16c83a2f9aabf6946fed27b9b848a2",
+   "stars": 226,
+   "lastCommit": "2026-12-22T08:48:43.786061Z",
+   "files_in_repo": 1,
+   "id": "u0084",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/EchoMusicApp/Echo-Music",
+   "path": "app/src/main/kotlin/com/music/echo/ui/screens/settings/AiSettings.kt",
+   "commit": "b3ed80b4282dbfc77f6c2d72eda35580a45ab6cc",
+   "stars": 3370,
+   "lastCommit": "2026-12-22T08:14:10.341408Z",
+   "files_in_repo": 1,
+   "id": "u0085",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/elmohq/elmo",
+   "path": "packages/lib/src/providers/registry/anthropic-api.ts",
+   "commit": "25a93274e35cb220a4d8355a5cfa832ee7ca3a27",
+   "stars": 935,
+   "lastCommit": "2026-12-22T10:51:10.826025Z",
+   "files_in_repo": 1,
+   "id": "u0086",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mlflow/mlflow",
+   "path": "mlflow/server/js/src/experiment-tracking/components/traces/quickstart/TraceTableQuickstart.utils.tsx",
+   "commit": "c81e8560b266b1dab0abe016fa510483a947b059",
+   "stars": 29358,
+   "lastCommit": "2026-12-22T11:03:57.043818Z",
+   "files_in_repo": 1,
+   "id": "u0087",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ocsf/ocsf-schema",
+   "path": ".github/scripts/review_descriptions.py",
+   "commit": "46ec52ee766c8836903862be0ac5e4d912d26f47",
+   "stars": 930,
+   "lastCommit": "2026-12-22T07:53:25.973763Z",
+   "files_in_repo": 1,
+   "id": "u0088",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/virgiliojr94/book-to-skill",
+   "path": "ui/backend/providers.py",
+   "commit": "9baabdea8d47218fd7041d11df57949bd5da656e",
+   "stars": 40683,
+   "lastCommit": "2026-12-22T09:18:46.413084Z",
+   "files_in_repo": 1,
+   "id": "u0089",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/garrytan/gbrain",
+   "path": "internal/docs/eval/system-one/generators/grounding-labels.ts",
+   "commit": "27f1026012cafbfb2aca2cd00fbf3ffccee17adf",
+   "stars": 34591,
+   "lastCommit": "2026-12-22T11:03:54.219605Z",
+   "files_in_repo": 2,
+   "id": "u0090",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Yeachan-Heo/gajae-code",
+   "path": "packages/ai/src/provider-models/openai-compat.ts",
+   "commit": "7d2d42605f16064419a8813f1b3997f064a9157d",
+   "stars": 3194,
+   "lastCommit": "2026-12-22T11:05:38.567322Z",
+   "files_in_repo": 2,
+   "id": "u0091",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/nyblnet/bento",
+   "path": "home/webext/src/providers.js",
+   "commit": "2fffc69df1bbd25415813eef452e0ec7d082498f",
+   "stars": 5792,
+   "lastCommit": "2026-12-22T10:44:17.861725Z",
+   "files_in_repo": 1,
+   "id": "u0092",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rsxdalv/TTS-WebUI",
+   "path": "frontend/src/components/settings/AssistantSettings.tsx",
+   "commit": "06360210a10d556c96acaa930359f275e0e968f8",
+   "stars": 3336,
+   "lastCommit": "2026-12-22T10:43:44.292299Z",
+   "files_in_repo": 1,
+   "id": "u0093",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rohitg00/pro-workflow",
+   "path": "skills/llm-council/scripts/council.js",
+   "commit": "489c5ed6b14264380a767b550bad2664ad864014",
+   "stars": 2994,
+   "lastCommit": "2026-12-22T10:08:01.143597Z",
+   "files_in_repo": 3,
+   "id": "u0094",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/fancyboi999/ai-engineering-from-scratch-zh",
+   "path": "phases/00-setup-and-tooling/04-apis-and-keys/code/first_api_call.ts",
+   "commit": "cd3e9d613c8c2b9aebd54b1c120ecc31077332ea",
+   "stars": 1429,
+   "lastCommit": "2026-12-22T10:26:10.102678Z",
+   "files_in_repo": 2,
+   "id": "u0095",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/laravel/rust-framework",
+   "path": "crates/ai/src/ai/providers/anthropic.rs",
+   "commit": "2be0dee0556ac07f1b80f38c63a7fa987bb0ebf2",
+   "stars": 1414,
+   "lastCommit": "2026-12-22T10:22:26.615944Z",
+   "files_in_repo": 2,
+   "id": "u0096",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mdiri-ai/SoduWork",
+   "path": "hub-backend/app/services/model_catalog.py",
+   "commit": "75ee6b770669982c966017d4ce53829b1d2828a2",
+   "stars": 10433,
+   "lastCommit": "2026-12-22T11:03:30.135461Z",
+   "files_in_repo": 1,
+   "id": "u0097",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "packages/reapi/endpoints/operation-types.ts",
+   "commit": "d6c00977ac5462902394b526831148ce2b96282c",
+   "stars": 15565,
+   "lastCommit": "2026-12-22T11:01:52.346331Z",
+   "files_in_repo": 1,
+   "id": "u0098",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/plmbr/notebook-intelligence",
+   "path": "notebook_intelligence/claude.py",
+   "commit": "85981a3816fcb7e38a8cb9839ae1192a4f25d6ee",
+   "stars": 363,
+   "lastCommit": "2026-12-22T06:07:03.734777Z",
+   "files_in_repo": 1,
+   "id": "u0099",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rtk-ai/rtk",
+   "path": "proxy/src/pipeline/normalize.rs",
+   "commit": "a73d9bb7546d175c1fcf2cf3bc9a0dd3e1bd6caa",
+   "stars": 90640,
+   "lastCommit": "2026-12-22T10:11:54.973012Z",
+   "files_in_repo": 3,
+   "id": "u0100",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/shibing624/agentica",
+   "path": "agentica/model/anthropic/claude.py",
+   "commit": "f1f9c9e12040838d787bdba0ac7797642f37ef7f",
+   "stars": 373,
+   "lastCommit": "2026-12-22T11:01:21.905834Z",
+   "files_in_repo": 1,
+   "id": "u0101",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/openobserve/openobserve",
+   "path": "scripts/ai-review/select-key.mjs",
+   "commit": "dbad8351b20c7bc94e9f0f6a7b293c3e4eefe5cb",
+   "stars": 23469,
+   "lastCommit": "2026-12-22T11:04:13.652355Z",
+   "files_in_repo": 1,
+   "id": "u0102",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/nteract/semiotic",
+   "path": "scripts/lib/ai-eval-providers.mjs",
+   "commit": "f2f969ccf038fa862e3e82bd47cb1a14f1b9dd85",
+   "stars": 2721,
+   "lastCommit": "2026-12-22T10:42:30.791676Z",
+   "files_in_repo": 1,
+   "id": "u0103",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hashgraph-online/awesome-codex-plugins",
+   "path": "plugins/MohamedAbdallah-14/unslop/skills/unslop-file/scripts/humanize.py",
+   "commit": "7e825e21e734e1eaa0f3bce7ff808179499fd86b",
+   "stars": 1712,
+   "lastCommit": "2026-12-22T10:47:36.486501Z",
+   "files_in_repo": 1,
+   "id": "u0104",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dhanji/g3",
+   "path": "crates/g3-providers/src/anthropic.rs",
+   "commit": "a123cffaff451d4c6479f1915ef0b3c411ad8410",
+   "stars": 521,
+   "lastCommit": "2026-12-22T05:58:43.822228Z",
+   "files_in_repo": 2,
+   "id": "u0105",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/JayWebtech/autoshorts",
+   "path": "src-tauri/src/llm.rs",
+   "commit": "6cb45b52cd8ad6702aac3341d319af6ac7bcd07d",
+   "stars": 1613,
+   "lastCommit": "2026-12-22T06:28:59.122697Z",
+   "files_in_repo": 1,
+   "id": "u0106",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Safiullah-Rahu/knowledge-intelligence",
+   "path": "backend/app/llm/anthropic_provider.py",
+   "commit": "2ea622e159cc5b8733c7621b83ed3b2e1376cadd",
+   "stars": 338,
+   "lastCommit": "2026-12-22T08:13:12.549385Z",
+   "files_in_repo": 1,
+   "id": "u0107",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/livekit/agents-js",
+   "path": "plugins/anthropic/src/llm.ts",
+   "commit": "f45d63ad06d10bf97b0702e84aeb8836ee5d3f63",
+   "stars": 992,
+   "lastCommit": "2026-12-22T10:13:04.254493Z",
+   "files_in_repo": 1,
+   "id": "u0108",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MontrealAI/AGI-Alpha-Agent-v0",
+   "path": "alpha_factory_v1/demos/meta_agentic_tree_search_v0/mats/meta_rewrite.py",
+   "commit": "1e1119a5d5ebfe31dda76c70d5d3310e8d6800dc",
+   "stars": 309,
+   "lastCommit": "2026-12-22T06:21:58.694967Z",
+   "files_in_repo": 1,
+   "id": "u0109",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/LinXiaoTao/FuckClaude",
+   "path": "src/i18n/translations/fa/part-2.ts",
+   "commit": "3573ef0230dacf4915be14aa79ed54f60032d37a",
+   "stars": 1298,
+   "lastCommit": "2026-12-22T05:48:01.591209Z",
+   "files_in_repo": 5,
+   "id": "u0110",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zainnoori/gitmanual",
+   "path": "app/api/guide/route.ts",
+   "commit": "661659c2ebac5d9a7544ff8cfbdf06505a22ecc7",
+   "stars": 401,
+   "lastCommit": "2026-12-22T07:45:41.731221Z",
+   "files_in_repo": 1,
+   "id": "u0111",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/frank890417/taiwan-md",
+   "path": "scripts/tools/lang-sync/backends/anthropic.py",
+   "commit": "bdbf2c92f79266d240349dce546d3210e1303768",
+   "stars": 1308,
+   "lastCommit": "2026-12-22T11:04:11.640012Z",
+   "files_in_repo": 1,
+   "id": "u0112",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/turnstonelabs/turnstone",
+   "path": "turnstone/core/providers/_anthropic.py",
+   "commit": "3f3adc8c7d99829ff20a67a731e1a9622da7760b",
+   "stars": 2140,
+   "lastCommit": "2026-12-22T04:07:04.714436Z",
+   "files_in_repo": 1,
+   "id": "u0113",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/shiwenwen/hope-agent",
+   "path": "crates/ha-agent-runtime/src/provider_adapters/anthropic_adapter.rs",
+   "commit": "9e661bf344e53240a79503c05b8d52b8455c2a19",
+   "stars": 1877,
+   "lastCommit": "2026-12-22T10:45:45.971268Z",
+   "files_in_repo": 2,
+   "id": "u0114",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/OpenAdaptAI/OpenAdapt",
+   "path": "packages/flow/openadapt_flow/compile_agent/agents.py",
+   "commit": "56a102a244c70e77ade676d1acdebe0d7e4a4a9f",
+   "stars": 1942,
+   "lastCommit": "2026-12-22T04:06:00.41361Z",
+   "files_in_repo": 12,
+   "id": "u0115",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MCPJam/inspector",
+   "path": "scripts/slop/copy-review.mjs",
+   "commit": "185a7069066feaa93aab1478e3eed845d3a03dc5",
+   "stars": 2393,
+   "lastCommit": "2026-12-22T11:03:58.17076Z",
+   "files_in_repo": 1,
+   "id": "u0116",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Christ9038/Ydisks-Xianyu-Helper",
+   "path": "internal/llmclient/client.go",
+   "commit": "47e9fa1683f120f9c2e56dd843db3bf02360ef23",
+   "stars": 2868,
+   "lastCommit": "2026-12-22T10:58:57.580536Z",
+   "files_in_repo": 1,
+   "id": "u0117",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ThinkWatchProject/ThinkWatch-Lite",
+   "path": "src-tauri/crates/tw-adopt/src/hermes.rs",
+   "commit": "e0237759e27d5a85d6a03622200c8763292de1c2",
+   "stars": 939,
+   "lastCommit": "2026-12-22T03:18:38.983283Z",
+   "files_in_repo": 2,
+   "id": "u0118",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Zaious/ownvoice-meet",
+   "path": "src-tauri/src/gloss.rs",
+   "commit": "0a4bf5ff8ab1424632eb018fe0ad418865c89baa",
+   "stars": 167,
+   "lastCommit": "2026-12-22T07:49:45.386196Z",
+   "files_in_repo": 2,
+   "id": "u0119",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/TianyuCodings/JevHarness",
+   "path": "auto_jev/providers.py",
+   "commit": "a6a46f0970cf895088e37116aa38abfa7d433baf",
+   "stars": 534,
+   "lastCommit": "2026-12-22T05:35:59.417084Z",
+   "files_in_repo": 1,
+   "id": "u0120",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/maester365/maester",
+   "path": "website/scripts/blog-cards/suggest-card-text.mjs",
+   "commit": "65dad691079318c4bc04954c0c89fd1f52f8a944",
+   "stars": 1256,
+   "lastCommit": "2026-12-22T08:58:54.184519Z",
+   "files_in_repo": 1,
+   "id": "u0121",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/FlorianBruniaux/claude-code-ultimate-guide",
+   "path": "scripts/translate-guide.py",
+   "commit": "e403971f36c78cac1e22ce270be03865b9492c96",
+   "stars": 7750,
+   "lastCommit": "2026-12-22T07:43:40.121487Z",
+   "files_in_repo": 1,
+   "id": "u0122",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/nano-muse/nanoMuse",
+   "path": "android/src/android/app/src/main/java/com/openminis/app/provider/anthropic/AnthropicProvider.kt",
+   "commit": "85b5b789224bc308ec37446fdecffdcc2afab07e",
+   "stars": 4783,
+   "lastCommit": "2026-12-22T10:55:24.872432Z",
+   "files_in_repo": 1,
+   "id": "u0123",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/RyanAlberts/best-of-Agent-Harnesses",
+   "path": "templates/minimal-harness/harness.py",
+   "commit": "e6d3d07ce32bca704121dab288990a95536997bf",
+   "stars": 1790,
+   "lastCommit": "2026-12-22T10:18:45.614929Z",
+   "files_in_repo": 1,
+   "id": "u0124",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vava-nessa/free-coding-models",
+   "path": "website/src/_fcm-sources/sources.js",
+   "commit": "d849987ab509e152209621c8018af4848c908da1",
+   "stars": 3007,
+   "lastCommit": "2026-12-22T10:22:57.361331Z",
+   "files_in_repo": 2,
+   "id": "u0125",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sv-grid/sv-grid",
+   "path": "tools/generate-blog-post.mjs",
+   "commit": "acb22508c98aadcaa77d3d7591149ee09ec4940f",
+   "stars": 173,
+   "lastCommit": "2026-12-22T10:42:18.259756Z",
+   "files_in_repo": 1,
+   "id": "u0126",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/iamrohithrnair/emeraldian",
+   "path": "crates/emeraldian-agent/src/provider/anthropic.rs",
+   "commit": "f5e04406d43c13ecb43ce65c5b8798f428b483ec",
+   "stars": 600,
+   "lastCommit": "2026-12-22T07:06:05.966063Z",
+   "files_in_repo": 1,
+   "id": "u0127",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dragonflydb/dragonfly",
+   "path": "tools/release_notes_generator.py",
+   "commit": "407cb523f8b66c9fd9d468a6507c516babae26fb",
+   "stars": 32056,
+   "lastCommit": "2026-12-22T10:40:52.931161Z",
+   "files_in_repo": 1,
+   "id": "u0128",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vigolium/vigolium",
+   "path": "pkg/olium/runner.go",
+   "commit": "ef97262bb49d5604f9c96ca36ae1a5e632e49903",
+   "stars": 1197,
+   "lastCommit": "2026-12-22T07:31:00.811845Z",
+   "files_in_repo": 3,
+   "id": "u0129",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/theNetworkChuck/the-burrow",
+   "path": "server/ai.ts",
+   "commit": "d7f74fdf396a763a34c1b1fd62ea0b7170e0de0d",
+   "stars": 505,
+   "lastCommit": "2026-12-22T08:10:08.061718Z",
+   "files_in_repo": 1,
+   "id": "u0130",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/melandlabs/openloomi",
+   "path": "apps/web/app/api/chronicle/analyze/route.ts",
+   "commit": "2aca1016fa3065e2fee912afd0e94576d0483c66",
+   "stars": 1048,
+   "lastCommit": "2026-12-22T05:53:09.086006Z",
+   "files_in_repo": 1,
+   "id": "u0131",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pgrundev/pgbot",
+   "path": "internal/ai/anthropic.go",
+   "commit": "2d2ffd03915f56ff3ee69019d6d4f4d71eb2a485",
+   "stars": 1567,
+   "lastCommit": "2026-12-22T07:44:56.881786Z",
+   "files_in_repo": 1,
+   "id": "u0132",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/itsflownium/mercury-hermes-rust-rewrite",
+   "path": "crates/engine/src/fallback.rs",
+   "commit": "19f6f52a688e9b59fba307ac4fdecebea458f88c",
+   "stars": 231,
+   "lastCommit": "2026-12-22T11:01:13.093037Z",
+   "files_in_repo": 1,
+   "id": "u0133",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dwmkerr/spaceinvaders",
+   "path": "jev-invaders/src/config.js",
+   "commit": "5f79c6ae4f3cb1fbda0be5cc5212a3a407fa27ee",
+   "stars": 213,
+   "lastCommit": "2026-12-22T08:33:03.354729Z",
+   "files_in_repo": 1,
+   "id": "u0134",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dragon1086/prism-insight",
+   "path": "cores/archive/insight_agent.py",
+   "commit": "44ab2bdad4098a6482ef9dec45228a97c2dc3329",
+   "stars": 820,
+   "lastCommit": "2026-12-22T10:54:19.240614Z",
+   "files_in_repo": 2,
+   "id": "u0135",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Jwuthri/Tracely-ai",
+   "path": "demo/demo_anthropic.py",
+   "commit": "77083b7d6b58ddca1844980efe6a19a784d2076f",
+   "stars": 1117,
+   "lastCommit": "2026-12-22T05:10:18.862486Z",
+   "files_in_repo": 1,
+   "id": "u0136",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/appwrite/appwrite",
+   "path": "packages/agents/src/Adapters/Anthropic.php",
+   "commit": "c82514c10885368c9d950d2614c6bdc39628243f",
+   "stars": 59142,
+   "lastCommit": "2026-12-22T11:04:53.74276Z",
+   "files_in_repo": 1,
+   "id": "u0137",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/GuyMannDude/mnemo-cortex",
+   "path": "mnemo-dream.py",
+   "commit": "977f77a4eada31c1cb53eaa2acfab1bd37e631ca",
+   "stars": 162,
+   "lastCommit": "2026-12-22T08:41:20.548837Z",
+   "files_in_repo": 1,
+   "id": "u0138",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Frank-ZY-Dou/Dynamics-Modeling",
+   "path": "SimReady_Gate/simready/dsl/anthropic_backend.py",
+   "commit": "003805d49d2cd0b3db27abacee1a49aa37a14a14",
+   "stars": 157,
+   "lastCommit": "2026-12-22T10:38:16.56257Z",
+   "files_in_repo": 1,
+   "id": "u0139",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sherwinvishesh/SurrogateShield",
+   "path": "bench/realdata/provider.py",
+   "commit": "b1488c31eb3d71169b2f2cb374767dd8c87e97bb",
+   "stars": 1035,
+   "lastCommit": "2026-12-22T07:40:40.670584Z",
+   "files_in_repo": 2,
+   "id": "u0140",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/matrixmapai/openabcode",
+   "path": "packages/ai/scripts/generate-models.ts",
+   "commit": "cd1d53b4b464f048a3b4d0e0613ee6fc42973458",
+   "stars": 491,
+   "lastCommit": "2026-12-22T07:34:13.146952Z",
+   "files_in_repo": 1,
+   "id": "u0141",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/spiculedata/saiku",
+   "path": "saiku-core/saiku-service/src/main/java/org/saiku/service/olap/ai/ask/AnthropicNlAskProvider.java",
+   "commit": "d482685ad5fce039bdf7a65c1fded9736a299a29",
+   "stars": 1338,
+   "lastCommit": "2026-12-22T07:36:36.915346Z",
+   "files_in_repo": 1,
+   "id": "u0142",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/GTKottman/mortiflix-oss",
+   "path": "src/backends/anthropic-api.mjs",
+   "commit": "0e94b735ecac8e1238a9c1cfd6ad203c3c89006d",
+   "stars": 721,
+   "lastCommit": "2026-12-22T07:18:42.565892Z",
+   "files_in_repo": 1,
+   "id": "u0143",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/agentscope-ai/agentscope-java",
+   "path": "agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/AnthropicChatModel.java",
+   "commit": "f136f04412ef252cefb7c1c582b4d1a8120afc28",
+   "stars": 6709,
+   "lastCommit": "2026-12-22T11:04:47.234339Z",
+   "files_in_repo": 1,
+   "id": "u0144",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/codeWithNitish01/OpenUltron",
+   "path": "src/ultron/engine/cloud.py",
+   "commit": "5c48baf2ed79ef20c4db037636fea80e90d0e51e",
+   "stars": 2712,
+   "lastCommit": "2026-12-22T10:59:54.219182Z",
+   "files_in_repo": 1,
+   "id": "u0145",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/doop-design/doop",
+   "path": "src/lib/i18n/zh-CN/models.ts",
+   "commit": "0f8bfd6e64ad5c481e17c1fffe523a411f51f177",
+   "stars": 2877,
+   "lastCommit": "2026-12-22T10:51:18.502187Z",
+   "files_in_repo": 5,
+   "id": "u0146",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/firecrawl/anydoc",
+   "path": "bench/judge.py",
+   "commit": "6feb6c2aedd69b97fa8af112ffeb187dcf79986e",
+   "stars": 24073,
+   "lastCommit": "2026-12-22T06:25:20.668933Z",
+   "files_in_repo": 1,
+   "id": "u0147",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/midudev/autoskills",
+   "path": "packages/autoskills/scripts/skill-review.mjs",
+   "commit": "468bd2da67b6b457cea4e05207f91b66551b8858",
+   "stars": 7043,
+   "lastCommit": "2026-12-22T10:05:57.648716Z",
+   "files_in_repo": 1,
+   "id": "u0148",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Macro-Deck-App/Macro-Deck",
+   "path": "ci/scripts/release-highlights.mjs",
+   "commit": "60ce903744e3bf19ca0994a74636d2106d5b114b",
+   "stars": 2187,
+   "lastCommit": "2026-12-22T10:31:37.124842Z",
+   "files_in_repo": 1,
+   "id": "u0149",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/bytebase/bytebase",
+   "path": "frontend/src/routes/workspace/general/aiProviderDefaults.ts",
+   "commit": "fb6ba0f354c5c34705c2bfa1bb5fe39a1bfa94ee",
+   "stars": 14807,
+   "lastCommit": "2026-12-22T11:02:46.45407Z",
+   "files_in_repo": 1,
+   "id": "u0150",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/AnttiHero/lavern",
+   "path": "src/claw/hybrid-analysis.ts",
+   "commit": "526a3b833705153a056770e3acb4c7e3c1e1c210",
+   "stars": 333,
+   "lastCommit": "2026-12-22T10:19:06.255169Z",
+   "files_in_repo": 2,
+   "id": "u0151",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Shubhamsaboo/awesome-llm-apps",
+   "path": "mcp_ai_agents/multi_mcp_agent_router/agent_forge.py",
+   "commit": "af0c6a942b94daf56550888f36a34dfc44f410af",
+   "stars": 148803,
+   "lastCommit": "2026-12-22T10:42:04.123577Z",
+   "files_in_repo": 2,
+   "id": "u0152",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/farion1231/cc-switch",
+   "path": "src-tauri/src/proxy/model_mapper.rs",
+   "commit": "6c5f88a71fb40d75b182bdf40ffb3f719352b965",
+   "stars": 162981,
+   "lastCommit": "2026-12-22T10:57:17.439073Z",
+   "files_in_repo": 8,
+   "id": "u0153",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/evalstate/fast-agent",
+   "path": "src/fast_agent/llm/provider/anthropic/llm_anthropic.py",
+   "commit": "1ec0382f657e901ee71896eb330a241fac0dde36",
+   "stars": 4008,
+   "lastCommit": "2026-12-22T11:03:24.320663Z",
+   "files_in_repo": 1,
+   "id": "u0154",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ksenxx/kiss_ai",
+   "path": "src/kiss/core/models/anthropic_model.py",
+   "commit": "e79a4a802902114b124e64cc3e1ad65c4f71f973",
+   "stars": 572,
+   "lastCommit": "2026-12-22T10:39:59.935016Z",
+   "files_in_repo": 1,
+   "id": "u0155",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/undefined-ui/second-brain-os",
+   "path": "assets/site/pages-data.js",
+   "commit": "53aea8231aff3024352e21839dc08668f7ecc0b9",
+   "stars": 1721,
+   "lastCommit": "2026-12-22T08:24:48.242124Z",
+   "files_in_repo": 1,
+   "id": "u0156",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rynfar/meridian",
+   "path": "docs/maintenance/evidence/backlog-20261018/1410-live-heap/guarded-actual-v2-live.mjs",
+   "commit": "5d51f2044f7b2fb2502f01809567ad32852ad480",
+   "stars": 2241,
+   "lastCommit": "2026-12-22T10:44:32.740818Z",
+   "files_in_repo": 51,
+   "id": "u0157",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Comfy-Org/workflow_templates",
+   "path": "site/scripts/i18n/review-translations.ts",
+   "commit": "413543c5d469526da711a17f47ca27565c129525",
+   "stars": 1613,
+   "lastCommit": "2026-12-22T10:33:08.014325Z",
+   "files_in_repo": 1,
+   "id": "u0158",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk",
+   "path": "cli/internal/troubleshoot/llm.go",
+   "commit": "0e47a60f949d033ca246194923486d6b46a3fc1d",
+   "stars": 1294,
+   "lastCommit": "2026-12-22T10:11:00.012987Z",
+   "files_in_repo": 1,
+   "id": "u0159",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Sportinger/MasterSelects",
+   "path": "src/services/kieAi/chatModels.ts",
+   "commit": "934a168071198720ed901d6bcba40489cd8d7740",
+   "stars": 468,
+   "lastCommit": "2026-12-22T10:16:05.49692Z",
+   "files_in_repo": 1,
+   "id": "u0160",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/coder/xum",
+   "path": "src/common/utils/tokens/models-extra.ts",
+   "commit": "dc5af53f99db80ebc26851088d4f14e5718e8fea",
+   "stars": 2092,
+   "lastCommit": "2026-12-22T10:45:32.614552Z",
+   "files_in_repo": 1,
+   "id": "u0161",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jorgepb96/nodus-research",
+   "path": "tools/scheme-scan/reagents.py",
+   "commit": "2f0400321d9187f326421f73cc4b3b6730f6b515",
+   "stars": 322,
+   "lastCommit": "2026-12-22T09:48:00.388615Z",
+   "files_in_repo": 1,
+   "id": "u0162",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Marker-Inc-Korea/AutoRAG",
+   "path": "src/web/search/providers/anthropic.ts",
+   "commit": "9a0d791f991db67f645871451004bae1f0b1e8fa",
+   "stars": 6035,
+   "lastCommit": "2026-12-22T10:59:25.345949Z",
+   "files_in_repo": 1,
+   "id": "u0163",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/NVIDIA-NeMo/labs-OO-Agents",
+   "path": "src/nooa/unifiedllm/connect/__init__.py",
+   "commit": "412cb01b41197ac4a9890085c9144dc30e9cc49f",
+   "stars": 2480,
+   "lastCommit": "2026-12-22T11:04:37.521533Z",
+   "files_in_repo": 1,
+   "id": "u0164",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/github/gh-aw",
+   "path": "actions/setup/js/pi_models_json.cjs",
+   "commit": "b35ece1c8c88115a4147a4b874485ba3ad6fddfd",
+   "stars": 5874,
+   "lastCommit": "2026-12-22T11:05:45.866008Z",
+   "files_in_repo": 1,
+   "id": "u0165",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ChatFAQ/ChatFAQ",
+   "path": "chat_rag/chat_rag/llms/claude_client.py",
+   "commit": "9dd1e50d40fa6983f033be71956ef8cc6b0143b0",
+   "stars": 155,
+   "lastCommit": "2026-12-22T06:53:26.783167Z",
+   "files_in_repo": 1,
+   "id": "u0166",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/modelcontextprotocol/quickstart-resources",
+   "path": "mcp-client-python/client.py",
+   "commit": "16677d42f4ed99996b6770949281e94f4a3e563c",
+   "stars": 1259,
+   "lastCommit": "2026-12-22T03:43:10.240757Z",
+   "files_in_repo": 4,
+   "id": "u0167",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/DevDock-AI/claude-unlimited",
+   "path": "claude_unlimited/gateway.py",
+   "commit": "5040628c589e329ae64d60836ee62779242ba50b",
+   "stars": 414,
+   "lastCommit": "2026-12-22T10:48:51.52468Z",
+   "files_in_repo": 2,
+   "id": "u0168",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/music-assistant/server",
+   "path": "scripts/release_announcement.py",
+   "commit": "5aa7d4eba7eaa71db5d929290f8347dbbba46fa2",
+   "stars": 3497,
+   "lastCommit": "2026-12-22T11:06:02.951737Z",
+   "files_in_repo": 1,
+   "id": "u0169",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MODSetter/SurfSense",
+   "path": "surfsense_local/backend/scripts/job_eval/models.py",
+   "commit": "5d9e1294f59d58e8f037072fff5501885380101c",
+   "stars": 17541,
+   "lastCommit": "2026-12-22T10:52:12.898754Z",
+   "files_in_repo": 1,
+   "id": "u0170",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/stepfun-ai/Step-Code",
+   "path": "packages/providers/scripts/generate-models.ts",
+   "commit": "e1f1f19b2c7196061e989a02bac79f3bef026e60",
+   "stars": 1037,
+   "lastCommit": "2026-12-22T06:44:55.479984Z",
+   "files_in_repo": 1,
+   "id": "u0171",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/webiny/webiny-js",
+   "path": ".github/workflows/wac/utils/runNodeScripts/slopCop.js",
+   "commit": "2432f5f8422c502b554dc4f9e0fd96ec12510ac5",
+   "stars": 8056,
+   "lastCommit": "2026-12-22T10:42:24.755558Z",
+   "files_in_repo": 1,
+   "id": "u0172",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/affaan-m/ECC",
+   "path": "src/llm/providers/claude.py",
+   "commit": "c127cca04ce8719e19990557f6f38093742dd030",
+   "stars": 326300,
+   "lastCommit": "2026-12-22T11:06:04.17422Z",
+   "files_in_repo": 1,
+   "id": "u0173",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/franckferman/MetaDetective",
+   "path": "src/MetaDetective/MetaDetective.py",
+   "commit": "a2fe8e19ca22c43899f660256b4abd00df952fee",
+   "stars": 516,
+   "lastCommit": "2026-12-22T04:33:40.159275Z",
+   "files_in_repo": 1,
+   "id": "u0174",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/workingprototype/Fuobe",
+   "path": "src/server/providers/llm.ts",
+   "commit": "bad7364c8a70495e61ce4323b824b45e78428db1",
+   "stars": 282,
+   "lastCommit": "2026-12-22T07:00:30.215877Z",
+   "files_in_repo": 3,
+   "id": "u0175",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Rheosoph/flow-like",
+   "path": "packages/model-provider/src/llm/prompt_cache/prewarm.rs",
+   "commit": "993ad6a4059768a8cd93227800984caa782a6077",
+   "stars": 995,
+   "lastCommit": "2026-12-22T08:12:16.519175Z",
+   "files_in_repo": 2,
+   "id": "u0176",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/kju4q/ai-weekend-builds",
+   "path": "vol-5/03-nutrition-lens/lens.py",
+   "commit": "47e118f9942bd9159080583bc8e1de44123caef7",
+   "stars": 702,
+   "lastCommit": "2026-12-22T03:59:28.680346Z",
+   "files_in_repo": 2,
+   "id": "u0177",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/GraphiteEditor/Graphite",
+   "path": ".github/pr-title-review/review.ts",
+   "commit": "1342bbb40f99d75a515cfeffd44033b4402d10ef",
+   "stars": 28338,
+   "lastCommit": "2026-12-22T11:04:16.140968Z",
+   "files_in_repo": 1,
+   "id": "u0178",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/botiverse/raft-source",
+   "path": "packages/server/src/raftbench/triageModel.ts",
+   "commit": "7745d78334d74597ab0ac28996898be0036bf9a9",
+   "stars": 877,
+   "lastCommit": "2026-12-22T06:25:52.59816Z",
+   "files_in_repo": 1,
+   "id": "u0179",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/KarpelesLab/teamclaude",
+   "path": "src/account-manager.js",
+   "commit": "eac8cf41f6d3d6cf6c7416b4b11cac17aefaf8c3",
+   "stars": 571,
+   "lastCommit": "2026-12-22T09:39:52.646674Z",
+   "files_in_repo": 1,
+   "id": "u0180",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dimthink/PriceAI",
+   "path": "src/components/TransitDetectorClient.tsx",
+   "commit": "005f26d451c8b22ab430c1267dc287a69d55d354",
+   "stars": 8151,
+   "lastCommit": "2026-12-22T10:19:27.999894Z",
+   "files_in_repo": 1,
+   "id": "u0181",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lambdaclass/stabileo",
+   "path": "web/src/lib/ai/providers/anthropic.ts",
+   "commit": "5dc8d5c6280749fefba8dd7b70a6366d574edc79",
+   "stars": 163,
+   "lastCommit": "2026-12-22T10:29:31.860911Z",
+   "files_in_repo": 1,
+   "id": "u0182",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/benchflow-ai/benchflow",
+   "path": "src/benchflow/doctor.py",
+   "commit": "18cc7e8085205bb711daeb6ae7bee2b3dde8b834",
+   "stars": 382,
+   "lastCommit": "2026-12-22T07:43:04.522666Z",
+   "files_in_repo": 1,
+   "id": "u0183",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ITSpecialist111/ai_automation_suggester",
+   "path": "custom_components/ai_automation_suggester/const.py",
+   "commit": "2545283c7d801d7b390cf0135b5842196bd4824c",
+   "stars": 818,
+   "lastCommit": "2026-12-22T07:33:44.289939Z",
+   "files_in_repo": 1,
+   "id": "u0184",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vellum-ai/vellum-assistant",
+   "path": "assistant/src/providers/anthropic/client.ts",
+   "commit": "7897b683f72b7463457dee563e7eafb6d06b9af9",
+   "stars": 1544,
+   "lastCommit": "2026-12-22T09:07:00.97753Z",
+   "files_in_repo": 2,
+   "id": "u0185",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Apeireth/Apeireth",
+   "path": "crates/engine/provider/src/canonical_anthropic.rs",
+   "commit": "2459a3ca02033398a0368dc3be4f9d329c3c2dcc",
+   "stars": 371,
+   "lastCommit": "2026-12-22T09:14:20.438621Z",
+   "files_in_repo": 1,
+   "id": "u0186",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MervinPraison/PraisonAI",
+   "path": "src/praisonai-ts/src/llm/providers/anthropic.ts",
+   "commit": "ad5aad4fd1f24f8aa388be8e34489e4d00cabe5e",
+   "stars": 10601,
+   "lastCommit": "2026-12-22T11:00:33.35232Z",
+   "files_in_repo": 2,
+   "id": "u0187",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rerun-build/rerun",
+   "path": "scripts/i18n-translate.mjs",
+   "commit": "46624acbac5bab185fc0c62536bafd8e371abb75",
+   "stars": 1264,
+   "lastCommit": "2026-12-22T11:05:03.389788Z",
+   "files_in_repo": 1,
+   "id": "u0188",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Renhuai123/ziwei-doushu",
+   "path": "research/nishi-video-reading/scripts/\u53e0\u56fe/claude_adjudicate.py",
+   "commit": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+   "stars": 21597,
+   "lastCommit": "2026-12-22T09:22:28.627712Z",
+   "files_in_repo": 3,
+   "id": "u0189",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/frappe/builder",
+   "path": "builder/ai/models.py",
+   "commit": "052346521a513ace147a6f71511408c403611702",
+   "stars": 2540,
+   "lastCommit": "2026-12-22T10:57:51.252315Z",
+   "files_in_repo": 1,
+   "id": "u0190",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/BuilderIO/agent-native",
+   "path": "e2e/signup/lib/agent-review.ts",
+   "commit": "ff7ac320bd71674470ee36335eb766025acd3b11",
+   "stars": 7887,
+   "lastCommit": "2026-12-22T11:06:10.434649Z",
+   "files_in_repo": 1,
+   "id": "u0191",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/aaif-goose/goose",
+   "path": "crates/oi-kit-providers/src/databricks_v2.rs",
+   "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+   "stars": 58003,
+   "lastCommit": "2026-12-22T11:02:26.795644Z",
+   "files_in_repo": 1,
+   "id": "u0192",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/andrealo20/crest",
+   "path": "src-tauri/src/ai.rs",
+   "commit": "09a839288258f234f1feb1a731ca4b6d480739d2",
+   "stars": 310,
+   "lastCommit": "2026-12-22T07:02:37.034495Z",
+   "files_in_repo": 1,
+   "id": "u0193",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Taku-OS/taku-os",
+   "path": "system/assistant/broker/org/agentos/lab/TakuCreditsCatalog.java",
+   "commit": "53a5e5a98f281f0d1dcb2f1cd39ac52a03efd456",
+   "stars": 1758,
+   "lastCommit": "2026-12-22T11:00:16.859141Z",
+   "files_in_repo": 1,
+   "id": "u0194",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/JimLiu/baocut",
+   "path": "packages/providers/src/anthropic/anthropic-text.ts",
+   "commit": "16cda45f73c7ff7b527d599f6c0468c801643226",
+   "stars": 2009,
+   "lastCommit": "2026-12-22T08:23:21.464754Z",
+   "files_in_repo": 1,
+   "id": "u0195",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/apache/flink-agents",
+   "path": "python/flink_agents/integrations/chat_models/anthropic/anthropic_chat_model.py",
+   "commit": "62ef6b80d1cfe570bb74d6e414fe8bac45124e17",
+   "stars": 509,
+   "lastCommit": "2026-12-22T10:50:04.9359Z",
+   "files_in_repo": 2,
+   "id": "u0196",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rawnaldclark/Stash",
+   "path": "infra/ai-playlists/src/index.js",
+   "commit": "595f643523876eb5afe1c0c0f15600e37891b4d8",
+   "stars": 1977,
+   "lastCommit": "2026-12-22T10:43:26.27992Z",
+   "files_in_repo": 3,
+   "id": "u0197",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/harbor-framework/terminal-bench-science",
+   "path": "ci_checks/rubric_review.py",
+   "commit": "ce99a909defe2dc73381507efcd7984e0909fd41",
+   "stars": 1062,
+   "lastCommit": "2026-12-22T11:03:51.816591Z",
+   "files_in_repo": 1,
+   "id": "u0198",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/thetahealth/mirobody",
+   "path": "mirobody/agent/models/clients.py",
+   "commit": "7481a23aa648431bdda0a38e2c6894d747b9b1f3",
+   "stars": 2011,
+   "lastCommit": "2026-12-22T05:33:19.042828Z",
+   "files_in_repo": 1,
+   "id": "u0199",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/gotempsh/temps",
+   "path": "crates/temps-ai-gateway/src/providers/anthropic.rs",
+   "commit": "a263622141edc781d330ea9a897c2c4659088ed4",
+   "stars": 1176,
+   "lastCommit": "2026-12-22T10:57:56.750819Z",
+   "files_in_repo": 7,
+   "id": "u0200",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada",
+   "path": "modulo08-arquitetura-de-sistemas-com-ia/modulo-02-single-agent/provedores-pagos.js",
+   "commit": "ff965a616288f8f720f6991f0d34610e68e61856",
+   "stars": 1443,
+   "lastCommit": "2026-12-22T04:57:28.999912Z",
+   "files_in_repo": 2,
+   "id": "u0201",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dtnewman/zev",
+   "path": "src/zev/llms/anthropic/provider.py",
+   "commit": "ea64b36835a72e5eb501429d231c781ce869a61d",
+   "stars": 721,
+   "lastCommit": "2026-12-22T05:21:55.052129Z",
+   "files_in_repo": 1,
+   "id": "u0202",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/aio-libs/aiobotocore",
+   "path": "plugins/aiobotocore-bot/evals/_common.py",
+   "commit": "d6a8bd4847d9bf4793a50436c82a1e233784c177",
+   "stars": 1434,
+   "lastCommit": "2026-12-22T04:18:44.289385Z",
+   "files_in_repo": 1,
+   "id": "u0203",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/workany-ai/workany",
+   "path": "src/components/settings/tabs/ModelSettings.tsx",
+   "commit": "7bc87487a18f83b9f2854f5028be265ef2144781",
+   "stars": 1526,
+   "lastCommit": "2026-12-22T10:07:27.337121Z",
+   "files_in_repo": 1,
+   "id": "u0204",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/DIYgod/pinky",
+   "path": "internal/pilot/claude.go",
+   "commit": "09a3a9c625d2149cd3019be66772d20cbfbe1019",
+   "stars": 3578,
+   "lastCommit": "2026-12-22T09:56:45.231997Z",
+   "files_in_repo": 2,
+   "id": "u0205",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zeeyado/koassistant.koplugin",
+   "path": "scripts/translate_v2.py",
+   "commit": "656ff2bead28869a571f5c971e0bac1acd5327f1",
+   "stars": 323,
+   "lastCommit": "2026-12-22T08:29:20.91753Z",
+   "files_in_repo": 1,
+   "id": "u0206",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/cloudposse/atmos",
+   "path": "pkg/ai/agent/anthropic/client.go",
+   "commit": "26d7a1459ab514b36b054bcca3a98aa89e7f4d34",
+   "stars": 1435,
+   "lastCommit": "2026-12-22T09:04:14.881259Z",
+   "files_in_repo": 1,
+   "id": "u0207",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/SaladDay/cc-switch-cli",
+   "path": "src-tauri/src/proxy/providers/transform_codex_anthropic.rs",
+   "commit": "b8b326f82f80bff6196b5dc602be054244c9d26f",
+   "stars": 5734,
+   "lastCommit": "2026-12-22T08:32:47.28954Z",
+   "files_in_repo": 1,
+   "id": "u0208",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/roboflow/inference",
+   "path": "workflows/roboflow_workflows/core_steps/models/foundation/anthropic_claude/v3.py",
+   "commit": "3e4a6cd09c3fe0ab0237de2a2fbc8d4933e1f3ed",
+   "stars": 2526,
+   "lastCommit": "2026-12-22T11:00:30.670879Z",
+   "files_in_repo": 6,
+   "id": "u0209",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/piermark/omarchytv",
+   "path": "pc-plugin/omarchy-link/lib/omarchy_link/assistant/providers/anthropic_api.py",
+   "commit": "556a9d9570a92b97f90be16c28d569f30bd42e4c",
+   "stars": 645,
+   "lastCommit": "2026-12-22T05:11:10.021309Z",
+   "files_in_repo": 1,
+   "id": "u0210",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/blogminhquy/javis-os",
+   "path": "server/engine.py",
+   "commit": "c2a3d3235e7e2c9292ccb3acf118ed630fc68ffd",
+   "stars": 1133,
+   "lastCommit": "2026-12-22T10:56:56.293942Z",
+   "files_in_repo": 3,
+   "id": "u0211",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/wealthfolio/wealthfolio",
+   "path": "crates/ai/src/chat/provider_clients.rs",
+   "commit": "ac89eb02a0afa6ecc38e6220be7d9227aa3f8da9",
+   "stars": 10045,
+   "lastCommit": "2026-12-22T10:51:29.187292Z",
+   "files_in_repo": 1,
+   "id": "u0212",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/agno-agi/agno",
+   "path": "libs/agno/agno/models/anthropic/claude.py",
+   "commit": "3467250a14e94086e8d5a08d967b26fb33ef67da",
+   "stars": 43575,
+   "lastCommit": "2026-12-22T11:04:16.571138Z",
+   "files_in_repo": 1,
+   "id": "u0213",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sybil-solutions/local-studio",
+   "path": ".repos/effect-smol/packages/ai/anthropic/src/Generated.ts",
+   "commit": "f65c8af78582f741b62546c93d7c66439f0cd5b1",
+   "stars": 1877,
+   "lastCommit": "2026-12-22T09:06:55.454985Z",
+   "files_in_repo": 1,
+   "id": "u0214",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/timwuhaotian/the-pair",
+   "path": "src-tauri/src/llm/anthropic.rs",
+   "commit": "904b8cf032f6e72284c50c24a3b7fc79fbe866bf",
+   "stars": 379,
+   "lastCommit": "2026-12-22T04:13:54.082457Z",
+   "files_in_repo": 1,
+   "id": "u0215",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/gaozhangmin/boxplayer",
+   "path": "tauri-app/src/vendor/cc-switch/src/config/claudeProviderPresets.ts",
+   "commit": "6756c3c46075fb731500fd2d0f9bbba7c3be14d6",
+   "stars": 8280,
+   "lastCommit": "2026-12-22T10:55:47.80621Z",
+   "files_in_repo": 9,
+   "id": "u0216",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Abilityai/trinity",
+   "path": "src/backend/services/model_gateway.py",
+   "commit": "57bc6c1a3f4fe6af78af1c9f32bc2e0bf235ff09",
+   "stars": 887,
+   "lastCommit": "2026-12-22T09:43:54.732328Z",
+   "files_in_repo": 1,
+   "id": "u0217",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/waw666waw666/RegisterHub",
+   "path": "core/llm_context.py",
+   "commit": "25c35ca103b3d5b6cb7ae8b4d9aae0b8e0b41f06",
+   "stars": 545,
+   "lastCommit": "2026-12-22T05:42:38.797863Z",
+   "files_in_repo": 1,
+   "id": "u0218",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/opencrabs/opencrabs",
+   "path": "src/brain/provider/anthropic.rs",
+   "commit": "af772fe81623942706c15db54d168cda58db3a7c",
+   "stars": 1069,
+   "lastCommit": "2026-12-22T06:30:43.852545Z",
+   "files_in_repo": 1,
+   "id": "u0219",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/toeverything/AFFiNE",
+   "path": "packages/backend/native/src/runtime/backend_runtime/byok/probe.rs",
+   "commit": "168c75c38729bb73abfbfbdeee5a1148ff34b978",
+   "stars": 83165,
+   "lastCommit": "2026-12-22T08:08:18.491327Z",
+   "files_in_repo": 2,
+   "id": "u0220",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/coder/coder",
+   "path": "aibridge/intercept/messages/base.go",
+   "commit": "bd6ca2b002fce63d50e12f713b85fa51be5b1152",
+   "stars": 17698,
+   "lastCommit": "2026-12-22T11:04:14.74353Z",
+   "files_in_repo": 1,
+   "id": "u0221",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/molly554/whiteboard-ai-tutor",
+   "path": "bench/config.py",
+   "commit": "93357a43eba30127d250da009bd9b8d5b3da56e0",
+   "stars": 644,
+   "lastCommit": "2026-12-22T05:25:36.377311Z",
+   "files_in_repo": 1,
+   "id": "u0222",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Zeecka/AperiSolve",
+   "path": "aperisolve/static/js/ai_panel.js",
+   "commit": "b53377b6fcb9f34aebe759ce1bac6a2e7add7b54",
+   "stars": 886,
+   "lastCommit": "2026-12-22T03:49:01.732389Z",
+   "files_in_repo": 1,
+   "id": "u0223",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/linshenkx/prompt-optimizer",
+   "path": "packages/core/src/services/llm/adapters/anthropic-adapter.ts",
+   "commit": "6c3db2758b07bc3a8d90b7940288bb2116174d4a",
+   "stars": 43961,
+   "lastCommit": "2026-12-22T08:25:04.201089Z",
+   "files_in_repo": 1,
+   "id": "u0224",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/openagents-org/openagents",
+   "path": "packages/agent-connector/src/utils.js",
+   "commit": "90ebd7cebaf24d28db25f5d5f084a361fe07dedc",
+   "stars": 4580,
+   "lastCommit": "2026-12-22T11:03:47.667412Z",
+   "files_in_repo": 2,
+   "id": "u0225",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/cheaper-inference/OmniRoute",
+   "path": "open-sse/config/providers/registry/cheaperinference/index.ts",
+   "commit": "907ca1c61a18163ebf0949ebf48b821f4bbbdbec",
+   "stars": 95484,
+   "lastCommit": "2026-12-22T11:05:34.25779Z",
+   "files_in_repo": 15,
+   "id": "u0226",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Project-N-E-K-O/N.E.K.O",
+   "path": ".agent/skills/mcp-builder/scripts/evaluation.py",
+   "commit": "6692213c94828f2cf8b0f2addaacd1c088e81591",
+   "stars": 3364,
+   "lastCommit": "2026-12-22T11:01:54.478385Z",
+   "files_in_repo": 1,
+   "id": "u0227",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/slive777/OpenAver",
+   "path": "core/anthropic_client.py",
+   "commit": "f29128d10687fa26bfb66d7c339c9f2a9e1b608c",
+   "stars": 398,
+   "lastCommit": "2026-12-22T07:26:15.973813Z",
+   "files_in_repo": 1,
+   "id": "u0228",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/invoicerr-app/invoicerr",
+   "path": "frontend/translate-run.ts",
+   "commit": "58773162f3dd2b7e2273ea15feac487b73a77395",
+   "stars": 736,
+   "lastCommit": "2026-12-22T11:04:45.37531Z",
+   "files_in_repo": 1,
+   "id": "u0229",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/METR/hawk",
+   "path": "hawk/hawk/cli/setup/commands.py",
+   "commit": "4ff75846803c8d11b007e1b7be527b01428b237c",
+   "stars": 159,
+   "lastCommit": "2026-12-22T11:05:39.089168Z",
+   "files_in_repo": 1,
+   "id": "u0230",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/andymai/gridfinity-layout-tool",
+   "path": "api/_lib/docsAsk/title.ts",
+   "commit": "b3330f793d98e8a2fdb91f870a62eaccfddca81d",
+   "stars": 690,
+   "lastCommit": "2026-12-22T09:45:19.02432Z",
+   "files_in_repo": 3,
+   "id": "u0231",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Azgaar/Fantasy-Map-Generator",
+   "path": "src/services/assistant/provider/providers.ts",
+   "commit": "3cd1a6b599a6b56d35299fe92d0fa68199b5f754",
+   "stars": 6313,
+   "lastCommit": "2026-12-22T10:48:25.707162Z",
+   "files_in_repo": 2,
+   "id": "u0232",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/gadievron/raptor",
+   "path": "core/llm/providers.py",
+   "commit": "f0178ef93eaa8fbe2c2a7daa162a4ce495b7f07c",
+   "stars": 4142,
+   "lastCommit": "2026-12-22T10:29:03.982419Z",
+   "files_in_repo": 1,
+   "id": "u0233",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/athasdev/athas",
+   "path": "crates/ai_providers/src/connection.rs",
+   "commit": "33d6bc29f4bc1dfebac6efc18a338c9a1b2b5735",
+   "stars": 3366,
+   "lastCommit": "2026-12-22T03:14:07.922881Z",
+   "files_in_repo": 2,
+   "id": "u0234",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/current/matter",
+   "path": "evals/design-agent/run.ts",
+   "commit": "b16ad606ca287462c2cc0a19c39080b7c2f48bca",
+   "stars": 333,
+   "lastCommit": "2026-12-22T11:00:55.502018Z",
+   "files_in_repo": 1,
+   "id": "u0235",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/macro-inc/macro",
+   "path": "packages/teammate/behavior/agent/pi/models.ts",
+   "commit": "8d27174a725df4d697d1ea607f7533f270637d39",
+   "stars": 7147,
+   "lastCommit": "2026-12-22T06:21:50.928837Z",
+   "files_in_repo": 2,
+   "id": "u0236",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/archestra-ai/OpenAPPA",
+   "path": "appa-runtime/src/model/llm.rs",
+   "commit": "16923dba5d7d5ebf1b949dfbecd5c03e961d21d2",
+   "stars": 1699,
+   "lastCommit": "2026-12-22T11:03:39.168345Z",
+   "files_in_repo": 1,
+   "id": "u0237",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/notque/vexjoy-agent",
+   "path": "scripts/jev_alt_model.py",
+   "commit": "a77f84f7e646809204a6f76fe05634c42aee7054",
+   "stars": 457,
+   "lastCommit": "2026-12-22T09:56:01.44248Z",
+   "files_in_repo": 1,
+   "id": "u0238",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sympozium-ai/sympozium",
+   "path": "web/src/lib/celln-providers.ts",
+   "commit": "d555c20c77ab60dc8d408747b2f8f016ba14af36",
+   "stars": 686,
+   "lastCommit": "2026-12-22T11:01:18.968642Z",
+   "files_in_repo": 4,
+   "id": "u0239",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/BrowserMCP/mcp",
+   "path": "packages/mcp/eval/run.eval.ts",
+   "commit": "5ea4d2234abb824346f465eed713277f75ed6e2a",
+   "stars": 7529,
+   "lastCommit": "2026-12-22T09:02:14.392809Z",
+   "files_in_repo": 1,
+   "id": "u0240",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/microsoft/copilot-sdk",
+   "path": "python/e2e/_copilot_request_helpers.py",
+   "commit": "8db76d4eb77d3e26f4df8ae3d86d2d51cac086d2",
+   "stars": 10802,
+   "lastCommit": "2026-12-22T09:33:01.058574Z",
+   "files_in_repo": 1,
+   "id": "u0241",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/headroomlabs-ai/headroom",
+   "path": "headroom/copilot_auth.py",
+   "commit": "3a9f05c40b597b9e1769a499b3edd3f863aa6041",
+   "stars": 82431,
+   "lastCommit": "2026-12-22T10:47:05.219197Z",
+   "files_in_repo": 7,
+   "id": "u0242",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/shareAI-lab/learn-claude-code",
+   "path": "skills/agent-builder/scripts/init_agent.py",
+   "commit": "448c75bb596917ad196cc1fb7558f459c5c50fdd",
+   "stars": 81895,
+   "lastCommit": "2026-12-22T09:27:51.652454Z",
+   "files_in_repo": 2,
+   "id": "u0243",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/PromtEngineer/localGPT",
+   "path": "eval/judge.py",
+   "commit": "34f3107f56a88203859092312231b945a711c619",
+   "stars": 22181,
+   "lastCommit": "2026-12-22T05:37:36.329309Z",
+   "files_in_repo": 1,
+   "id": "u0244",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+   "path": "ai-bridge/services/prompt-enhancer.js",
+   "commit": "d4bfc26a0bbffd22627a81b74100208249536fce",
+   "stars": 8070,
+   "lastCommit": "2026-12-22T09:43:10.415622Z",
+   "files_in_repo": 1,
+   "id": "u0245",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jsgrrchg/NeverWrite",
+   "path": "apps/desktop/scripts/smoke-claude-runtime.mjs",
+   "commit": "aa11c7ecbe9ce16dfa33ba1648f3ebeae5abf67f",
+   "stars": 814,
+   "lastCommit": "2026-12-22T08:44:50.260303Z",
+   "files_in_repo": 1,
+   "id": "u0246",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/google/adk-recipes",
+   "path": "core/python/ambient-quality-agent/src/ambient_quality_agent/tools/review/agentic_reviewer/agent.py",
+   "commit": "ce78ae88bda82d7be685fc3373a764d8aae3b9e2",
+   "stars": 10814,
+   "lastCommit": "2026-12-22T10:52:05.025104Z",
+   "files_in_repo": 1,
+   "id": "u0247",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Tencent/WeKnora",
+   "path": "internal/models/providers/requesty.go",
+   "commit": "291ca9f57b02317636063ce4cb7bcaf701b6af20",
+   "stars": 39793,
+   "lastCommit": "2026-12-22T11:03:29.465274Z",
+   "files_in_repo": 1,
+   "id": "u0248",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/decolua/9router",
+   "path": "src/mitm/config.js",
+   "commit": "e6214d74f5830fb8f2301cdf449d471031f0e154",
+   "stars": 33607,
+   "lastCommit": "2026-12-22T11:04:54.793929Z",
+   "files_in_repo": 7,
+   "id": "u0249",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/BichengWang/RL-pricing",
+   "path": "rl/bench/policies/llm_portfolio.py",
+   "commit": "fcdb067ec9f091463bb901805ba447f7f664341f",
+   "stars": 335,
+   "lastCommit": "2026-12-22T10:59:27.952518Z",
+   "files_in_repo": 2,
+   "id": "u0250",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Cacti/cacti",
+   "path": ".github/scripts/ai_review.py",
+   "commit": "e7ac2216f880f3b87f8d0a59c286e2d94a8a4fbc",
+   "stars": 1908,
+   "lastCommit": "2026-12-22T10:55:36.02298Z",
+   "files_in_repo": 1,
+   "id": "u0251",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/fastcrw/crw",
+   "path": "crates/crw-extract/src/structured.rs",
+   "commit": "2095c6d1ac8e579d86c895d261a4b43b203cc674",
+   "stars": 1408,
+   "lastCommit": "2026-12-22T09:56:09.753752Z",
+   "files_in_repo": 2,
+   "id": "u0252",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/githubnext/projections",
+   "path": "tools/scripts/tokens/settings.py",
+   "commit": "24ad38bb11f186ed73bb4c8f70152fbc3d08900f",
+   "stars": 1401,
+   "lastCommit": "2026-12-22T11:06:13.043043Z",
+   "files_in_repo": 1,
+   "id": "u0253",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Seagey/couch-tv",
+   "path": "on-tv/android/app/src/main/java/dev/couchtv/ontv/AskWire.kt",
+   "commit": "15789c393504602d7fe2fa8b4aeb4b848029d866",
+   "stars": 2139,
+   "lastCommit": "2026-12-22T10:11:26.198073Z",
+   "files_in_repo": 2,
+   "id": "u0254",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/beenuar/AiSOC",
+   "path": "packages/aisoc-lite/src/llm.ts",
+   "commit": "90c5e4949b009e8bd55efd2514cc0f9dac126cf4",
+   "stars": 9299,
+   "lastCommit": "2026-12-22T11:04:56.492363Z",
+   "files_in_repo": 1,
+   "id": "u0255",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/codewhale-hq/Codewhale",
+   "path": "crates/engine/src/client/anthropic.rs",
+   "commit": "a09cc877ef35d52878702610abcc02a2a56442c6",
+   "stars": 41301,
+   "lastCommit": "2026-12-22T10:51:41.859906Z",
+   "files_in_repo": 3,
+   "id": "u0256",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/johnson7788/MultiUserClaw",
+   "path": "hermes-agent/hermes_cli/models.py",
+   "commit": "94d1f1925f185511112f4cf60a9927ac8dfd80c4",
+   "stars": 328,
+   "lastCommit": "2026-12-22T08:29:12.410499Z",
+   "files_in_repo": 2,
+   "id": "u0257",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Antseed/antseed",
+   "path": "apps/website/plugins/integrations-pages.ts",
+   "commit": "7b5323d796b4301ae0634bc7ed7c0d80f9d60da1",
+   "stars": 215,
+   "lastCommit": "2026-12-22T11:04:20.487595Z",
+   "files_in_repo": 1,
+   "id": "u0258",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Shikasar7/CicaTavern",
+   "path": "web/providers.js",
+   "commit": "a1b8a67da7aa8bd20fcb908e34556e8e8bb86bd0",
+   "stars": 162,
+   "lastCommit": "2026-12-22T07:09:42.895241Z",
+   "files_in_repo": 1,
+   "id": "u0259",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/op7418/CodePilot",
+   "path": "src/lib/provider-catalog.ts",
+   "commit": "7817ec47e60205620349aa7e2944bb5f3cc1407b",
+   "stars": 6555,
+   "lastCommit": "2026-12-22T08:20:04.660259Z",
+   "files_in_repo": 1,
+   "id": "u0260",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vastxie/99AI",
+   "path": "server/src/packs/model-anthropic/anthropic-messages.profiles.ts",
+   "commit": "59e213340d26e1840fa86c9b5f526477b60e85dd",
+   "stars": 1042,
+   "lastCommit": "2026-12-22T05:37:11.004655Z",
+   "files_in_repo": 1,
+   "id": "u0261",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Pal-AI-Lab/Coopanion",
+   "path": "packages/cortico-provider-coo/src/vendors.ts",
+   "commit": "d24a554b89ce1a5509cc1782e1e059a7ceadc67a",
+   "stars": 4277,
+   "lastCommit": "2026-12-22T09:41:48.998859Z",
+   "files_in_repo": 1,
+   "id": "u0262",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/AienTech/dossier",
+   "path": "src/lib/ai/providers/anthropic.ts",
+   "commit": "4810ce947a132941817d8b5eedad8906f440cb2f",
+   "stars": 6270,
+   "lastCommit": "2026-12-22T06:21:21.759029Z",
+   "files_in_repo": 1,
+   "id": "u0263",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/artbyjazi/autoclip",
+   "path": "backend/autoclip/providers/anthropic_provider.py",
+   "commit": "5d0eac36fa615b79dd2104083bf273a96f8d68bb",
+   "stars": 686,
+   "lastCommit": "2026-12-22T09:45:48.880239Z",
+   "files_in_repo": 1,
+   "id": "u0264",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/KitionAI/kition",
+   "path": "crates/kition-ai/src/engine/anthropic.rs",
+   "commit": "f3d06e41997b77b71fc2a5d46f0f84552af283b4",
+   "stars": 918,
+   "lastCommit": "2026-12-22T11:05:48.67873Z",
+   "files_in_repo": 1,
+   "id": "u0265",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/storytold/figcraft",
+   "path": "crates/agent/src/config.rs",
+   "commit": "b7d74073147f0162304c41f4d0c6a2c43261defb",
+   "stars": 6172,
+   "lastCommit": "2026-12-22T11:04:11.810887Z",
+   "files_in_repo": 1,
+   "id": "u0266",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/TsinHzl/kiro2cc-proxy",
+   "path": "src/anthropic/handlers/helpers.rs",
+   "commit": "73c6e7578356124b813542c8da83ed08e692f847",
+   "stars": 368,
+   "lastCommit": "2026-12-22T04:44:11.426523Z",
+   "files_in_repo": 2,
+   "id": "u0267",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/RouteWorks/RouterArena",
+   "path": "llm_inference/model_inference.py",
+   "commit": "6a4a5403138eb17da445c93a010356990dd60658",
+   "stars": 170,
+   "lastCommit": "2026-12-22T06:59:43.922194Z",
+   "files_in_repo": 1,
+   "id": "u0268",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/kusule1351-hue/thought-desk",
+   "path": "marketing/film/app.mjs",
+   "commit": "78a96b77496f78269fc9d069c7fc7d9186fb2b65",
+   "stars": 352,
+   "lastCommit": "2026-12-22T07:53:38.977572Z",
+   "files_in_repo": 4,
+   "id": "u0269",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/micro/go-micro",
+   "path": "model/anthropic/anthropic.go",
+   "commit": "7980157bd634393885a825578d966f5580b3d31e",
+   "stars": 23077,
+   "lastCommit": "2026-12-22T11:05:06.077248Z",
+   "files_in_repo": 1,
+   "id": "u0270",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ed-donner/llm_engineering",
+   "path": "week6/community-contributions/wine_pricer_waruts/agents/frontier_agent.py",
+   "commit": "d515a3a4a22c5c53eab1fbf33b52cef75929dc36",
+   "stars": 8314,
+   "lastCommit": "2026-12-22T08:24:18.4168Z",
+   "files_in_repo": 2,
+   "id": "u0271",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/0xPlaygrounds/rig",
+   "path": "crates/rig-core/src/providers/registry.rs",
+   "commit": "f0bbfdacd0f656df4570594ea19a75531b5bda7d",
+   "stars": 9515,
+   "lastCommit": "2026-12-22T11:01:39.687934Z",
+   "files_in_repo": 1,
+   "id": "u0272",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Dicklesworthstone/pi_agent_rust",
+   "path": "src/providers/anthropic.rs",
+   "commit": "d74a2506366178fe987c2f4ea3d6654ed3ce5001",
+   "stars": 2124,
+   "lastCommit": "2026-12-22T09:52:20.02892Z",
+   "files_in_repo": 2,
+   "id": "u0273",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Calcium-Ion/AstrLink",
+   "path": "core/internal/claudecli/fakeclaude/serve.go",
+   "commit": "5eb6697792ca348972decb360f40f403bc5949c8",
+   "stars": 675,
+   "lastCommit": "2026-12-22T10:54:45.857857Z",
+   "files_in_repo": 1,
+   "id": "u0274",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rsclaw-ai/rsclaw",
+   "path": "crates/rsclaw-provider/src/anthropic.rs",
+   "commit": "44cd96f59a5d865a76cc68b1515e49039536ca6b",
+   "stars": 209,
+   "lastCommit": "2026-12-22T10:59:40.883022Z",
+   "files_in_repo": 1,
+   "id": "u0275",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/StaysUp/agentbus",
+   "path": "gateway/gateway.go",
+   "commit": "ae96d1d8d982709d8da55e9b500a3e35b94c5084",
+   "stars": 787,
+   "lastCommit": "2026-12-22T10:48:23.222807Z",
+   "files_in_repo": 1,
+   "id": "u0276",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/omnirush-ai/omnirush-gui",
+   "path": "evals/packages/labs/src/claude-runtime-server.ts",
+   "commit": "76e7c8f08072ab14115be3568d7249314c374ae8",
+   "stars": 5178,
+   "lastCommit": "2026-12-22T10:16:04.769141Z",
+   "files_in_repo": 1,
+   "id": "u0277",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pydantic/logfire",
+   "path": "logfire-sdk/logfire/_internal/main.py",
+   "commit": "3a116b3b9d8c6a8fa72a0aca3f8056e6fc6e900e",
+   "stars": 4606,
+   "lastCommit": "2026-12-22T09:57:34.138438Z",
+   "files_in_repo": 1,
+   "id": "u0278",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/respanai/respan-gateway",
+   "path": "docs/assets/features-src/make.py",
+   "commit": "478113146f0e00c618db43a9da15e6f4565f17da",
+   "stars": 1616,
+   "lastCommit": "2026-12-22T09:07:32.694779Z",
+   "files_in_repo": 1,
+   "id": "u0279",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Fzkuji/OpenProgram",
+   "path": "openprogram/models/providers/adapters/anthropic/anthropic.py",
+   "commit": "8a5c50fedb22c448bafc725933343950cb177c68",
+   "stars": 482,
+   "lastCommit": "2026-12-22T06:48:03.766044Z",
+   "files_in_repo": 1,
+   "id": "u0280",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/KlausSchaefers/quant-ux",
+   "path": "src/ai/llm/Claude.js",
+   "commit": "661e29b216f2685d78247413af80d2daa5003256",
+   "stars": 2784,
+   "lastCommit": "2026-12-22T06:54:19.295285Z",
+   "files_in_repo": 1,
+   "id": "u0281",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/NanmiCoder/cc-haha",
+   "path": "src/services/api/claude.ts",
+   "commit": "69986084e48879b8ed15671b7286427403b22177",
+   "stars": 15905,
+   "lastCommit": "2026-12-22T09:47:26.713562Z",
+   "files_in_repo": 1,
+   "id": "u0282",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/HybridAIOne/hybridclaw",
+   "path": "scripts/benchmark-model-latency.mjs",
+   "commit": "02b98ea29a960de569d6f23ce8c965666c88f66e",
+   "stars": 166,
+   "lastCommit": "2026-12-22T07:56:36.60666Z",
+   "files_in_repo": 1,
+   "id": "u0283",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Ascendara/ascendara",
+   "path": "scripts/translate.py",
+   "commit": "857a7f8377499a9adc1ff10ccb839fd54ddd8dbb",
+   "stars": 371,
+   "lastCommit": "2026-12-22T09:30:13.770768Z",
+   "files_in_repo": 1,
+   "id": "u0284",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mark3labs/kit",
+   "path": "internal/models/providers.go",
+   "commit": "4bc1515f1329b9535b2075f440896dacdc08b397",
+   "stars": 162,
+   "lastCommit": "2026-12-22T10:44:27.774839Z",
+   "files_in_repo": 1,
+   "id": "u0285",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/raycast/extensions",
+   "path": "extensions/vocabuilder/src/lib/providers/anthropic.ts",
+   "commit": "467b376894b5e78f1dc9cb2aeaf76474662326ca",
+   "stars": 7910,
+   "lastCommit": "2026-12-22T11:05:32.994484Z",
+   "files_in_repo": 1,
+   "id": "u0286",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mttydev/miao",
+   "path": "crates/miao-engine/src/native_routes.rs",
+   "commit": "8adaabd1b49edaea122965c6c49ae6396487cbac",
+   "stars": 537,
+   "lastCommit": "2026-12-22T11:01:57.407785Z",
+   "files_in_repo": 1,
+   "id": "u0287",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/schmitech/orbit",
+   "path": "server/ai_services/implementations/moderation/anthropic_moderation_service.py",
+   "commit": "2f74f21ca7ebc34a6188be92cb8db06fa8de6ad8",
+   "stars": 378,
+   "lastCommit": "2026-12-22T10:27:26.740252Z",
+   "files_in_repo": 2,
+   "id": "u0288",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mitcad/Mitcad",
+   "path": "core/mcp/src/chat/api.rs",
+   "commit": "9a7ebead04f4b5bb7450cc3db4dd55df49fada7c",
+   "stars": 875,
+   "lastCommit": "2026-12-22T10:54:32.766358Z",
+   "files_in_repo": 1,
+   "id": "u0289",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/affaan-m/agentshield",
+   "path": "src/llm/client.ts",
+   "commit": "b0891303bdcd6037376a94263d45cfd2ff3dfb98",
+   "stars": 1546,
+   "lastCommit": "2026-12-22T06:12:20.065658Z",
+   "files_in_repo": 2,
+   "id": "u0290",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/yologdev/yoyo-evolve",
+   "path": "src/agent_builder.rs",
+   "commit": "d71a387b1fa08ffa7f4d8dec1dba806fcaa11958",
+   "stars": 1934,
+   "lastCommit": "2026-12-22T10:48:40.025031Z",
+   "files_in_repo": 2,
+   "id": "u0291",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/librecorsa/librecorsa",
+   "path": ".github/scripts/claude_review.py",
+   "commit": "0c8c1a1dbcf54fecdc40cc320063a0e1526a0b3b",
+   "stars": 497,
+   "lastCommit": "2026-12-22T10:31:23.761069Z",
+   "files_in_repo": 1,
+   "id": "u0292",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/spatney/rayfin-fabricator",
+   "path": "src-tauri/src/services/byok/catalog.rs",
+   "commit": "bee0d760b459001d275ba3721d3964f074d6d8b0",
+   "stars": 189,
+   "lastCommit": "2026-12-22T10:00:59.794947Z",
+   "files_in_repo": 2,
+   "id": "u0293",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/asklokesh/loki-mode",
+   "path": "loki-ts/src/runner/sdk_invoker.ts",
+   "commit": "c88528bf50e18365f02a986ea45c96aacfaf53f6",
+   "stars": 1140,
+   "lastCommit": "2026-12-22T10:51:38.380835Z",
+   "files_in_repo": 2,
+   "id": "u0294",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/tyron12233/CodeAssist",
+   "path": "services/agent-impl/src/main/kotlin/dev/ide/agent/impl/AnthropicProvider.kt",
+   "commit": "bb005ef80bbca05703c1fb1dfe3e0527e3bc576e",
+   "stars": 2358,
+   "lastCommit": "2026-12-22T11:03:44.341552Z",
+   "files_in_repo": 1,
+   "id": "u0295",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/microsoft/TokenEconomizer",
+   "path": "experiments/te_harness/swebench.py",
+   "commit": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+   "stars": 9577,
+   "lastCommit": "2026-12-22T08:43:44.08165Z",
+   "files_in_repo": 1,
+   "id": "u0296",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/discourse/discourse",
+   "path": "plugins/discourse-ai/lib/completions/llm_presets.rb",
+   "commit": "e5cb49e47c9a103ae046ea83e9a287af56f80e83",
+   "stars": 48214,
+   "lastCommit": "2026-12-22T11:05:34.158134Z",
+   "files_in_repo": 1,
+   "id": "u0297",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/danielmiessler/fabric",
+   "path": "internal/plugins/ai/anthropic/anthropic.go",
+   "commit": "6a95da89f3dbd0115c18d6367efb3478b5c81a65",
+   "stars": 45003,
+   "lastCommit": "2026-12-22T08:59:27.312025Z",
+   "files_in_repo": 1,
+   "id": "u0298",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hyperbrowserai/hyperbrowser-app-examples",
+   "path": "o5-automation/scripts/preflight.ts",
+   "commit": "4fdaa93d77edf6ae0cf1cdb3012cf38b331f7095",
+   "stars": 1953,
+   "lastCommit": "2026-12-22T05:20:41.105046Z",
+   "files_in_repo": 1,
+   "id": "u0299",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/wengzige/html-deck-editor",
+   "path": "src/lib/aiConfig.ts",
+   "commit": "8c0a7aa6defd3ae0925b845cdc61fddbbfa9c366",
+   "stars": 176,
+   "lastCommit": "2026-12-22T09:12:58.710883Z",
+   "files_in_repo": 1,
+   "id": "u0300",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/spider-rs/spider",
+   "path": "spider_agent_types/src/config.rs",
+   "commit": "5fd7f5de545f91b49e18d18fee5006f962cac11f",
+   "stars": 2899,
+   "lastCommit": "2026-12-22T09:12:55.564221Z",
+   "files_in_repo": 1,
+   "id": "u0301",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/anomalyco/models.dev",
+   "path": "packages/core/src/sync/providers/digitalocean.ts",
+   "commit": "8290d39942e758910f0b13eb3336bbcb9cefeffb",
+   "stars": 8035,
+   "lastCommit": "2026-12-22T11:02:04.433711Z",
+   "files_in_repo": 1,
+   "id": "u0302",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Notifuse/notifuse",
+   "path": "internal/service/llm_service.go",
+   "commit": "136d056b7d26221b7a58c4db6b422f6d8893871d",
+   "stars": 2341,
+   "lastCommit": "2026-12-22T08:00:49.570964Z",
+   "files_in_repo": 1,
+   "id": "u0303",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/getzep/zep",
+   "path": "benchmarks/agent-skills/enterpriseops-gym/src/eog/claude_sdk_agent.py",
+   "commit": "5e9f35d7c7dcc7eb1d92f180d9296f39a8c64de8",
+   "stars": 5052,
+   "lastCommit": "2026-12-22T08:10:11.787462Z",
+   "files_in_repo": 1,
+   "id": "u0304",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Oleafly/Oleafly",
+   "path": "src-tauri/src/agent.rs",
+   "commit": "2c74f656949ebd03fa626ff48a401d321697fed2",
+   "stars": 1457,
+   "lastCommit": "2026-12-22T11:02:03.312179Z",
+   "files_in_repo": 1,
+   "id": "u0305",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/clacky-ai/openclacky",
+   "path": "lib/clacky/client.rb",
+   "commit": "de359f9ce70153d233068703e4f0ff931bd090f4",
+   "stars": 1221,
+   "lastCommit": "2026-12-22T10:50:01.460065Z",
+   "files_in_repo": 2,
+   "id": "u0306",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/router-for-me/CLIProxyAPI",
+   "path": "internal/runtime/executor/claude_executor_request.go",
+   "commit": "fb3ba1e15de80ffc2465c635ce82f8e4fe70fe0d",
+   "stars": 61094,
+   "lastCommit": "2026-12-22T11:05:54.955971Z",
+   "files_in_repo": 4,
+   "id": "u0307",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/apache/airflow",
+   "path": "providers/anthropic/src/airflow/providers/anthropic/hooks/anthropic.py",
+   "commit": "bb12de5ee233f5f597eddf50bc3354424f61ebd1",
+   "stars": 48024,
+   "lastCommit": "2026-12-22T11:05:40.602873Z",
+   "files_in_repo": 1,
+   "id": "u0308",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/1jehuang/jcode",
+   "path": "crates/jcode-app-core/src/network_retry.rs",
+   "commit": "ef86205d9bd879d3df669ea2abbe6dcd9287d0c1",
+   "stars": 23425,
+   "lastCommit": "2026-12-22T11:04:33.828016Z",
+   "files_in_repo": 3,
+   "id": "u0309",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ProfSynapse/nexus",
+   "path": "src/services/llm/adapters/anthropic/AnthropicAdapter.ts",
+   "commit": "45a0fa2276beeb5d4cc07134bd94c145e320bae6",
+   "stars": 161,
+   "lastCommit": "2026-12-22T04:06:49.286785Z",
+   "files_in_repo": 1,
+   "id": "u0310",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Louis-CFM/coucou",
+   "path": "windows/src-tauri/src/claude.rs",
+   "commit": "976f5fbbc9637c484beb33d29444079bc4a521af",
+   "stars": 7735,
+   "lastCommit": "2026-12-22T10:53:42.202567Z",
+   "files_in_repo": 1,
+   "id": "u0311",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ax-llm/ax",
+   "path": "tools/axir/extractors/axai-goldens.ts",
+   "commit": "21205f98be12ed598c68c00337fcf92cf984c93a",
+   "stars": 3014,
+   "lastCommit": "2026-12-22T05:37:52.379247Z",
+   "files_in_repo": 2,
+   "id": "u0312",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/electron/fiddle",
+   "path": "packages/app/tools/i18n-translate.mjs",
+   "commit": "86e1c1f1648e7705d21ccf8a82da1dfe7ae8f5ea",
+   "stars": 7803,
+   "lastCommit": "2026-12-22T10:55:56.575201Z",
+   "files_in_repo": 1,
+   "id": "u0313",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Jakubantalik/Libraries.dev",
+   "path": "services/studio-agent/handler.ts",
+   "commit": "d25a1ec56affa146096b509626b2eb87ce8d1587",
+   "stars": 5545,
+   "lastCommit": "2026-12-22T07:19:49.761256Z",
+   "files_in_repo": 1,
+   "id": "u0314",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/datadrivenconstruction/OpenConstructionERP",
+   "path": "backend/app/modules/ai/ai_client.py",
+   "commit": "4be6d2fb8091d53eaf8549b6f43e8499bdb2051b",
+   "stars": 1728,
+   "lastCommit": "2026-12-22T11:00:36.638577Z",
+   "files_in_repo": 1,
+   "id": "u0315",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zj-unicom-ai/UniEmployee",
+   "path": "desktop-workspace/evals/packages/labs/src/acme-upstream.mjs",
+   "commit": "49a9b8c47d97281078d38b202bd9aa69c7f72549",
+   "stars": 1024,
+   "lastCommit": "2026-12-22T05:25:41.119912Z",
+   "files_in_repo": 3,
+   "id": "u0316",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/different-ai/openwork",
+   "path": "evals/worlds/member-usage-page.ts",
+   "commit": "b998d4aaa5f99268d20ddcc20fd866ad2e448109",
+   "stars": 24844,
+   "lastCommit": "2026-12-22T11:00:12.254648Z",
+   "files_in_repo": 3,
+   "id": "u0317",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/charmbracelet/fantasy",
+   "path": "providers/anthropic/anthropic.go",
+   "commit": "646b6fd1eaa8f39e7c9db74c84720c13d950faac",
+   "stars": 1105,
+   "lastCommit": "2026-12-22T10:10:41.203795Z",
+   "files_in_repo": 1,
+   "id": "u0318",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/HKUDS/DeepTutor",
+   "path": "deeptutor/services/llm/provider_core/anthropic_provider.py",
+   "commit": "37d9d984683e014a17c01751baf391dbe2933eec",
+   "stars": 68597,
+   "lastCommit": "2026-12-22T10:51:24.865446Z",
+   "files_in_repo": 1,
+   "id": "u0319",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/caioricciuti/duck-ui",
+   "path": "src/lib/duckBrain/providers/anthropic.provider.ts",
+   "commit": "bbaafbfecf15b7c3ee6de0c35d82f78fd0b9b3a8",
+   "stars": 668,
+   "lastCommit": "2026-12-22T07:29:14.887596Z",
+   "files_in_repo": 1,
+   "id": "u0320",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lidge-jun/opencodex",
+   "path": "src/web-search/index.ts",
+   "commit": "207a0684f1f8859bb882dfdd07e2fae3101f6a5f",
+   "stars": 19163,
+   "lastCommit": "2026-12-22T11:06:07.139492Z",
+   "files_in_repo": 4,
+   "id": "u0321",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sumatrapdfreader/sumatrapdf",
+   "path": "cmd/trans-dl.ts",
+   "commit": "49a269b22688299278f8ecdbff71afe7f48cca64",
+   "stars": 18314,
+   "lastCommit": "2026-12-22T11:04:33.003366Z",
+   "files_in_repo": 1,
+   "id": "u0322",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/tong-io/tongflow",
+   "path": "src/lib/agent/anthropic-chat.ts",
+   "commit": "726650bc5cf91ee8cc3eb913d6ce77ee9a193276",
+   "stars": 976,
+   "lastCommit": "2026-12-22T06:43:57.534767Z",
+   "files_in_repo": 1,
+   "id": "u0323",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vllm-project/semantic-router",
+   "path": "src/training/model_classifier/modality_routing_classifier/label_audit/audit_lib/api_judge.py",
+   "commit": "7e4afb38a04acd7db1fb7189f2b0a359ad76e7e9",
+   "stars": 6837,
+   "lastCommit": "2026-12-22T11:06:00.065661Z",
+   "files_in_repo": 1,
+   "id": "u0324",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/fuzhengwei/WaLiAPI",
+   "path": "src-tauri/src/server/handlers.rs",
+   "commit": "3fcc40f0afad2c2223cf90c59ab302a700df7388",
+   "stars": 183,
+   "lastCommit": "2026-12-22T06:37:05.896998Z",
+   "files_in_repo": 1,
+   "id": "u0325",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ranxianglei/billion-context",
+   "path": "src/server/handle.ts",
+   "commit": "9f34c07c5ddfbf42343d6a36b4376e1644526485",
+   "stars": 9620,
+   "lastCommit": "2026-12-22T11:04:13.117135Z",
+   "files_in_repo": 2,
+   "id": "u0326",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/webbrain-one/webbrain",
+   "path": "src/chrome/src/providers/anthropic.js",
+   "commit": "2d98af56cf727138dd608f5a393d14c77daaa427",
+   "stars": 1922,
+   "lastCommit": "2026-12-22T10:44:28.735246Z",
+   "files_in_repo": 2,
+   "id": "u0327",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/datahub-project/datahub",
+   "path": ".github/scripts/docs_impact_check.py",
+   "commit": "d6ed43f9412a503ad6216e9db04a63b32f11a8bc",
+   "stars": 13151,
+   "lastCommit": "2026-12-22T11:00:02.076928Z",
+   "files_in_repo": 2,
+   "id": "u0328",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/niyouqianma/workbuddy2api-hub",
+   "path": "backend/wb_classic_aliases.py",
+   "commit": "0607710ed269253cc1511176d11cc1cf1602fe03",
+   "stars": 896,
+   "lastCommit": "2026-12-22T10:14:31.812705Z",
+   "files_in_repo": 2,
+   "id": "u0329",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/gopkg-dev/damail",
+   "path": "server/src/services/ai.ts",
+   "commit": "ca7faefbbc9500b683531477f00fe4b3f1707698",
+   "stars": 273,
+   "lastCommit": "2026-12-22T11:02:34.051476Z",
+   "files_in_repo": 1,
+   "id": "u0330",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Prism-Shadow/penguin-harness",
+   "path": "library/model/src/model-catalog/catalog.ts",
+   "commit": "e063b9d7007cbe2e91510be98ba3ad1c7b759469",
+   "stars": 4096,
+   "lastCommit": "2026-12-22T11:00:55.142749Z",
+   "files_in_repo": 1,
+   "id": "u0331",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/langfuse/langfuse",
+   "path": "web/src/__e2e__/ai-gateway/anthropic.gatewaye2e.ts",
+   "commit": "d60d85dc555ad78789e227dc56073feda7b7ab53",
+   "stars": 38891,
+   "lastCommit": "2026-12-22T11:03:49.264094Z",
+   "files_in_repo": 2,
+   "id": "u0332",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/every-app/every-app",
+   "path": "packages/sdk/src/internal/catalog/inference.ts",
+   "commit": "a0a61564f54e3eb1c69dd23c0397cc3643fdc669",
+   "stars": 1456,
+   "lastCommit": "2026-12-22T10:59:42.291463Z",
+   "files_in_repo": 1,
+   "id": "u0333",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Hongyang-Du/code_as_pixels",
+   "path": "src/code_as_pixels/vlm/client.py",
+   "commit": "b6ba06eb1b5cb0023f380eb6eba50ba6d298f7f9",
+   "stars": 338,
+   "lastCommit": "2026-12-22T04:52:21.729183Z",
+   "files_in_repo": 1,
+   "id": "u0334",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Genesis-Embodied-AI/genesis-world",
+   "path": ".github/workflows/scripts/guidelines_bot.py",
+   "commit": "27f97f223556b8b09cf9dc461174cd88d160ea57",
+   "stars": 30499,
+   "lastCommit": "2026-12-22T11:00:08.51623Z",
+   "files_in_repo": 1,
+   "id": "u0335",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/SakanaAI/fugu",
+   "path": "demos/rubik/rubik_compare.py",
+   "commit": "7b8ad79d7143f9e1eed484dc3846f44369516f63",
+   "stars": 1063,
+   "lastCommit": "2026-12-22T06:45:27.939762Z",
+   "files_in_repo": 1,
+   "id": "u0336",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/seek0999v2/Polaris",
+   "path": "server/src/assistant.ts",
+   "commit": "b8c1e9f7628e2548569f4cdb8aaad7bb5050b94d",
+   "stars": 855,
+   "lastCommit": "2026-12-22T09:13:24.921679Z",
+   "files_in_repo": 1,
+   "id": "u0337",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MiniMax-AI/minimax-code",
+   "path": "third_party/pi-mono/packages/ai/src/providers/anthropic.ts",
+   "commit": "83d6ef829e74471eef2ab0adfac9fad361c71967",
+   "stars": 3975,
+   "lastCommit": "2026-12-22T05:13:09.988772Z",
+   "files_in_repo": 1,
+   "id": "u0338",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sunlabuiuc/PyHealth",
+   "path": "pyhealth/autoimprove/utils/llm.py",
+   "commit": "97a6e8881c656f49d03fb031f29da04d3cb417b0",
+   "stars": 1733,
+   "lastCommit": "2026-12-22T10:55:39.66457Z",
+   "files_in_repo": 1,
+   "id": "u0339",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/can1357/oh-my-pi",
+   "path": "packages/metaharness/agent/pi_upstream.py",
+   "commit": "be147d68974acc08927a1f8597ede6ca68c3dc1d",
+   "stars": 41696,
+   "lastCommit": "2026-12-22T11:05:30.439989Z",
+   "files_in_repo": 3,
+   "id": "u0340",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/SuperJJ007/CSSwitch",
+   "path": "desktop/gateway/src/server/inference_dispatch.rs",
+   "commit": "2e1f3be3fb50564aa7a67cb607ea42b740395f07",
+   "stars": 498,
+   "lastCommit": "2026-12-22T05:11:12.892245Z",
+   "files_in_repo": 4,
+   "id": "u0341",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/emcie-co/parlant",
+   "path": "src/parlant/adapters/nlp/anthropic_service.py",
+   "commit": "81f79b7bb4df47569cb70d429bbe5c32d2631925",
+   "stars": 18425,
+   "lastCommit": "2026-12-22T08:19:05.988575Z",
+   "files_in_repo": 1,
+   "id": "u0342",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Opentrons/opentrons",
+   "path": "opentrons-ai-server/api/domain/anthropic_predict.py",
+   "commit": "fe597a856778326790c98dfa79a59777077067c2",
+   "stars": 547,
+   "lastCommit": "2026-12-22T10:52:55.873488Z",
+   "files_in_repo": 1,
+   "id": "u0343",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/SethRobinson/aitools_client",
+   "path": "Assets/RT/AI/AnthropicAITextCompletionManager.cs",
+   "commit": "f4e0b8abba94c9721e82922c67a9dc553d599076",
+   "stars": 191,
+   "lastCommit": "2026-12-22T04:00:52.499531Z",
+   "files_in_repo": 2,
+   "id": "u0344",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dl1683/irys-stateful-swarms",
+   "path": "benchmarks/delta/run_delta.py",
+   "commit": "df4904836f9132288ecc110192798d59ab00f943",
+   "stars": 272,
+   "lastCommit": "2026-12-22T10:20:29.788997Z",
+   "files_in_repo": 2,
+   "id": "u0345",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ludwig-ai/ludwig",
+   "path": "ludwig/config_generation.py",
+   "commit": "5ebecc6918423155fbc8d06e11045fa9617f794d",
+   "stars": 11792,
+   "lastCommit": "2026-12-22T09:14:19.011792Z",
+   "files_in_repo": 1,
+   "id": "u0346",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rpanigrahi222/intruth-factcheck",
+   "path": "realtime-factcheck/src/background/service-worker-ex.js",
+   "commit": "486dfc96e866f3b324753011c037b2778dd5b6d3",
+   "stars": 674,
+   "lastCommit": "2026-12-22T10:25:04.574651Z",
+   "files_in_repo": 1,
+   "id": "u0347",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/FujiwaraChoki/supoclip",
+   "path": "backend/src/agent/loop.py",
+   "commit": "1e94b85904e5cff25b6fa637b12e6ab0ee4ab5e7",
+   "stars": 4585,
+   "lastCommit": "2026-12-22T10:10:51.417535Z",
+   "files_in_repo": 1,
+   "id": "u0348",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MultiQC/MultiQC",
+   "path": "multiqc/utils/config_schema.py",
+   "commit": "bc2459c738f51f00f75985e9b3fcd52ea680a3fc",
+   "stars": 1515,
+   "lastCommit": "2026-12-22T10:44:36.045588Z",
+   "files_in_repo": 1,
+   "id": "u0349",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/argonne-lcf/ChemGraph",
+   "path": "src/chemgraph/models/supported_models.py",
+   "commit": "1ec63ef82b1894f23b2503e5227537090f0d63d4",
+   "stars": 177,
+   "lastCommit": "2026-12-22T10:23:35.501758Z",
+   "files_in_repo": 2,
+   "id": "u0350",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/realiti4/claude-swap",
+   "path": "src/claude_swap/oauth.py",
+   "commit": "1d3669b95d75353049595ea0800f4aa5a96cc639",
+   "stars": 5482,
+   "lastCommit": "2026-12-22T09:22:09.226129Z",
+   "files_in_repo": 1,
+   "id": "u0351",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pipeshub-ai/pipeshub-ai",
+   "path": "backend/python/harness_core/models/transports/anthropic.py",
+   "commit": "39f64a8adcce4d24737c208096f89ecc505fbc68",
+   "stars": 4217,
+   "lastCommit": "2026-12-22T11:05:52.105041Z",
+   "files_in_repo": 1,
+   "id": "u0352",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/puritysb/AgentDeck",
+   "path": "bridge/src/apme/runner.ts",
+   "commit": "248bf44a697440ea1541e87aa10204512b575f09",
+   "stars": 318,
+   "lastCommit": "2026-12-22T06:00:26.174135Z",
+   "files_in_repo": 1,
+   "id": "u0353",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Mercor-Intelligence/archipelago",
+   "path": "agents/runner/utils/anthropic_direct.py",
+   "commit": "888cfeef61d2b2244e9db2abd33d4241aa155c85",
+   "stars": 313,
+   "lastCommit": "2026-12-22T10:07:21.436169Z",
+   "files_in_repo": 1,
+   "id": "u0354",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dafthunk-com/dafthunk",
+   "path": "apps/api/src/durable-objects/agent-llm.ts",
+   "commit": "118eca42d2d6c6e42e88000c378e1915750b2617",
+   "stars": 154,
+   "lastCommit": "2026-12-22T09:04:13.857431Z",
+   "files_in_repo": 1,
+   "id": "u0355",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Pilipala9919/MarcoMovie",
+   "path": "android-mobile/src/main/java/com/pilipala/marcomovie/AiAuthManager.java",
+   "commit": "cb47818fd1b5faa3c1ff4ac2be662e5dc2fe97cc",
+   "stars": 2289,
+   "lastCommit": "2026-12-22T11:02:48.651149Z",
+   "files_in_repo": 1,
+   "id": "u0356",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/PawanOsman/OpenCursor",
+   "path": "packages/core/src/agent/oauth/claude.ts",
+   "commit": "1e686b5fb096cedef3d4d38ce193f03d459c5961",
+   "stars": 6055,
+   "lastCommit": "2026-12-22T04:53:02.746823Z",
+   "files_in_repo": 2,
+   "id": "u0357",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/crewAIInc/crewAI",
+   "path": "lib/crewai/src/crewai/llms/providers/anthropic/completion.py",
+   "commit": "052f43e4652c866d9963f3e87cebce0b5d50ec87",
+   "stars": 62125,
+   "lastCommit": "2026-12-22T10:59:47.846086Z",
+   "files_in_repo": 1,
+   "id": "u0358",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zed-industries/zed",
+   "path": "crates/copilot_chat/src/copilot_chat.rs",
+   "commit": "424843ec7fd80495be12ed3d7daaa4f4dbc4dacf",
+   "stars": 97367,
+   "lastCommit": "2026-12-22T11:04:54.481817Z",
+   "files_in_repo": 3,
+   "id": "u0359",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vivizzz007/vivi-music",
+   "path": "app/src/main/kotlin/com/music/vivi/ui/screens/settings/AiSettings.kt",
+   "commit": "59f6148d93acd6ee9f2efee02407ef9f24db710d",
+   "stars": 4443,
+   "lastCommit": "2026-12-22T10:17:20.755927Z",
+   "files_in_repo": 1,
+   "id": "u0360",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/withcoral/coral",
+   "path": "crates/coral-identifier/validate_words.py",
+   "commit": "27d95535dedf3c7c47a0ba993798e4d7dbbb11c8",
+   "stars": 5053,
+   "lastCommit": "2026-12-22T11:00:10.350099Z",
+   "files_in_repo": 1,
+   "id": "u0361",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ithtelab/workbuddy-manager",
+   "path": "dev/verify_responses_e2e.py",
+   "commit": "12e2eac1492133c3591f1372526d5658cd6203f6",
+   "stars": 3650,
+   "lastCommit": "2026-12-22T10:59:28.104296Z",
+   "files_in_repo": 1,
+   "id": "u0362",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MemTensor/memmy-agent",
+   "path": "Memory/src/model/llm.ts",
+   "commit": "a83299816e277ed10bc19becf0b4b44f9bbc2c29",
+   "stars": 2416,
+   "lastCommit": "2026-12-22T10:50:26.547406Z",
+   "files_in_repo": 1,
+   "id": "u0363",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Infisical/infisical",
+   "path": "frontend/src/pages/v4/data/agent-vault/demo.ts",
+   "commit": "f7a26b80e031ede5bb764b766eabad9d4d3c6d79",
+   "stars": 34368,
+   "lastCommit": "2026-12-22T10:58:06.710797Z",
+   "files_in_repo": 1,
+   "id": "u0364",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/posit-dev/chatlas",
+   "path": "chatlas/_provider_posit.py",
+   "commit": "01e024fe2b441274794b45cf9c5733ddef0fd7ac",
+   "stars": 180,
+   "lastCommit": "2026-12-22T10:23:46.5002Z",
+   "files_in_repo": 3,
+   "id": "u0365",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/koala73/worldmonitor",
+   "path": "server/_shared/llm-anthropic.ts",
+   "commit": "4d48782c574c2bf777a3f9b0a3a4426ec4a7be27",
+   "stars": 95957,
+   "lastCommit": "2026-12-22T10:40:39.423244Z",
+   "files_in_repo": 3,
+   "id": "u0366",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/manojmallick/sigmap",
+   "path": "scripts/lib/agent-ab-api.mjs",
+   "commit": "51926dcb0fd272a386984c87dbe94039b0f88d5f",
+   "stars": 656,
+   "lastCommit": "2026-12-22T09:02:04.574223Z",
+   "files_in_repo": 1,
+   "id": "u0367",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ag-grid/ag-grid",
+   "path": "external/ag-shared/scripts/l10n/review-translations.mjs",
+   "commit": "1035182c2fe913c1ab3ec5f466554c307f6546c8",
+   "stars": 15721,
+   "lastCommit": "2026-12-22T11:03:43.706563Z",
+   "files_in_repo": 1,
+   "id": "u0368",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/paradigmxyz/centaur",
+   "path": "crates/centaur-brain/src/server.rs",
+   "commit": "cc8ce2e1c8290bd8d15bbeb1b374d9ba93a17aa3",
+   "stars": 1502,
+   "lastCommit": "2026-12-22T10:24:05.075943Z",
+   "files_in_repo": 1,
+   "id": "u0369",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/daveebbelaar/ai-cookbook",
+   "path": "models/jev/10-speed-comparison.py",
+   "commit": "84748d7a076c2ef3ab751435e80bf419b1c9ca61",
+   "stars": 4754,
+   "lastCommit": "2026-12-22T05:43:31.154202Z",
+   "files_in_repo": 1,
+   "id": "u0370",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/JuliusBrussee/caveman",
+   "path": "proxy/internal/cloudlink/link.go",
+   "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+   "stars": 128063,
+   "lastCommit": "2026-12-22T06:56:50.169457Z",
+   "files_in_repo": 1,
+   "id": "u0371",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/balapriyac/data-science-tutorials",
+   "path": "building-your-first-ai-agent/human_in_the_loop_gatekeeper.py",
+   "commit": "3b1fa8bd8b31d165ce0f7accb4154f5ac94424af",
+   "stars": 675,
+   "lastCommit": "2026-12-22T04:45:16.175957Z",
+   "files_in_repo": 4,
+   "id": "u0372",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Zoo-Code-Org/Zoo-Code",
+   "path": "src/api/providers/anthropic.ts",
+   "commit": "8f3b2c21eedd5545aa55132e78fdcdd2b058decf",
+   "stars": 2202,
+   "lastCommit": "2026-12-22T10:52:17.043523Z",
+   "files_in_repo": 1,
+   "id": "u0373",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zts212653/clowder-ai",
+   "path": "scripts/anthropic-proxy.mjs",
+   "commit": "e6478174c0662294b0f48beafb075edb8afa2eb4",
+   "stars": 4353,
+   "lastCommit": "2026-12-22T08:16:59.686108Z",
+   "files_in_repo": 1,
+   "id": "u0374",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/nitrocloudofficial/nitrostack",
+   "path": "sample-apps/Foray/agents/llm.py",
+   "commit": "df62000fdaa942e36053a0ec6d3edae244faf3cb",
+   "stars": 2561,
+   "lastCommit": "2026-12-22T04:44:24.430741Z",
+   "files_in_repo": 2,
+   "id": "u0375",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/nirholas/XActions",
+   "path": "xspace-agents/agent-voice-chat/providers/claude.js",
+   "commit": "9c63637d4e002f74f369e9bfb8bcfe50493ca2aa",
+   "stars": 694,
+   "lastCommit": "2026-12-22T08:28:52.368186Z",
+   "files_in_repo": 3,
+   "id": "u0376",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/yusufkaraaslan/Skill_Seekers",
+   "path": "src/skill_seekers/cli/agent_client.py",
+   "commit": "64140df0668dc5bfe2409ae68b74701248247c99",
+   "stars": 15539,
+   "lastCommit": "2026-12-22T07:50:24.066333Z",
+   "files_in_repo": 1,
+   "id": "u0377",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jnMetaCode/agency-orchestrator",
+   "path": "website/src/lib/studio.ts",
+   "commit": "dbda047e420d05ecc1f0b8d00b7bfda7aac727f3",
+   "stars": 2574,
+   "lastCommit": "2026-12-22T03:27:09.05899Z",
+   "files_in_repo": 4,
+   "id": "u0378",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/stanfordnlp/dspy",
+   "path": "dspy/_vendor/lm15/access.py",
+   "commit": "58e19f92fea581b5d8c4d10f105a3366cf1c090f",
+   "stars": 39604,
+   "lastCommit": "2026-12-22T11:04:43.980569Z",
+   "files_in_repo": 1,
+   "id": "u0379",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Eynzof/Hermes-CN-Desktop",
+   "path": "web/src/routes/settings-models-section.tsx",
+   "commit": "20ed1227ab66740d3d5a0f388d07ea14f5cd8225",
+   "stars": 1846,
+   "lastCommit": "2026-12-22T10:11:40.002229Z",
+   "files_in_repo": 2,
+   "id": "u0380",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hyperlink-academy/leaflet",
+   "path": "src/review/signals/contentLlm.ts",
+   "commit": "f8db533e88c8cfcb62a836ccb4d9967a7c888933",
+   "stars": 526,
+   "lastCommit": "2026-12-22T09:52:14.279759Z",
+   "files_in_repo": 1,
+   "id": "u0381",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/badrisnarayanan/antigravity-claude-proxy",
+   "path": "src/server.js",
+   "commit": "89492606b7f39281047e54941c2ce334a4977c20",
+   "stars": 4146,
+   "lastCommit": "2026-12-22T09:22:04.579847Z",
+   "files_in_repo": 1,
+   "id": "u0382",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/NVIDIA-AI-Blueprints/video-search-and-summarization",
+   "path": ".github/skill-eval/model_config.py",
+   "commit": "a2d7067ac8314eadb417348e456d6c7d757c8335",
+   "stars": 2045,
+   "lastCommit": "2026-12-22T10:57:50.644691Z",
+   "files_in_repo": 1,
+   "id": "u0383",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Significant-Gravitas/AutoGPT",
+   "path": ".github/workflows/scripts/readme_translation_sync.py",
+   "commit": "cf5e4432042b369ea1178d1f9a17bc707ef8e0d1",
+   "stars": 188665,
+   "lastCommit": "2026-12-22T11:04:25.906789Z",
+   "files_in_repo": 2,
+   "id": "u0384",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/future-agi/omega",
+   "path": "packages/computer-use-provider/src/native-anthropic.ts",
+   "commit": "241f9171836792a939651614240def1b0e3cea93",
+   "stars": 2660,
+   "lastCommit": "2026-12-22T11:04:37.101426Z",
+   "files_in_repo": 2,
+   "id": "u0385",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hank9999/kiro.rs",
+   "path": "src/anthropic/handlers.rs",
+   "commit": "3c9723fc8968c2aa1c4a5eb131bf2bcd45358117",
+   "stars": 2030,
+   "lastCommit": "2026-12-22T08:36:29.573142Z",
+   "files_in_repo": 1,
+   "id": "u0386",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sammcj/ingest",
+   "path": "token/anthropic.go",
+   "commit": "9a8ca07e5562ce8280425d8b8a7d1472038e6a9e",
+   "stars": 390,
+   "lastCommit": "2026-12-22T05:56:19.728603Z",
+   "files_in_repo": 1,
+   "id": "u0387",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/eust-w/opengeniemaster",
+   "path": "opengeniemaster/agents/llm_agent.py",
+   "commit": "81b2cf1d8d7227e5caae5e68f3177878782a643e",
+   "stars": 506,
+   "lastCommit": "2026-12-22T05:46:24.690518Z",
+   "files_in_repo": 1,
+   "id": "u0388",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ginlix-ai/LangAlpha",
+   "path": "src/server/services/llm/key_probe.py",
+   "commit": "5eec2f7af52c87509f27d929433f1ffa74a34703",
+   "stars": 2427,
+   "lastCommit": "2026-12-22T11:03:29.825931Z",
+   "files_in_repo": 2,
+   "id": "u0389",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vrgamegirl19/comfyui-vrgamedevgirl",
+   "path": "llm/api.py",
+   "commit": "d4562980ed9e76f2b8c9ba54440d767de50ae34b",
+   "stars": 984,
+   "lastCommit": "2026-12-22T05:28:57.870015Z",
+   "files_in_repo": 1,
+   "id": "u0390",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/oracle-devrel/oracle-ai-developer-hub",
+   "path": "apps/appbooks/agent_memory_checklist/claude.py",
+   "commit": "b93959d20a890e5ebfae89a0ba8c71cac5b9ca4b",
+   "stars": 4524,
+   "lastCommit": "2026-12-22T10:34:01.141401Z",
+   "files_in_repo": 1,
+   "id": "u0391",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/greyhaven-ai/autocontext",
+   "path": "autocontext/src/autocontext/providers/anthropic.py",
+   "commit": "f8711194be3d1ba8a408f2fb3698bdd94934c128",
+   "stars": 1357,
+   "lastCommit": "2026-12-22T07:17:38.974262Z",
+   "files_in_repo": 2,
+   "id": "u0392",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/adithya-s-k/FineEnvs",
+   "path": "10-design-world/envs/designgym/rollout.py",
+   "commit": "fee6f71a70d0df315c2e2712859eb15689968b3a",
+   "stars": 666,
+   "lastCommit": "2026-12-22T06:55:06.391606Z",
+   "files_in_repo": 6,
+   "id": "u0393",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ChatGPTBox-dev/chatGPTBox",
+   "path": "src/services/apis/claude-api.mjs",
+   "commit": "07c8042fda8a7d3a8093d28a9446099daeb76357",
+   "stars": 10802,
+   "lastCommit": "2026-12-22T08:53:41.785181Z",
+   "files_in_repo": 1,
+   "id": "u0394",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/tontinton/maki",
+   "path": "maki-providers/src/providers/anthropic/mod.rs",
+   "commit": "d3c5768e39814b7beed979c8be975ce3d24041e0",
+   "stars": 1600,
+   "lastCommit": "2026-12-22T10:57:40.563613Z",
+   "files_in_repo": 4,
+   "id": "u0395",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jwuthri-cloud/Tracely-ai",
+   "path": "demo/demo_anthropic.py",
+   "commit": "8c5c3d7e4ace9d8e2735049c8cfb8a4d91a6e1d4",
+   "stars": 841,
+   "lastCommit": "2026-12-22T09:09:39.068461Z",
+   "files_in_repo": 1,
+   "id": "u0396",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/davidondrej/cloudroom",
+   "path": "gui/plugins/accounts/src/claude.ts",
+   "commit": "da9c075a8d371a141ce65e72569765d1e296d7d4",
+   "stars": 2877,
+   "lastCommit": "2026-12-22T10:14:08.286799Z",
+   "files_in_repo": 2,
+   "id": "u0397",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/nudgebee/nudgebee",
+   "path": "llm/llm-server/llms/runtime/llm_config.go",
+   "commit": "30d3323a7efd493da87d6a9fb0f4fb41fe12d19f",
+   "stars": 523,
+   "lastCommit": "2026-12-22T11:05:04.310282Z",
+   "files_in_repo": 1,
+   "id": "u0398",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/RelayPlane/proxy",
+   "path": "src/standalone-proxy.ts",
+   "commit": "85e22bf81bf53b638087ca5eaafa46a6c710bae8",
+   "stars": 212,
+   "lastCommit": "2026-12-22T10:56:09.726238Z",
+   "files_in_repo": 3,
+   "id": "u0399",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/once-ui-system/core",
+   "path": "benchmarks/agent-operate/runner/run.mjs",
+   "commit": "774fcbc78d9aa24b4a7b493cf2fe59afb85ddfc2",
+   "stars": 276,
+   "lastCommit": "2026-12-22T10:54:25.812481Z",
+   "files_in_repo": 1,
+   "id": "u0400",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/RoboVerseOrg/RoboVerse",
+   "path": "packages/metasim/metasim/bench/agent.py",
+   "commit": "7056d999cc938a0860b4c9ae6f999b20deea02b5",
+   "stars": 1894,
+   "lastCommit": "2026-12-22T10:22:13.77706Z",
+   "files_in_repo": 1,
+   "id": "u0401",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/renezander030/capcut-cli",
+   "path": "src/translate.ts",
+   "commit": "00afeeb84095c700863ed4e4e8e8a4a272471607",
+   "stars": 1410,
+   "lastCommit": "2026-12-22T03:43:47.171071Z",
+   "files_in_repo": 1,
+   "id": "u0402",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rtk-ai/icm",
+   "path": "crates/icm-cli/src/summarizer/api.rs",
+   "commit": "e59d08e1094df3aa26bacf9f4a2acaa6ab10b4a5",
+   "stars": 679,
+   "lastCommit": "2026-12-22T09:59:36.320557Z",
+   "files_in_repo": 1,
+   "id": "u0403",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/claraverse-space/ClaraVerse",
+   "path": "clara-agent/packages/ai/scripts/generate-models.ts",
+   "commit": "078d39859182a48d55d452544191989233c0d062",
+   "stars": 3907,
+   "lastCommit": "2026-12-22T04:55:42.224236Z",
+   "files_in_repo": 1,
+   "id": "u0404",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ingelibre/ingetrazo",
+   "path": "core/ai.py",
+   "commit": "fa8f349aab49e116ed7b456d88877bf0cb1831f7",
+   "stars": 1784,
+   "lastCommit": "2026-12-22T09:50:08.750349Z",
+   "files_in_repo": 1,
+   "id": "u0405",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/abacusai/abacusai-bot",
+   "path": "packages/agent/src/web/search.ts",
+   "commit": "fb56395bd9a7ca669fa639ad6ef579e6980fc221",
+   "stars": 701,
+   "lastCommit": "2026-12-22T10:44:23.081807Z",
+   "files_in_repo": 2,
+   "id": "u0406",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/emdash-cms/emdash",
+   "path": "infra/flue-review/eval/merge.ts",
+   "commit": "6801e99e8466446862a7fa437de596e531add3a5",
+   "stars": 14898,
+   "lastCommit": "2026-12-22T11:02:41.256998Z",
+   "files_in_repo": 1,
+   "id": "u0407",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/opendev-to/opendev",
+   "path": "crates/opendev-http/src/adapters/anthropic/mod.rs",
+   "commit": "d32c660e4eed1a8e988d1fd58da88e41ba641d08",
+   "stars": 862,
+   "lastCommit": "2026-12-22T07:33:14.008511Z",
+   "files_in_repo": 1,
+   "id": "u0408",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Chamanrajragu/purffle-shorts",
+   "path": "purffle_shorts/llm.py",
+   "commit": "a9a82460ab2f2612f94b15cc9e3badc44b2233e8",
+   "stars": 157,
+   "lastCommit": "2026-12-22T07:08:48.506126Z",
+   "files_in_repo": 1,
+   "id": "u0409",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jynew/jynew",
+   "path": "jyx3/src/core/ai/aiChatProvider.ts",
+   "commit": "3d70d8242fd9d8d7f1fb7d3a2140c1e4e493da75",
+   "stars": 9043,
+   "lastCommit": "2026-12-22T10:51:37.976171Z",
+   "files_in_repo": 1,
+   "id": "u0410",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/EverMind-AI/Raven",
+   "path": "raven/providers/anthropic_messages_provider.py",
+   "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+   "stars": 6477,
+   "lastCommit": "2026-12-22T10:48:47.454886Z",
+   "files_in_repo": 1,
+   "id": "u0411",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Bitterbot-AI/bitterbot-desktop",
+   "path": "benchmarks/compaction-policy/llm.ts",
+   "commit": "8e22928547f4a456de6a22b08cb7da0628434382",
+   "stars": 2486,
+   "lastCommit": "2026-12-22T09:01:20.002365Z",
+   "files_in_repo": 1,
+   "id": "u0412",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/storybookjs/storybook",
+   "path": "agent-eval/lib/agentic-reference/metrics/ds-misuse/context.ts",
+   "commit": "14c5dc4ea6255d6c1f0dace52801798cf173f0a3",
+   "stars": 92037,
+   "lastCommit": "2026-12-22T11:04:53.195898Z",
+   "files_in_repo": 1,
+   "id": "u0413",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/thedaviddias/Front-End-Checklist",
+   "path": "packages/mcp/scripts/eval-tool-choice.ts",
+   "commit": "4bab469fa87246679a299596e619e730a174e1f9",
+   "stars": 75064,
+   "lastCommit": "2026-12-22T09:33:32.99439Z",
+   "files_in_repo": 1,
+   "id": "u0414",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/aden-hive/hive",
+   "path": "core/framework/config.py",
+   "commit": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
+   "stars": 11241,
+   "lastCommit": "2026-12-22T06:44:48.453425Z",
+   "files_in_repo": 2,
+   "id": "u0415",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/voideditor/void",
+   "path": "apps/desktop/e2e/claude-code-steering.js",
+   "commit": "67638270d411c6b4c9aee70f2f28949f6d16f19f",
+   "stars": 28676,
+   "lastCommit": "2026-12-22T11:04:31.385958Z",
+   "files_in_repo": 2,
+   "id": "u0416",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/davidljohnson/flowviz",
+   "path": "providers/claude-provider.js",
+   "commit": "222b1d2575fed05e1f507eba3bd2b0bd37ffa143",
+   "stars": 255,
+   "lastCommit": "2026-12-22T10:33:20.064263Z",
+   "files_in_repo": 1,
+   "id": "u0417",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/oleyyu/OpenClaudeDesktop",
+   "path": "next-4.16336.0/app/electron/prefs/provider-presets.mjs",
+   "commit": "5d358f9ceee8ffe49672330091b012703c8405ea",
+   "stars": 458,
+   "lastCommit": "2026-12-22T04:56:46.354449Z",
+   "files_in_repo": 3,
+   "id": "u0418",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/szczyglis-dev/py-gpt",
+   "path": "src/pygpt_net/provider/api/anthropic/computer.py",
+   "commit": "a6766d0b2b7e839c2501f68575c1f00d7cfe012f",
+   "stars": 2068,
+   "lastCommit": "2026-12-22T07:34:00.250431Z",
+   "files_in_repo": 2,
+   "id": "u0419",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pydantic/pydantic-ai",
+   "path": "pydantic_ai_slim/pydantic_ai/models/anthropic/__init__.py",
+   "commit": "cf3159ce4aec736bfa221e19906d423f40a94b50",
+   "stars": 21857,
+   "lastCommit": "2026-12-22T11:04:37.955446Z",
+   "files_in_repo": 1,
+   "id": "u0420",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/makecindy/cindy",
+   "path": "apps/docs/scripts/request-sync.mjs",
+   "commit": "e7bdf26912c87a9afecdfd129662dc2245a3dcd8",
+   "stars": 11371,
+   "lastCommit": "2026-12-22T11:06:09.347007Z",
+   "files_in_repo": 2,
+   "id": "u0421",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ancsemi/Haven",
+   "path": "plugins/AutoModQuarantine.plugin.js",
+   "commit": "88dbe668512e9c721e0cf7651f07433fad5073bc",
+   "stars": 1307,
+   "lastCommit": "2026-12-22T11:01:13.282784Z",
+   "files_in_repo": 1,
+   "id": "u0422",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ClickHouse/ClickHouse",
+   "path": "ci/praktika/orchestrator/ai/anthropic.py",
+   "commit": "6f52f47994366e7472dd70863e5ee89c7063f6ef",
+   "stars": 51670,
+   "lastCommit": "2026-12-22T11:05:29.901814Z",
+   "files_in_repo": 1,
+   "id": "u0423",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lightarrives/ReadyAgent",
+   "path": "apps/readyagent-local-bridge/cmd/readyagent-local-bridge/main.go",
+   "commit": "b6f4027a03c5eebd0f10e0165090232bececfe80",
+   "stars": 548,
+   "lastCommit": "2026-12-22T11:04:22.280623Z",
+   "files_in_repo": 1,
+   "id": "u0424",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/THUSI-Lab/GameScaling",
+   "path": "evaluation/bench_eval/omnigamearena/omnigamearena/omni_game_arena/models/backends/commercial/anthropic_backend.py",
+   "commit": "32d1355cea6c0f44c5e7b6e993846d16e09ea896",
+   "stars": 653,
+   "lastCommit": "2026-12-22T04:29:34.874816Z",
+   "files_in_repo": 1,
+   "id": "u0425",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/linuxscreen/duo-translator",
+   "path": "main/aiProvider.ts",
+   "commit": "dda732af1f7164ba1ab3d06b6a357aca8d50ac5a",
+   "stars": 285,
+   "lastCommit": "2026-12-22T11:00:39.566075Z",
+   "files_in_repo": 1,
+   "id": "u0426",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/coulsontl/ai-toolbox",
+   "path": "tauri/src/coding/proxy_gateway/usage_stats.rs",
+   "commit": "9679bb65de10969209a5acb704fb719de142e85d",
+   "stars": 1802,
+   "lastCommit": "2026-12-22T09:12:14.405051Z",
+   "files_in_repo": 1,
+   "id": "u0427",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/open-jarvis/OpenJarvis",
+   "path": "src/openjarvis/engine/cloud.py",
+   "commit": "7a012ddb75e159b43b6bc001514551ffe28af1d3",
+   "stars": 23228,
+   "lastCommit": "2026-12-22T10:11:19.311206Z",
+   "files_in_repo": 1,
+   "id": "u0428",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/wxyhgk/retain-pdf",
+   "path": "backend/translation-agent/retainpdf_translation_agent_engine/agent_flow.py",
+   "commit": "f358e606185c823505c5e00d33b9e2cdbba29d51",
+   "stars": 2799,
+   "lastCommit": "2026-12-22T06:37:36.436171Z",
+   "files_in_repo": 3,
+   "id": "u0429",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/fleetdm/fleet",
+   "path": "pkg/profilegenerator/llm/anthropic.go",
+   "commit": "cab98b694e170830498f30c3c91cd256e0094650",
+   "stars": 7406,
+   "lastCommit": "2026-12-22T11:04:13.362678Z",
+   "files_in_repo": 2,
+   "id": "u0430",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/getmaxun/maxun",
+   "path": "server/src/sdk/anthropicToolHelper.ts",
+   "commit": "ccadb6f243bd315cceb5d527ff2cc1ecb2b8e0c3",
+   "stars": 18668,
+   "lastCommit": "2026-12-22T10:57:44.630608Z",
+   "files_in_repo": 1,
+   "id": "u0431",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hety0211/lumen-raw",
+   "path": "lumen/nl_edit.py",
+   "commit": "ebe7a8ac86a0f56f27232139e4aa4df09a9feefe",
+   "stars": 334,
+   "lastCommit": "2026-12-22T06:18:09.632209Z",
+   "files_in_repo": 1,
+   "id": "u0432",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/janhq/jan",
+   "path": "src-tauri/src/core/cli/auth/account.rs",
+   "commit": "49a84bdeaebdfc0f36c00f252eb638f516a48432",
+   "stars": 46802,
+   "lastCommit": "2026-12-22T08:42:29.96335Z",
+   "files_in_repo": 2,
+   "id": "u0433",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/docker/docker-agent",
+   "path": "pkg/model/provider/anthropic/beta_client.go",
+   "commit": "1f58f3e6d381f24d90ced95bd8af85c3446c6ac2",
+   "stars": 4760,
+   "lastCommit": "2026-12-22T11:04:30.793206Z",
+   "files_in_repo": 1,
+   "id": "u0434",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zandy700/Ultimater",
+   "path": "vendor/alphasig/src/alphasig/llm.py",
+   "commit": "fa00692e1c8f98797aaa35beefcf4f7100ccea0b",
+   "stars": 524,
+   "lastCommit": "2026-12-22T09:35:42.483301Z",
+   "files_in_repo": 2,
+   "id": "u0435",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/AgriciDaniel/claude-obsidian",
+   "path": "scripts/contextual-prefix.py",
+   "commit": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+   "stars": 17269,
+   "lastCommit": "2026-12-22T09:01:38.650548Z",
+   "files_in_repo": 1,
+   "id": "u0436",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vortex-data/vortex",
+   "path": ".github/scripts/triage/claude.py",
+   "commit": "1617580ac7494ab8967c88b4cfdf4e1f41bd635d",
+   "stars": 3423,
+   "lastCommit": "2026-12-22T10:54:30.137906Z",
+   "files_in_repo": 1,
+   "id": "u0437",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/bastani-inc/atomic",
+   "path": "packages/ai/src/api/anthropic-messages.ts",
+   "commit": "62daabf0e11ee877e625ab76c67dbaece0b312d3",
+   "stars": 898,
+   "lastCommit": "2026-12-22T10:10:11.144899Z",
+   "files_in_repo": 2,
+   "id": "u0438",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rudderlabs/devbox",
+   "path": "harness/src/harness/deepagents/model.py",
+   "commit": "e2d4a809b25555454c02067c1c84b9c8547d2a93",
+   "stars": 351,
+   "lastCommit": "2026-12-22T05:21:54.335898Z",
+   "files_in_repo": 1,
+   "id": "u0439",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Arize-ai/openinference",
+   "path": "factory/dispatch.py",
+   "commit": "bbb1f6d117977913c112287f0c0bf91dccd871ae",
+   "stars": 1373,
+   "lastCommit": "2026-12-22T10:54:48.126538Z",
+   "files_in_repo": 2,
+   "id": "u0440",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ZJU-REAL/Polaris",
+   "path": "src/backend/app/core/llm/anthropic.py",
+   "commit": "01fbe2013909b4280ba0038d5d84e813920b6aa8",
+   "stars": 283,
+   "lastCommit": "2026-12-22T05:28:52.449238Z",
+   "files_in_repo": 2,
+   "id": "u0441",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/olovalabs/shob",
+   "path": "runtime/packages/ai/scripts/gen-tunnel-vectors.ts",
+   "commit": "bda8eaad6ba62f6043ff9a916a5701290962a37e",
+   "stars": 238,
+   "lastCommit": "2026-12-22T06:54:57.931253Z",
+   "files_in_repo": 2,
+   "id": "u0442",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/apache/casbin-gateway",
+   "path": "web/src/lib/providers.ts",
+   "commit": "8658e62f634214330c1fd8c0303d010f9d44aa11",
+   "stars": 657,
+   "lastCommit": "2026-12-22T03:43:07.504913Z",
+   "files_in_repo": 1,
+   "id": "u0443",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/SceneView/sceneview",
+   "path": "tools/ask-ar-proxy/src/index.ts",
+   "commit": "314fc1a7e9d38019638bdd2b49e1cbfc6f94847d",
+   "stars": 1403,
+   "lastCommit": "2026-12-22T10:11:17.414708Z",
+   "files_in_repo": 1,
+   "id": "u0444",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Willxup/cpa-usage-keeper",
+   "path": "web/src/demo/data.ts",
+   "commit": "6bb43393759449866cf92a39c2bfa45a7fb955d1",
+   "stars": 1361,
+   "lastCommit": "2026-12-22T04:15:07.281978Z",
+   "files_in_repo": 1,
+   "id": "u0445",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/NousResearch/hermes-agent",
+   "path": "hermes_cli/models.py",
+   "commit": "6875b4abf467bcc9d9cda51573fb33b1f6d741da",
+   "stars": 275207,
+   "lastCommit": "2026-12-22T11:03:03.673819Z",
+   "files_in_repo": 4,
+   "id": "u0446",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Nutlope/hallmark",
+   "path": "eval/judge.py",
+   "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+   "stars": 71915,
+   "lastCommit": "2026-12-22T11:01:01.493459Z",
+   "files_in_repo": 1,
+   "id": "u0447",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/HeyPuter/puter",
+   "path": "src/backend/drivers/ai/providers/claude/chat/ClaudeProvider.ts",
+   "commit": "7ef9707a16e7ab4dd873d08774599b0d0acd1219",
+   "stars": 44406,
+   "lastCommit": "2026-12-22T10:51:00.901855Z",
+   "files_in_repo": 1,
+   "id": "u0448",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Paritok-official/paritok-4b-v1",
+   "path": "eval_model/agent.py",
+   "commit": "f4c03320c1a3042903c6276542c554c1b02ae2e5",
+   "stars": 1421,
+   "lastCommit": "2026-12-22T04:41:30.947373Z",
+   "files_in_repo": 1,
+   "id": "u0449",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/alisamadiii/Portfolio",
+   "path": "extensions/gbp-audit/src/lib/ai.ts",
+   "commit": "bcb02e6273ae786b0ab4f8b6c4b68c1e5d63cbf3",
+   "stars": 180,
+   "lastCommit": "2026-12-22T05:00:01.592226Z",
+   "files_in_repo": 1,
+   "id": "u0450",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dengmengmian/CodeLeveler",
+   "path": "runtime/leveler-protocol/src/anthropic_messages/mod.rs",
+   "commit": "50c70ab9c760d2683f94e942412b01d97a988e63",
+   "stars": 150,
+   "lastCommit": "2026-12-22T10:41:49.229277Z",
+   "files_in_repo": 1,
+   "id": "u0451",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/opengeos/RustGIS",
+   "path": "crates/assistant/src/provider.rs",
+   "commit": "c1896413daa93181855610208abfa4a16fa31263",
+   "stars": 3388,
+   "lastCommit": "2026-12-22T11:06:05.196883Z",
+   "files_in_repo": 1,
+   "id": "u0452",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pullfrog/pullfrog",
+   "path": "utils/claudeSubscription.ts",
+   "commit": "d595698612a64f86894b0a9d17cab882731d7b8a",
+   "stars": 1588,
+   "lastCommit": "2026-12-22T11:05:51.204615Z",
+   "files_in_repo": 2,
+   "id": "u0453",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/NYLLON-SOFTWARE/ember",
+   "path": "apps/worker/src/assistant/gateway.ts",
+   "commit": "bb327db7e6cdaf2b5e37796f92b8ea5be8a87d84",
+   "stars": 1410,
+   "lastCommit": "2026-12-22T10:17:31.124102Z",
+   "files_in_repo": 1,
+   "id": "u0454",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/davila7/claude-code-templates",
+   "path": "cli-tool/components/skills/development/platform-oauth-linked-billing/scripts/verify.mjs",
+   "commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+   "stars": 35161,
+   "lastCommit": "2026-12-22T11:05:31.900776Z",
+   "files_in_repo": 1,
+   "id": "u0455",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pgalko/BambooAI",
+   "path": "bambooai/models/anthropic_models.py",
+   "commit": "320f7a326707146cae91ad952348179952ec5fbb",
+   "stars": 860,
+   "lastCommit": "2026-12-22T04:53:04.197701Z",
+   "files_in_repo": 1,
+   "id": "u0456",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/stencil-hq/tern",
+   "path": "tools/i18n/translate.py",
+   "commit": "2d7f51514bd8b850675ddd038fd469289762053a",
+   "stars": 2536,
+   "lastCommit": "2026-12-22T11:03:26.353433Z",
+   "files_in_repo": 1,
+   "id": "u0457",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/simbasjungles/free-my-tv",
+   "path": "tools/translate.py",
+   "commit": "758da1dffdfc43bbc4fc4917284c0747545bfd95",
+   "stars": 7288,
+   "lastCommit": "2026-12-22T10:05:03.680166Z",
+   "files_in_repo": 1,
+   "id": "u0458",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/peach-mitao/peach",
+   "path": "src/peach/ai_inference.py",
+   "commit": "945ae9bbcc3f6fb3a98271d8ac22a6a347497041",
+   "stars": 16143,
+   "lastCommit": "2026-12-22T08:54:01.745977Z",
+   "files_in_repo": 1,
+   "id": "u0459",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mahmoudparsian/big-data-modeling",
+   "path": "slides/spark/pyspark/dataframes_notebooks/06_dataframes_with_claude.py",
+   "commit": "8c48085c6697e266d80b21629133790515c1573e",
+   "stars": 167,
+   "lastCommit": "2026-12-22T09:51:49.541999Z",
+   "files_in_repo": 1,
+   "id": "u0460",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/shoryasethia/markdrop",
+   "path": "markdrop/parse.py",
+   "commit": "2a1c4759def4fad3b816a2128e3cd8d911f5861a",
+   "stars": 210,
+   "lastCommit": "2026-12-22T07:25:33.341226Z",
+   "files_in_repo": 1,
+   "id": "u0461",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/getsentry/warden",
+   "path": "dist/action/329.index.js",
+   "commit": "8fa5e908f3fe3a3fb713251494f9530f84003223",
+   "stars": 429,
+   "lastCommit": "2026-12-22T09:06:05.411014Z",
+   "files_in_repo": 1,
+   "id": "u0462",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dzhng/jevgrep",
+   "path": "evals/implementation/swebench/gateway_broker.py",
+   "commit": "52a499c628ca64a159f7b6166c52fcfa51e9e1ec",
+   "stars": 3391,
+   "lastCommit": "2026-12-22T05:25:52.678221Z",
+   "files_in_repo": 1,
+   "id": "u0463",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hsliuping/TradingAgents-CN",
+   "path": "app/services/config_service.py",
+   "commit": "7f7afac61695d599edb7b579af004c236d940aa2",
+   "stars": 33382,
+   "lastCommit": "2026-12-22T04:16:46.18419Z",
+   "files_in_repo": 1,
+   "id": "u0464",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sudoprivacy/sudocode",
+   "path": "rust/crates/api/src/sse.rs",
+   "commit": "dc2b9d332300a736b064ce162679d4c7a2f168cb",
+   "stars": 524,
+   "lastCommit": "2026-12-22T10:32:15.608482Z",
+   "files_in_repo": 2,
+   "id": "u0465",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/odysseus-dev/odysseus",
+   "path": "src/llm_core.py",
+   "commit": "49d9072ede19d179e26df57f2d9ecdf6a15fc854",
+   "stars": 96514,
+   "lastCommit": "2026-12-22T10:34:09.537713Z",
+   "files_in_repo": 1,
+   "id": "u0466",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/mvanhorn/printing-press-library",
+   "path": "library/ai/kie/internal/cli/promoted_claude.go",
+   "commit": "fba16782e6802900a3bb92b2e2382b5d04e6f8fe",
+   "stars": 2204,
+   "lastCommit": "2026-12-22T11:03:01.89577Z",
+   "files_in_repo": 1,
+   "id": "u0467",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/SubtitleEdit/subtitleedit",
+   "path": "src/libse/Settings/ToolsSettings.cs",
+   "commit": "499291482fca6221cbcb1aca368892d50af1174b",
+   "stars": 15412,
+   "lastCommit": "2026-12-22T11:00:49.677486Z",
+   "files_in_repo": 2,
+   "id": "u0468",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pipecat-ai/pipecat",
+   "path": "src/pipecat/services/anthropic/llm.py",
+   "commit": "ae2f25c39c92b0af1a11d0392d1068853786c6b9",
+   "stars": 18046,
+   "lastCommit": "2026-12-22T10:56:53.282967Z",
+   "files_in_repo": 1,
+   "id": "u0469",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/oumi-ai/oumi",
+   "path": "src/oumi/inference/anthropic_inference_engine.py",
+   "commit": "8bf94c805abbff11c0d4cb560ecbaacf76f777e9",
+   "stars": 9450,
+   "lastCommit": "2026-12-22T09:57:35.237015Z",
+   "files_in_repo": 1,
+   "id": "u0470",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/BitterSecurity/Decepticon",
+   "path": "config/claude_code_handler.py",
+   "commit": "8288852eccf66c452fcf8a6d42bcc7d042b25ce4",
+   "stars": 21870,
+   "lastCommit": "2026-12-22T10:10:16.101927Z",
+   "files_in_repo": 1,
+   "id": "u0471",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lumtekvn/lumreels",
+   "path": "generator/llm.mjs",
+   "commit": "90605cfae2350594a03ac7c4718415ef43115590",
+   "stars": 974,
+   "lastCommit": "2026-12-22T06:40:02.017413Z",
+   "files_in_repo": 1,
+   "id": "u0472",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/cristicretu/diri",
+   "path": "diri-odin/scripts/bench/bg_perf.py",
+   "commit": "fed848e7e1ba8e24493c8d22e5818145a6cb36e7",
+   "stars": 635,
+   "lastCommit": "2026-12-22T10:43:55.168168Z",
+   "files_in_repo": 2,
+   "id": "u0473",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/openBitFun/OpenBitFun",
+   "path": "third_party/agent-sdk/src/crates/providers/src/providers/anthropic/request.rs",
+   "commit": "2cea11fcc0ec7bc54eec6a70b3c319d0de44df70",
+   "stars": 4845,
+   "lastCommit": "2026-12-22T10:58:40.560039Z",
+   "files_in_repo": 2,
+   "id": "u0474",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/depalmar/ai_for_the_win",
+   "path": "labs/lab14-first-ai-agent/solution/main.py",
+   "commit": "1c295f196433091a5fb59c1f76f62352968ca891",
+   "stars": 174,
+   "lastCommit": "2026-12-22T08:44:22.264763Z",
+   "files_in_repo": 15,
+   "id": "u0475",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/netrondev/cadrs",
+   "path": "tools/ci/review_pr.py",
+   "commit": "628bfad349b52c0747ecff80cdc8df47b1de4950",
+   "stars": 229,
+   "lastCommit": "2026-12-22T10:03:36.665803Z",
+   "files_in_repo": 1,
+   "id": "u0476",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Green-PT/honey-for-devs",
+   "path": "bench/px/comprehension.mjs",
+   "commit": "837f27504da8af390e734bc4a4460e8928ac3ebe",
+   "stars": 374,
+   "lastCommit": "2026-12-22T08:27:54.881181Z",
+   "files_in_repo": 2,
+   "id": "u0477",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/supercorp-ai/supergateway",
+   "path": "scripts/claude-live.mjs",
+   "commit": "f4b7d14b62bdceac011672cc2a33bc226b5b0000",
+   "stars": 3085,
+   "lastCommit": "2026-12-22T03:26:17.5469Z",
+   "files_in_repo": 1,
+   "id": "u0478",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/emircesur/Linnea",
+   "path": "crates/core/src/llm.rs",
+   "commit": "4f915757f89ce9d41317c2e7ab695c7c02a8ecb0",
+   "stars": 229,
+   "lastCommit": "2026-12-22T05:28:32.651116Z",
+   "files_in_repo": 1,
+   "id": "u0479",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/fishjar/kiss-translator",
+   "path": "src/builtin-plugins/presets.js",
+   "commit": "6dd7ef79d0f0c6d06166df81d1d8e6b5184cfa2c",
+   "stars": 13854,
+   "lastCommit": "2026-12-22T04:15:50.516918Z",
+   "files_in_repo": 1,
+   "id": "u0480",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Jakubantalik/transitions.dev",
+   "path": "agent/worker/worker.mjs",
+   "commit": "c9e195088f3d7018d29f859e0e6d1d7d8634355a",
+   "stars": 7134,
+   "lastCommit": "2026-12-22T10:44:33.718623Z",
+   "files_in_repo": 1,
+   "id": "u0481",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/apekshik/anyscene",
+   "path": "endpoint/planner.py",
+   "commit": "88c1daf0b47b122359c357eb502cfc1b960609a5",
+   "stars": 561,
+   "lastCommit": "2026-12-22T03:45:53.474257Z",
+   "files_in_repo": 2,
+   "id": "u0482",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/agnt-gg/agnt",
+   "path": "backend/src/services/ai/kernel/transports/anthropicMessages.js",
+   "commit": "7f1d2f0e1e843f8747bcceaca788fa52a0ec1f23",
+   "stars": 606,
+   "lastCommit": "2026-12-22T10:18:45.980935Z",
+   "files_in_repo": 1,
+   "id": "u0483",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jgravelle/jcodemunch-mcp",
+   "path": "benchmarks/savings_tokenizer/measure.py",
+   "commit": "3b9af7f377bdc9b1ea2e3e6d2900bb56d9cd778e",
+   "stars": 2916,
+   "lastCommit": "2026-12-22T10:43:07.812389Z",
+   "files_in_repo": 3,
+   "id": "u0484",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/xiincs/claude-code-vision-skill",
+   "path": "vision/vision.py",
+   "commit": "32ec684b4307cb74a5f814af1f2bd7f21d333770",
+   "stars": 169,
+   "lastCommit": "2026-12-22T10:07:07.644695Z",
+   "files_in_repo": 1,
+   "id": "u0485",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ahmadrosid/nakama",
+   "path": "apps/server/src/providers/anthropic/web-search.ts",
+   "commit": "4def9a9bc454765ee33739455186309d05882b94",
+   "stars": 893,
+   "lastCommit": "2026-12-22T06:29:35.359416Z",
+   "files_in_repo": 2,
+   "id": "u0486",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lgazo/drawio-mcp-server",
+   "path": "scripts/translate.mjs",
+   "commit": "7fcbb85f0f350fae2e00229b523d9819b3919daf",
+   "stars": 1511,
+   "lastCommit": "2026-12-22T07:20:20.698221Z",
+   "files_in_repo": 1,
+   "id": "u0487",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/askalf/dario",
+   "path": "src/proxy.ts",
+   "commit": "000f224a33c5d54ce9e8804db37a4fc1e19f9754",
+   "stars": 605,
+   "lastCommit": "2026-12-22T10:52:39.657851Z",
+   "files_in_repo": 2,
+   "id": "u0488",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Vasco0x4/AIDA",
+   "path": "backend/llm_gateway.py",
+   "commit": "1b7732c9a9fafb1f91e9da4ab61c3738e28f76b8",
+   "stars": 531,
+   "lastCommit": "2026-12-22T08:40:28.861029Z",
+   "files_in_repo": 2,
+   "id": "u0489",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/apostrophecms/apostrophe",
+   "path": "packages/apostrophe/modules/@apostrophecms/ai-adapter-anthropic/index.js",
+   "commit": "d0f922501d53f9fa623b98064900e56e5d7af9b9",
+   "stars": 4684,
+   "lastCommit": "2026-12-22T05:12:37.320346Z",
+   "files_in_repo": 2,
+   "id": "u0490",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/metadist/synaplan",
+   "path": "backend/src/AI/Provider/AnthropicProvider.php",
+   "commit": "28fca3c71e3c5a25c704b2cd1069f379e701a722",
+   "stars": 1516,
+   "lastCommit": "2026-12-22T11:05:51.856308Z",
+   "files_in_repo": 1,
+   "id": "u0491",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Tavotto/Tavotto",
+   "path": "scripts/dev/pre_review_replay.py",
+   "commit": "ef008e2ec9b4b08352dda2fad70dd6c87a80b992",
+   "stars": 849,
+   "lastCommit": "2026-12-22T11:04:02.56601Z",
+   "files_in_repo": 2,
+   "id": "u0492",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/onlook-dev/onlook",
+   "path": "scripts/translate-strings.ts",
+   "commit": "64a14a29b87a1afe29571e5589747c9345be6db9",
+   "stars": 28435,
+   "lastCommit": "2026-12-22T10:50:42.026186Z",
+   "files_in_repo": 1,
+   "id": "u0493",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/GiroCrab/GiroCrab",
+   "path": "tools/export-ai-provenance.py",
+   "commit": "37775e982096c57e547914b577e0af03a8d309bd",
+   "stars": 431,
+   "lastCommit": "2026-12-22T11:03:40.49634Z",
+   "files_in_repo": 1,
+   "id": "u0494",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/TEN-framework/ten-framework",
+   "path": "ai_agents/agents/ten_packages/extension/anthropic_llm2_python/anthropic_llm.py",
+   "commit": "44c24670c7ae51754b1e6ae4bf37d5b7fd9fcecf",
+   "stars": 11282,
+   "lastCommit": "2026-12-22T10:53:27.4254Z",
+   "files_in_repo": 1,
+   "id": "u0495",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lnkiai/m3e-canvas",
+   "path": "lib/ai.ts",
+   "commit": "05619efc47e53e11476cd6b8869db42e50ae8f43",
+   "stars": 11250,
+   "lastCommit": "2026-12-22T08:12:47.726406Z",
+   "files_in_repo": 1,
+   "id": "u0496",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/kayba-ai/agentic-context-engine",
+   "path": "ace/integrations/claude_sdk.py",
+   "commit": "3a319831785ede6ba4a3a4002756233095c59e17",
+   "stars": 2623,
+   "lastCommit": "2026-12-22T04:43:30.395085Z",
+   "files_in_repo": 1,
+   "id": "u0497",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/useagenthq/useagent",
+   "path": "backend/src/provider-gateway/sandbox-config.ts",
+   "commit": "49d6eb7b4de58cf60f8f2748fb3f72a7823daed8",
+   "stars": 1013,
+   "lastCommit": "2026-12-22T08:15:07.498646Z",
+   "files_in_repo": 1,
+   "id": "u0498",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/cheipstudio-cmyk/cheip-os",
+   "path": "apps/code/src/ai.rs",
+   "commit": "41e52278a6a44c67e54a0a2155ab263276c2b843",
+   "stars": 1421,
+   "lastCommit": "2026-12-22T10:38:31.330996Z",
+   "files_in_repo": 1,
+   "id": "u0499",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/risa-labs-inc/BossConsole",
+   "path": "composeApp/src/desktopMain/kotlin/ai/rever/boss/config/SelfHealingSettingsManager.kt",
+   "commit": "eccc37fadabf7f05d948625cd3976a5e939afb89",
+   "stars": 815,
+   "lastCommit": "2026-12-22T11:05:50.446382Z",
+   "files_in_repo": 2,
+   "id": "u0500",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/tornikebolokadze1-cyber/awesome-ai-pulse-georgia",
+   "path": "agent/src/llm.ts",
+   "commit": "1599e9a11660da14cf607e7c8d99c0154690c856",
+   "stars": 170,
+   "lastCommit": "2026-12-22T10:16:44.977285Z",
+   "files_in_repo": 1,
+   "id": "u0501",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/androoAGI/starnet",
+   "path": "dev/batched-ageing-ab.js",
+   "commit": "9e6b45c9d78dc24815656131853732ffc798b7ee",
+   "stars": 2111,
+   "lastCommit": "2026-12-22T07:01:00.221102Z",
+   "files_in_repo": 2,
+   "id": "u0502",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/TelegramMessenger/widget-sandbox",
+   "path": "scripts/generate-corpus.ts",
+   "commit": "1cde0068daba8437f53eac0b61c395d29b8f89e3",
+   "stars": 203,
+   "lastCommit": "2026-12-22T07:29:42.327065Z",
+   "files_in_repo": 1,
+   "id": "u0503",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ShenSeanChen/waku-agent",
+   "path": "waku/ops/judgment_arena.py",
+   "commit": "0cc6303311491a36f84a662304b30acfcf658c51",
+   "stars": 2507,
+   "lastCommit": "2026-12-22T08:46:24.42525Z",
+   "files_in_repo": 2,
+   "id": "u0504",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/justrach/codegraff",
+   "path": "sdk/ts/harness.ts",
+   "commit": "2f6cceb7290b077419efac3aad9d3270c68121a4",
+   "stars": 447,
+   "lastCommit": "2026-12-22T10:12:53.340196Z",
+   "files_in_repo": 2,
+   "id": "u0505",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/OpenOSINT/OpenOSINT",
+   "path": "openosint/agent.py",
+   "commit": "287f1c20896555400140d4213fb781cf408ceea7",
+   "stars": 2122,
+   "lastCommit": "2026-12-22T07:50:25.223675Z",
+   "files_in_repo": 1,
+   "id": "u0506",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/screenpipe/screenpipe",
+   "path": "packages/ai-gateway/src/providers/anthropic-proxy.ts",
+   "commit": "af7f6f53f852f0b3e76e83745f62ebc7497a1d96",
+   "stars": 22831,
+   "lastCommit": "2026-12-22T11:01:57.859968Z",
+   "files_in_repo": 5,
+   "id": "u0507",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/WWBN/AVideo",
+   "path": "objects/LocaleTranslator.php",
+   "commit": "59a3bb93c13ffbba8a69e01c39f9ed6e4557e53a",
+   "stars": 2111,
+   "lastCommit": "2026-12-22T10:57:16.080326Z",
+   "files_in_repo": 1,
+   "id": "u0508",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/qxcnm/Codex-Manager",
+   "path": "crates/service/src/gateway/upstream/protocol/aggregate_api.rs",
+   "commit": "29654b9b47bf7880f2a4baf7e2735e452d25e688",
+   "stars": 3055,
+   "lastCommit": "2026-12-22T10:52:46.394712Z",
+   "files_in_repo": 1,
+   "id": "u0509",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/chenxiachan/textfold",
+   "path": "textfold/llm.py",
+   "commit": "dacca6d23ac153e0966d04359ff88a031c639948",
+   "stars": 1744,
+   "lastCommit": "2026-12-22T04:35:18.469091Z",
+   "files_in_repo": 1,
+   "id": "u0510",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/oxsecurity/megalinter",
+   "path": "megalinter/llm_provider/llm_provider_anthropic.py",
+   "commit": "b04775007debce62f43f890bb7e03884c62777b2",
+   "stars": 2681,
+   "lastCommit": "2026-12-22T10:44:30.480688Z",
+   "files_in_repo": 1,
+   "id": "u0511",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/microsoft/FreeHand",
+   "path": "src/freehand/runtime/providers.py",
+   "commit": "e8dfbed8698628f766c4ee719cbe7df94e4cf20e",
+   "stars": 14061,
+   "lastCommit": "2026-12-22T10:48:03.964941Z",
+   "files_in_repo": 1,
+   "id": "u0512",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/opopina/fashioncraft",
+   "path": "src/assistant.rs",
+   "commit": "92852a2a01f63c01eba02dfe46b0102b6d896970",
+   "stars": 179,
+   "lastCommit": "2026-12-22T10:16:10.815643Z",
+   "files_in_repo": 1,
+   "id": "u0513",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/yoheinakajima/activegraph",
+   "path": "activegraph/llm/anthropic.py",
+   "commit": "7070112c63b7cffc4b3aef8b7e907c8f2f9a9165",
+   "stars": 718,
+   "lastCommit": "2026-12-22T06:08:24.417985Z",
+   "files_in_repo": 1,
+   "id": "u0514",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ParadevAI/Paradev",
+   "path": "apps/api/src/app/api/integrations/slack/events/utils/run-agent/run-agent.ts",
+   "commit": "e90e865d9cbded54e4929e8eb4b12befe1869100",
+   "stars": 17623,
+   "lastCommit": "2026-12-22T11:03:43.216187Z",
+   "files_in_repo": 2,
+   "id": "u0515",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/saulpw/visidata",
+   "path": "visidata/experimental/llm.py",
+   "commit": "f5ac101968eee6ac6e656a004b4338fceed6747d",
+   "stars": 9543,
+   "lastCommit": "2026-12-22T10:28:39.523524Z",
+   "files_in_repo": 1,
+   "id": "u0516",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/visualbruno/3DGenStudio",
+   "path": "agent/providers/anthropic.js",
+   "commit": "1c814268f6bd709448c610d80fc2c1399d6a5c6e",
+   "stars": 873,
+   "lastCommit": "2026-12-22T08:50:52.538297Z",
+   "files_in_repo": 1,
+   "id": "u0517",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/getzep/graphiti",
+   "path": "graphiti_core/llm_client/anthropic_client.py",
+   "commit": "2019b9229f3a7a32ffe1d760da53235dc66ad4f4",
+   "stars": 33739,
+   "lastCommit": "2026-12-22T11:02:40.702223Z",
+   "files_in_repo": 1,
+   "id": "u0518",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/repowise-dev/repowise",
+   "path": "packages/core/src/repowise/core/providers/llm/anthropic.py",
+   "commit": "7a7801b5a556fa8fabdbd9c6167fa81bdc060d07",
+   "stars": 8667,
+   "lastCommit": "2026-12-22T11:01:47.365576Z",
+   "files_in_repo": 1,
+   "id": "u0519",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/google/adk-js",
+   "path": "integrations/src/models/anthropic_llm.ts",
+   "commit": "b0f884a887ad674cd3d1f87afbce43e07f36b346",
+   "stars": 1539,
+   "lastCommit": "2026-12-22T11:01:51.692524Z",
+   "files_in_repo": 1,
+   "id": "u0520",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ltjed/freephdlabor",
+   "path": "freephdlabor/llm.py",
+   "commit": "9102d18a161037294d3d963b2799351aa724c58b",
+   "stars": 726,
+   "lastCommit": "2026-12-22T10:44:16.575726Z",
+   "files_in_repo": 1,
+   "id": "u0521",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/cosmictaserdev-creator/Convx",
+   "path": "app/src/main/kotlin/com/convx/music/ui/screens/settings/AiSettings.kt",
+   "commit": "00377fe3b6ff63dfaa8abb385c6035eb137a596f",
+   "stars": 1697,
+   "lastCommit": "2026-12-22T06:39:41.326214Z",
+   "files_in_repo": 1,
+   "id": "u0522",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/confident-ai/deepeval",
+   "path": "typescript/src/models/providers/anthropic-model.ts",
+   "commit": "3b6a94b1a5e84e13b7fe40cf6a3f43b4d97524e7",
+   "stars": 20380,
+   "lastCommit": "2026-12-22T11:03:10.910575Z",
+   "files_in_repo": 2,
+   "id": "u0523",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/org2AI/ORG2",
+   "path": "src-tauri/src/harness_connections/probe.rs",
+   "commit": "c3480fcf3f430f9dc17c56e6c0f56fad2802c4cb",
+   "stars": 2481,
+   "lastCommit": "2026-12-22T05:15:00.80734Z",
+   "files_in_repo": 1,
+   "id": "u0524",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/whiteguo233/OpenBiliClaw",
+   "path": "src/openbiliclaw/llm/claude_provider.py",
+   "commit": "633c97a0595c3e8dae70c06b75c5fb2d4122c58b",
+   "stars": 3956,
+   "lastCommit": "2026-12-22T10:32:37.254082Z",
+   "files_in_repo": 1,
+   "id": "u0525",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rockbenben/subtitle-translator",
+   "path": "src/app/lib/translation/catalog.ts",
+   "commit": "8b24f6adeea8ce071e99e99de194323ff97254d6",
+   "stars": 1232,
+   "lastCommit": "2026-12-22T10:42:19.297246Z",
+   "files_in_repo": 1,
+   "id": "u0526",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/aimod-cc/Agent2API",
+   "path": "desktop-tauri/src-tauri/server/src/server/core/claude_desktop_models.rs",
+   "commit": "ba2afa31f8b6f81df4b37682f774e7399563aa49",
+   "stars": 4012,
+   "lastCommit": "2026-12-22T10:08:24.9028Z",
+   "files_in_repo": 1,
+   "id": "u0527",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Fchaubard/autoresearcherUI",
+   "path": "backend/app/council.py",
+   "commit": "d6062a9af36a7944fc15498efd56c5e14e2a64d7",
+   "stars": 283,
+   "lastCommit": "2026-12-22T05:14:02.269271Z",
+   "files_in_repo": 1,
+   "id": "u0528",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/genspark-ai/genoffice",
+   "path": "packages/ai-provider/src/providers.ts",
+   "commit": "bf8a650e9d46bd5562eb4cf93fc1e3df5ff81751",
+   "stars": 15608,
+   "lastCommit": "2026-12-22T09:52:31.844525Z",
+   "files_in_repo": 1,
+   "id": "u0529",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dragonked2/alphacode",
+   "path": "src/alphacode_app_core/network_retry.rs",
+   "commit": "b9ccdf8a436dc0e4c26429f83eac97b4f1b7ec8e",
+   "stars": 795,
+   "lastCommit": "2026-12-22T10:37:55.489327Z",
+   "files_in_repo": 3,
+   "id": "u0530",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/pachterlab/paperpush",
+   "path": "paperpush/autofill.py",
+   "commit": "d17a0efef5f5e2617a8fcb90302a776ba49d6da8",
+   "stars": 228,
+   "lastCommit": "2026-12-22T06:00:42.39729Z",
+   "files_in_repo": 1,
+   "id": "u0531",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/uwuclxdy/clauth",
+   "path": "src/presets.rs",
+   "commit": "9d4599e9e094d84f9b1af409a17058d1f992769b",
+   "stars": 370,
+   "lastCommit": "2026-12-22T11:05:54.853441Z",
+   "files_in_repo": 1,
+   "id": "u0532",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/TheWebScrapingClub/TheScrapingClubFree",
+   "path": "Oxylabs Web API/agent.py",
+   "commit": "c2b6a2bb9e06a1e4bfcbd3a330bfdd620229c34e",
+   "stars": 164,
+   "lastCommit": "2026-12-22T03:57:46.849525Z",
+   "files_in_repo": 1,
+   "id": "u0533",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lbjlaq/Antigravity-Manager",
+   "path": "src-tauri/src/proxy/server.rs",
+   "commit": "0d7ccaf62dbc1e252640c4041af422ad00aecb38",
+   "stars": 35796,
+   "lastCommit": "2026-12-22T10:57:18.722235Z",
+   "files_in_repo": 3,
+   "id": "u0534",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/gunpal5/Google_GenerativeAI",
+   "path": "scripts/drift/dto_review.py",
+   "commit": "4de76c92f02eb5ef93a6647eb3b5f65db6ca4ecd",
+   "stars": 171,
+   "lastCommit": "2026-12-22T09:00:33.46276Z",
+   "files_in_repo": 1,
+   "id": "u0535",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/RunanywhereAI/wally",
+   "path": "src/anthropic/messages.rs",
+   "commit": "e2b4776183a4a088fc504e376a4bc0c7407f6962",
+   "stars": 1573,
+   "lastCommit": "2026-12-22T05:08:49.113Z",
+   "files_in_repo": 1,
+   "id": "u0536",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Pinvou/pinvou-agent",
+   "path": "pinvou3-app/src/features/settings/acp-provider-catalog.js",
+   "commit": "827f15ca0c3d157f59ca40e566af8e9f77adae8f",
+   "stars": 2943,
+   "lastCommit": "2026-12-22T10:49:56.446404Z",
+   "files_in_repo": 1,
+   "id": "u0537",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/scumble-app/scumble",
+   "path": "electron/main/llm.js",
+   "commit": "4b19e062719f41a341f3ccf92612012ba742b08d",
+   "stars": 200,
+   "lastCommit": "2026-12-22T07:26:21.109564Z",
+   "files_in_repo": 1,
+   "id": "u0538",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Wei-Shaw/sub2api",
+   "path": "backend/internal/domain/constants.go",
+   "commit": "998890b2d8841464191cea06a297b27d39adb2f6",
+   "stars": 47883,
+   "lastCommit": "2026-12-22T11:01:15.343895Z",
+   "files_in_repo": 3,
+   "id": "u0539",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/scaleapi/rsi-benchmark",
+   "path": "tools/research-graphs/research_graphs/label.py",
+   "commit": "988ce13bacd3069206c1bc075d529a0f154ebd51",
+   "stars": 170,
+   "lastCommit": "2026-12-22T08:17:04.574141Z",
+   "files_in_repo": 1,
+   "id": "u0540",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/PC2005-cloud/dsh-pet",
+   "path": "dsh-pet/src/standalone/ai-transport.ts",
+   "commit": "41adc398ee51c7cd966e01f8d97a906c7a363199",
+   "stars": 7368,
+   "lastCommit": "2026-12-22T09:42:58.529517Z",
+   "files_in_repo": 1,
+   "id": "u0541",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sv3nbeast/agent-manager-lite",
+   "path": "sidecars/codex-proxy/third_party/CLIProxyAPI/internal/runtime/executor/claude_executor_cloaking.go",
+   "commit": "875100fb61c074c1983b818af03b79411a0be6ea",
+   "stars": 547,
+   "lastCommit": "2026-12-22T06:44:28.488741Z",
+   "files_in_repo": 1,
+   "id": "u0542",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dtzp555-max/ocp",
+   "path": "server.mjs",
+   "commit": "b8f871f00e6a506a58c003b49e930f4694078903",
+   "stars": 152,
+   "lastCommit": "2026-12-22T07:57:25.49165Z",
+   "files_in_repo": 1,
+   "id": "u0543",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/vanila-io/wireflow",
+   "path": "lib/ai/providers/anthropic.ts",
+   "commit": "8080d2ffed17b4119f505699fb53cd1375da3fec",
+   "stars": 4192,
+   "lastCommit": "2026-12-22T10:22:13.025045Z",
+   "files_in_repo": 1,
+   "id": "u0544",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/chamilo/chamilo-lms",
+   "path": "src/CoreBundle/AiProvider/ClaudeProvider.php",
+   "commit": "16737c31cada028a56c320dfcce8b3f15e69a218",
+   "stars": 1062,
+   "lastCommit": "2026-12-22T11:06:10.167699Z",
+   "files_in_repo": 1,
+   "id": "u0545",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/assistant-ui/assistant-ui",
+   "path": "packages/remote-components-conformance/corpus/generate.mjs",
+   "commit": "131ee0ba73544e8c9e2daa58cf8ad13e3f7bb066",
+   "stars": 13717,
+   "lastCommit": "2026-12-22T11:05:40.074309Z",
+   "files_in_repo": 1,
+   "id": "u0546",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/LibreChat-AI/LibreChat",
+   "path": "scripts/skill-learning-eval/harness.mjs",
+   "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
+   "stars": 48439,
+   "lastCommit": "2026-12-22T11:05:42.74448Z",
+   "files_in_repo": 2,
+   "id": "u0547",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/expectedparrot/edsl",
+   "path": "edsl/inference_services/services/anthropic_service.py",
+   "commit": "fe862977aa35952d41acb587318c8d13fbe50563",
+   "stars": 526,
+   "lastCommit": "2026-12-22T10:57:54.087692Z",
+   "files_in_repo": 1,
+   "id": "u0548",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/hindsightai/hindsight",
+   "path": ".github/scripts/ai_review.py",
+   "commit": "8bdec5689d96e7f1609bc85b87e68d2a6ba52cc2",
+   "stars": 75681,
+   "lastCommit": "2026-12-22T11:04:51.786318Z",
+   "files_in_repo": 1,
+   "id": "u0549",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/anbeime/skill",
+   "path": "skills/caveman/proxy/internal/cloudlink/link.go",
+   "commit": "9d652d4f2f89c831c332d5f259c2e6eefdb183b9",
+   "stars": 10648,
+   "lastCommit": "2026-12-22T11:06:09.348589Z",
+   "files_in_repo": 1,
+   "id": "u0550",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/TraderAlice/OpenAlice",
+   "path": "src/ai-providers/preset-catalog.ts",
+   "commit": "91a316db2da9c6e4d15a9911c3d66e97af07fd24",
+   "stars": 7566,
+   "lastCommit": "2026-12-22T10:59:19.203986Z",
+   "files_in_repo": 1,
+   "id": "u0551",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/undertheseanlp/underthesea",
+   "path": "underthesea/agent/providers/anthropic_provider.py",
+   "commit": "f2ef9bf3ae51b64f50fe4755cb9e70ff95d3b8d1",
+   "stars": 1833,
+   "lastCommit": "2026-12-22T10:07:30.273515Z",
+   "files_in_repo": 1,
+   "id": "u0552",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/yennanliu/InvestSkill",
+   "path": "scripts/claude-complete.js",
+   "commit": "4d61af4ae5545a8fae8a78642c4f1a56ea3a20ec",
+   "stars": 305,
+   "lastCommit": "2026-12-22T06:12:29.013373Z",
+   "files_in_repo": 1,
+   "id": "u0553",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Tswoen/Paper-Agent",
+   "path": "src/llm/anthropic.py",
+   "commit": "faddd5e8d0904e52c590b71f59f77c96d380f1bd",
+   "stars": 567,
+   "lastCommit": "2026-12-22T08:41:06.363864Z",
+   "files_in_repo": 1,
+   "id": "u0554",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/anymorph-ai/morph-code",
+   "path": "morphcode/internal/agent/provider_anthropic.go",
+   "commit": "14a99762662ed0bebdc36df498e6167f0a4b5389",
+   "stars": 4067,
+   "lastCommit": "2026-12-22T10:59:14.34559Z",
+   "files_in_repo": 1,
+   "id": "u0555",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/simonw/tools",
+   "path": "write_docs.py",
+   "commit": "61cd816bcc99e85819307543f1c5fb52def631f3",
+   "stars": 1957,
+   "lastCommit": "2026-12-22T04:25:10.826187Z",
+   "files_in_repo": 1,
+   "id": "u0556",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/sveltia/sveltia-cms",
+   "path": "src/lib/services/integrations/ai/anthropic.js",
+   "commit": "f161daebcd5f597a54cdae12073a2012983396a6",
+   "stars": 3214,
+   "lastCommit": "2026-12-22T08:52:37.332411Z",
+   "files_in_repo": 1,
+   "id": "u0557",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/truera/trulens",
+   "path": "src/providers/anthropic/trulens/providers/anthropic/provider.py",
+   "commit": "498941a5d542fc281c9ea95eefb7cfbb157d3c12",
+   "stars": 3731,
+   "lastCommit": "2026-12-22T10:13:27.341981Z",
+   "files_in_repo": 1,
+   "id": "u0558",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/wasi-master/wmkeyboard",
+   "path": "feature/tools/src/main/java/com/wasimaster/wmkeyboard/core/tools/AiClient.kt",
+   "commit": "d0825476bc76a9aa7bf0d6a34f3feedbc36deec8",
+   "stars": 1358,
+   "lastCommit": "2026-12-22T09:07:09.341507Z",
+   "files_in_repo": 1,
+   "id": "u0559",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/piperhex/remoteai",
+   "path": "apps/desktop/src-tauri/src/local_proxy/anthropic_bridge.rs",
+   "commit": "0b39575e71d77d05a8969948bd30635122a2da2d",
+   "stars": 1461,
+   "lastCommit": "2026-12-22T10:56:53.865874Z",
+   "files_in_repo": 1,
+   "id": "u0560",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lemonade-sdk/lemonade",
+   "path": ".github/scripts/auto_label.py",
+   "commit": "c4e70e90cb3f4a8ca2e278ef73c051eb9c52d4d4",
+   "stars": 6503,
+   "lastCommit": "2026-12-22T11:04:49.460171Z",
+   "files_in_repo": 1,
+   "id": "u0561",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/rohitg00/ai-engineering-from-scratch",
+   "path": "phases/00-setup-and-tooling/04-apis-and-keys/code/first_api_call.ts",
+   "commit": "33726353c8f555baa3bc2800ae3e5a920983af5a",
+   "stars": 83847,
+   "lastCommit": "2026-12-22T09:31:08.715116Z",
+   "files_in_repo": 5,
+   "id": "u0562",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/awslabs/agentcore-samples",
+   "path": "01-features/02-host-your-agent/01-runtime/04-coding-agents/07-claude-code-with-gateway-inference-targets/verify.py",
+   "commit": "eea93a0075d48e4d61e5ac6c8264874033361e09",
+   "stars": 3600,
+   "lastCommit": "2026-12-22T10:41:18.750712Z",
+   "files_in_repo": 1,
+   "id": "u0563",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ramenvr/autopilot",
+   "path": "autopilot/llm.py",
+   "commit": "0a8a6a350e831445bc1b3bfe2ebd69010b8212d8",
+   "stars": 966,
+   "lastCommit": "2026-12-22T08:51:15.150107Z",
+   "files_in_repo": 2,
+   "id": "u0564",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/3641397194-wq/gpt6-Astra",
+   "path": "desktop/src/workbench/live-visualizer.js",
+   "commit": "bf504d908e7ee05644f36d7db346a5036ada8c4b",
+   "stars": 3117,
+   "lastCommit": "2026-12-22T07:54:59.281163Z",
+   "files_in_repo": 4,
+   "id": "u0565",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/compdemocracy/polis",
+   "path": "delphi/umap_narrative/llm_factory_constructor/model_provider.py",
+   "commit": "afce86984434bec322b357c1d2495f822f4c07a5",
+   "stars": 1239,
+   "lastCommit": "2026-12-22T11:05:02.22912Z",
+   "files_in_repo": 2,
+   "id": "u0566",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/liuyanghejerry/Clausura",
+   "path": "crates/clausura-core/src/provider.rs",
+   "commit": "7ec3a115f44021d023bf4262d16f54edc149c3dc",
+   "stars": 205,
+   "lastCommit": "2026-12-22T08:01:14.234991Z",
+   "files_in_repo": 1,
+   "id": "u0567",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/gptme/gptme",
+   "path": "gptme/llm/llm_anthropic.py",
+   "commit": "64c0ebb239456a7cf4c9d2054be351ab7f0ed244",
+   "stars": 4511,
+   "lastCommit": "2026-12-22T11:03:56.559022Z",
+   "files_in_repo": 1,
+   "id": "u0568",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/netbirdio/netbird",
+   "path": "e2e/harness/vllm.go",
+   "commit": "4b02070256465cc34cdab89110b7d15a34794be9",
+   "stars": 31978,
+   "lastCommit": "2026-12-22T11:04:12.257983Z",
+   "files_in_repo": 2,
+   "id": "u0569",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/bojieli/ai-infra-book",
+   "path": "book-en/tools/translate_figures.py",
+   "commit": "3567eb3750b4f0d37f95e7b24540d4a775d89c54",
+   "stars": 8971,
+   "lastCommit": "2026-12-22T08:30:26.90412Z",
+   "files_in_repo": 2,
+   "id": "u0570",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/maximhq/bifrost",
+   "path": "core/encryptedreasoning.go",
+   "commit": "636a8d6134834071c106318c0eaed8afb4dae959",
+   "stars": 10588,
+   "lastCommit": "2026-12-22T11:01:05.044467Z",
+   "files_in_repo": 1,
+   "id": "u0571",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/IncarnaMind/IncarnaMind",
+   "path": "scripts/nightlyRealModel.ts",
+   "commit": "9cb75fa40db627498b73b0f1d05753c1683d9e44",
+   "stars": 863,
+   "lastCommit": "2026-12-22T11:05:45.7746Z",
+   "files_in_repo": 1,
+   "id": "u0572",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/amd/gaia",
+   "path": "src/gaia/llm/gateway.py",
+   "commit": "41230846fa3577b74ff0a7700075b88049ac2daa",
+   "stars": 1685,
+   "lastCommit": "2026-12-22T11:04:47.964906Z",
+   "files_in_repo": 2,
+   "id": "u0573",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/logisky/LogiSheets",
+   "path": "src/components/watson/lib/providers.ts",
+   "commit": "892e6dc6504aa5d8a4d7e5f70cb3016e7f48e7dc",
+   "stars": 267,
+   "lastCommit": "2026-12-22T09:55:58.663393Z",
+   "files_in_repo": 1,
+   "id": "u0574",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/cecli-dev/cecli",
+   "path": "cecli/helpers/llms/config.py",
+   "commit": "cf18148012c354bd981af100c2f22892332dbedb",
+   "stars": 435,
+   "lastCommit": "2026-12-22T03:24:00.519172Z",
+   "files_in_repo": 1,
+   "id": "u0575",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lobehub/lobehub",
+   "path": "packages/heterogeneous-agents/src/adapters/claudeCode/quotaSampler.ts",
+   "commit": "b242cc5d73b6994d702b835483d11222bc3fdf0d",
+   "stars": 86812,
+   "lastCommit": "2026-12-22T11:06:04.823542Z",
+   "files_in_repo": 3,
+   "id": "u0576",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/owid/owid-grapher",
+   "path": "adminSiteServer/imagesHelpers.ts",
+   "commit": "a615b6ce417c4ede862c0a5b705045965e74a945",
+   "stars": 1583,
+   "lastCommit": "2026-12-22T11:00:08.843188Z",
+   "files_in_repo": 1,
+   "id": "u0577",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/HACKER2025998/cvedeck",
+   "path": "src-tauri/src/ai.rs",
+   "commit": "a36a6ee95c7069eded7938026b62b36921c9847b",
+   "stars": 512,
+   "lastCommit": "2026-12-22T06:55:10.142705Z",
+   "files_in_repo": 1,
+   "id": "u0578",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/CopilotKit/OpenBot",
+   "path": "scripts/behaviour-check.ts",
+   "commit": "10f50bb966772b4802f149f6767683558ace91d5",
+   "stars": 16661,
+   "lastCommit": "2026-12-22T10:51:53.322761Z",
+   "files_in_repo": 3,
+   "id": "u0579",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/scaleapi/agentenv-framework",
+   "path": "src/agent_env/agents/agents/claude-code/claude_bridge.py",
+   "commit": "e70f70ded28426e40a4077dc3981fb8d15a0e253",
+   "stars": 477,
+   "lastCommit": "2026-12-22T10:53:42.378394Z",
+   "files_in_repo": 2,
+   "id": "u0580",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jolliai/jolliai",
+   "path": "cli/src/core/LlmClient.ts",
+   "commit": "20a4e717b65f0e2398496b3c9e1552fb3458f87b",
+   "stars": 150,
+   "lastCommit": "2026-12-22T07:37:10.142316Z",
+   "files_in_repo": 1,
+   "id": "u0581",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jimuzhe/tiez-clipboard",
+   "path": "src-tauri/src/app/commands/ai_provider.rs",
+   "commit": "bb96eececaf941dc09df73199280f114c2182c5d",
+   "stars": 3213,
+   "lastCommit": "2026-12-22T07:06:25.640221Z",
+   "files_in_repo": 1,
+   "id": "u0582",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/leaningtech/webvm",
+   "path": "src/lib/anthropic.js",
+   "commit": "27865897574c4d941eb9893d50e4ab8c0c32056c",
+   "stars": 17556,
+   "lastCommit": "2026-12-22T05:05:39.499094Z",
+   "files_in_repo": 1,
+   "id": "u0583",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/BlockRunAI/ClawRouter",
+   "path": "src/proxy.ts",
+   "commit": "0485b89d17428f4277b5450c421182a46c382544",
+   "stars": 6674,
+   "lastCommit": "2026-12-22T06:33:11.39018Z",
+   "files_in_repo": 1,
+   "id": "u0584",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/joungminsung/OpenPhoneUse",
+   "path": "app/src/main/java/com/phoneuse/model/ClaudeClient.kt",
+   "commit": "db3a107556b8fbf3dc346f7b54e5fce3e36dad07",
+   "stars": 257,
+   "lastCommit": "2026-12-22T10:57:01.075186Z",
+   "files_in_repo": 1,
+   "id": "u0585",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/echohive42/AI-reads-books-page-by-page",
+   "path": "backends.py",
+   "commit": "b951c9f0294a8d1a425ad1ec50fe97c71d5a129c",
+   "stars": 3560,
+   "lastCommit": "2026-12-22T08:30:15.692721Z",
+   "files_in_repo": 1,
+   "id": "u0586",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/apple-aiml-research/ml-amp",
+   "path": "src/amp/agents/llm/anthropic.py",
+   "commit": "d887c5f2accb258a633cd6d3db308adc677a7a27",
+   "stars": 244,
+   "lastCommit": "2026-12-22T05:13:24.15869Z",
+   "files_in_repo": 1,
+   "id": "u0587",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/aldegad/sprite-gen",
+   "path": "sprite_gen/gen/anthropic_api.py",
+   "commit": "927b393b3a105346d21c9feff90345974e3d4d62",
+   "stars": 4791,
+   "lastCommit": "2026-12-22T10:48:03.534385Z",
+   "files_in_repo": 1,
+   "id": "u0588",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/LiveBench/LiveBench",
+   "path": "v1/livebench/model/completions.py",
+   "commit": "964ac1607a7f0a21505fdb385bba76880cd279ab",
+   "stars": 1365,
+   "lastCommit": "2026-12-22T07:46:01.945643Z",
+   "files_in_repo": 1,
+   "id": "u0589",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Bazaarlinkorg/LLMprobe-engine",
+   "path": "src/identity-signals/claude-api-behavior.ts",
+   "commit": "c9af112ff31d55936aebb58401fb6c2e461b82c9",
+   "stars": 161,
+   "lastCommit": "2026-12-22T03:54:36.725095Z",
+   "files_in_repo": 1,
+   "id": "u0590",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/browserbase/stagehand",
+   "path": "packages/integrations/claude-cua-sdk/src/session.ts",
+   "commit": "ac32c0fec8a0cd1484cb4a1e66cc012c47da709d",
+   "stars": 26386,
+   "lastCommit": "2026-12-22T09:33:50.958122Z",
+   "files_in_repo": 1,
+   "id": "u0591",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/xuzhougeng/wisp-science",
+   "path": "ui/src/text.rs",
+   "commit": "37649a83c00ee127ec2fff576b3dbc792a007688",
+   "stars": 1062,
+   "lastCommit": "2026-12-22T07:25:47.595115Z",
+   "files_in_repo": 2,
+   "id": "u0592",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/dirac-run/dirac",
+   "path": "src/core/api/providers/anthropic.ts",
+   "commit": "a839ead0c404609fcac28a764bdcb1e078099ddd",
+   "stars": 1570,
+   "lastCommit": "2026-12-22T08:04:05.36309Z",
+   "files_in_repo": 1,
+   "id": "u0593",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/egoist/waku",
+   "path": "crates/waku-core/src/persistence.rs",
+   "commit": "10bcd728c9b2f07d664cfece3c8c870d3418ddd2",
+   "stars": 1640,
+   "lastCommit": "2026-12-22T07:57:31.708377Z",
+   "files_in_repo": 1,
+   "id": "u0594",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/MakazhanAlpamys/Soup",
+   "path": "src/soup_cli/data/providers/anthropic.py",
+   "commit": "2705fe9fe936f18e70c959cd613a2a86da012556",
+   "stars": 11324,
+   "lastCommit": "2026-12-22T10:09:20.504734Z",
+   "files_in_repo": 2,
+   "id": "u0595",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/zgsfsec/Full-Chain-Sentinel-System",
+   "path": "packages/ai/scripts/generate-models.ts",
+   "commit": "28cd0e08304aea64a852544dc0f0aae6baa2427a",
+   "stars": 1359,
+   "lastCommit": "2026-12-22T09:18:25.701869Z",
+   "files_in_repo": 1,
+   "id": "u0596",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/justlovemaki/AIClient2API",
+   "path": "src/providers/claude/claude-kiro.js",
+   "commit": "330db51ac8fb0e7d27e441e77b44d0f81b88631e",
+   "stars": 9058,
+   "lastCommit": "2026-12-22T10:15:58.578252Z",
+   "files_in_repo": 1,
+   "id": "u0597",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Nasiko-Labs/nasiko",
+   "path": "llm-router/src/inbound/anthropic.rs",
+   "commit": "380e7a8296410cf4e31a5a77a2c72fac9573da7f",
+   "stars": 11851,
+   "lastCommit": "2026-12-22T03:44:15.859621Z",
+   "files_in_repo": 2,
+   "id": "u0598",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/the-open-agent/openagent",
+   "path": "model/claude.go",
+   "commit": "4537a5a791fb25cb33197786bb0ab71d8dda275d",
+   "stars": 5793,
+   "lastCommit": "2026-12-22T10:13:08.849055Z",
+   "files_in_repo": 1,
+   "id": "u0599",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ForeactLabs/OpenExecutive",
+   "path": "packages/core/openexecutive/providers/registry.py",
+   "commit": "f35f807942098dc1b0f663c5b2143e3c2b139811",
+   "stars": 5911,
+   "lastCommit": "2026-12-22T10:06:27.957131Z",
+   "files_in_repo": 3,
+   "id": "u0600",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/lachydotmcg/capri-desktop",
+   "path": "worker/src/index.js",
+   "commit": "79570734441bdbb5f442a1b7f726eb245f06cc83",
+   "stars": 1004,
+   "lastCommit": "2026-12-22T10:42:19.29681Z",
+   "files_in_repo": 1,
+   "id": "u0601",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/abi/screenshot-to-code",
+   "path": "backend/agent/providers/anthropic/provider.py",
+   "commit": "f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30",
+   "stars": 81882,
+   "lastCommit": "2026-12-22T08:02:22.805004Z",
+   "files_in_repo": 1,
+   "id": "u0602",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/astashov/liftosaur",
+   "path": "lambda/utils/llms/claude.ts",
+   "commit": "be7472ac7dccb8190102738218d07ad454a6ab8c",
+   "stars": 818,
+   "lastCommit": "2026-12-22T06:40:38.270885Z",
+   "files_in_repo": 1,
+   "id": "u0603",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/agharsallah/esp-labs-web",
+   "path": "src/labs/wifi/https-flows.ts",
+   "commit": "f6450458b34dbcb07d462f8dc7807671ad660860",
+   "stars": 1313,
+   "lastCommit": "2026-12-22T09:43:09.124882Z",
+   "files_in_repo": 1,
+   "id": "u0604",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/selkies-project/selkies",
+   "path": "crates/selkies/src/pelorus/model.rs",
+   "commit": "a4028761ce33f938a55d42e6805bb7a16e4b39ce",
+   "stars": 2817,
+   "lastCommit": "2026-12-22T11:04:49.003116Z",
+   "files_in_repo": 1,
+   "id": "u0605",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/realpython/materials",
+   "path": "mcp-vs-api/client.py",
+   "commit": "a8519fe4af269667bacd907c626817d0db2e1bde",
+   "stars": 5235,
+   "lastCommit": "2026-12-22T10:44:24.975565Z",
+   "files_in_repo": 2,
+   "id": "u0606",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/langchain-ai/langchain",
+   "path": "libs/partners/anthropic/langchain_anthropic/llms.py",
+   "commit": "4445f18c351a983007d009d9ea80c883eedf2732",
+   "stars": 151038,
+   "lastCommit": "2026-12-22T11:05:08.299238Z",
+   "files_in_repo": 2,
+   "id": "u0607",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/jacob-bd/perplexity-web-mcp",
+   "path": "src/perplexity_web_mcp/api/server.py",
+   "commit": "7e65acf411093e6f4af030f223c8f70bff4f12e6",
+   "stars": 226,
+   "lastCommit": "2026-12-22T09:52:12.278679Z",
+   "files_in_repo": 1,
+   "id": "u0608",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/di-sukharev/opencommit",
+   "path": "src/engine/anthropic.ts",
+   "commit": "5f38cf54c1a6b7d5ffee875b62b301d913823fa9",
+   "stars": 7557,
+   "lastCommit": "2026-12-22T05:04:27.642192Z",
+   "files_in_repo": 1,
+   "id": "u0609",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/windmill-labs/windmill",
+   "path": "backend/windmill-ai/src/proxy.rs",
+   "commit": "dd4337e84394f3b81f2ad564f77cc2d00df3ca52",
+   "stars": 19190,
+   "lastCommit": "2026-12-22T10:48:30.470311Z",
+   "files_in_repo": 4,
+   "id": "u0610",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Fazmin/AILearningGuide",
+   "path": "src-tauri/src/cloud_providers.rs",
+   "commit": "08c1ded9afd60a26ae8ab49aff5b4f6c09dd6eec",
+   "stars": 329,
+   "lastCommit": "2026-12-22T05:12:09.344008Z",
+   "files_in_repo": 1,
+   "id": "u0611",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/ag-ui-protocol/ag-ui",
+   "path": "apps/dojo/e2e/managed-agents-fake.ts",
+   "commit": "27bc26f470422944cf2a47b54b11460de4dabbf4",
+   "stars": 23682,
+   "lastCommit": "2026-12-22T11:03:09.895817Z",
+   "files_in_repo": 1,
+   "id": "u0612",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/Code-Amadeus/Amadeus",
+   "path": "tools/probes/probe_anthropic_main_chat.py",
+   "commit": "73a271f57b4fc8cf9dc10106bece585475ff4693",
+   "stars": 632,
+   "lastCommit": "2026-12-22T04:37:36.370557Z",
+   "files_in_repo": 1,
+   "id": "u0613",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/charmplusplus/charm",
+   "path": ".github/bot-common/claude_bot.py",
+   "commit": "e9861807f25c1c6f3ce20314e928c64a7cf58654",
+   "stars": 245,
+   "lastCommit": "2026-12-22T09:22:45.593984Z",
+   "files_in_repo": 1,
+   "id": "u0614",
+   "split": "census"
+  },
+  {
+   "repo": "github.com/genkit-ai/genkit",
+   "path": "js/plugins/vertexai/src/modelgarden/v2/anthropic.ts",
+   "commit": "4522ec398a148181a74d820c42bd8d3d58d6b937",
+   "stars": 6741,
+   "lastCommit": "2026-12-22T09:32:33.840396Z",
+   "files_in_repo": 1,
+   "id": "u0615",
+   "split": "census"
+  }
+ ]
+}

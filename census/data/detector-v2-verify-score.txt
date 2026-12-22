@@ -1,0 +1,21 @@
+units 40  exact agreement 30/40
+ref \ det                    handled  ignored_te  ignored_bu     unknown
+handled                           10           0           0           0
+ignored_text_accepted              3          19           1           0
+ignored_but_error                  1           1           1           0
+unknown                            1           3           0           0
+handled                  precision 10/15  recall 10/10
+ignored_text_accepted    precision 19/23  recall 19/23
+ignored_but_error        precision 1/2  recall 1/3
+unknown                  precision 0/0  recall 0/4
+decidable by both: 36; ignored-vs-handled agreement 32/36
+u0137 ref unknown | det ignored_text_accepted [129] text used with no stop_reason branch
+u0185 ref unknown | det ignored_text_accepted [1398] streamed text with no stop_reason branch
+u0187 ref ignored_but_error | det handled [376, 96] stop_reason branch elsewhere in the file
+u0318 ref unknown | det handled [1311, 1645] stop_reason branch elsewhere in the file
+u0422 ref ignored_but_error | det ignored_text_accepted [654] text used with no stop_reason branch (file level)
+u0474 ref unknown | det ignored_text_accepted [742] text used with no stop_reason branch (file level)
+u0501 ref ignored_text_accepted | det ignored_but_error [34, 52] text strictly parsed, failure is an error
+u0515 ref ignored_text_accepted | det handled [1122, 260] stop_reason branch elsewhere in the file
+u0579 ref ignored_text_accepted | det handled [100, 105] stop_reason branch before the text is returned
+u0585 ref ignored_text_accepted | det handled [416, 69] stop_reason branch on the stream

@@ -1,0 +1,314 @@
+{
+ "labeller": "blind-agent-1",
+ "labelled_at": "2026-12-22T11:11:13+00:00",
+ "labels": {
+  "u0000": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Only OAuth credential/header helpers; no Messages API call or response handling in file."
+  },
+  "u0001": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Factory returns AI SDK model objects; generation and response handling happen in other code."
+  },
+  "u0002": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    168,
+    259
+   ],
+   "check_line": null,
+   "reason": "Joins content text without stop_reason check; valid lines of cut-off text are accepted and saved."
+  },
+  "u0003": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    4827,
+    4479
+   ],
+   "check_line": null,
+   "reason": "Empty text errors, but cut-off review over 200 chars accepted as report; no stop_reason check."
+  },
+  "u0004": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Only a test mock /v1/messages server; real call goes through provider abstraction elsewhere."
+  },
+  "u0005": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    213,
+    243,
+    247
+   ],
+   "check_line": null,
+   "reason": "Streams text deltas to consumer and appends to history; stop_reason never checked."
+  },
+  "u0006": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1013,
+    1036
+   ],
+   "check_line": null,
+   "reason": "Eval judges tool_use blocks / missing tool call as the answer; no stop_reason check."
+  },
+  "u0007": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Only calls count_tokens endpoint; no Messages response turned into output."
+  },
+  "u0008": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Agent descriptor/launcher config; no Messages API call in file."
+  },
+  "u0009": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    150,
+    175,
+    271
+   ],
+   "check_line": null,
+   "reason": "Blocking and streaming paths return/forward text; message_delta stop_reason ignored."
+  },
+  "u0010": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    717,
+    809,
+    853
+   ],
+   "check_line": null,
+   "reason": "Formats content into LLMResponse and streams visible text; no stop_reason check."
+  },
+  "u0011": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    2943,
+    2944,
+    4336
+   ],
+   "check_line": null,
+   "reason": "Direct path retries on mapped content_filter, but router path returns content with no refusal check (Gemini-only)."
+  },
+  "u0012": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Only a fake Anthropic SSE server for e2e; no real response consumption."
+  },
+  "u0013": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Routing proxy relays upstream Messages stream to client unchanged."
+  },
+  "u0014": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    54,
+    55
+   ],
+   "check_line": null,
+   "reason": "First text block printed as judge verdict; no stop_reason check."
+  },
+  "u0015": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Config/test fixture with endpoint URL only; no Messages call."
+  },
+  "u0016": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Provider preset table only; no Messages call."
+  },
+  "u0017": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    106,
+    107
+   ],
+   "check_line": null,
+   "reason": "Streams delta.text to onContent; stop_reason never checked."
+  },
+  "u0018": {
+   "label": "handled",
+   "lines": [
+    179,
+    243
+   ],
+   "check_line": 169,
+   "reason": "Raises on stop_reason == refusal before extracting and parsing text."
+  },
+  "u0019": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Model/gateway config only; SDK call happens elsewhere."
+  },
+  "u0020": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Provider subclass; response parsing is in base class in another file."
+  },
+  "u0021": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Record/replay proxy forwarding bodies and streams; conversion in other packages."
+  },
+  "u0022": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    151
+   ],
+   "check_line": null,
+   "reason": "Returns first text block; errors only when no text block, cut-off text returned."
+  },
+  "u0023": {
+   "label": "handled",
+   "lines": [
+    315,
+    421
+   ],
+   "check_line": 421,
+   "reason": "Stream end maps stop_reason refusal to Stop::Refused returned in Turn (though content pushed to history)."
+  },
+  "u0024": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Compiled CLI scaffolding config; no Messages call."
+  },
+  "u0025": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Only model listing; no Messages response handling."
+  },
+  "u0026": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Fake provider server for e2e tests."
+  },
+  "u0027": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    211,
+    238
+   ],
+   "check_line": null,
+   "reason": "Empty text errors, but joined cut-off text returned as reply; no stop_reason check."
+  },
+  "u0028": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Only builds request payload; messages.create appears only in doc comment."
+  },
+  "u0029": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    2596,
+    2598,
+    2646,
+    2648
+   ],
+   "check_line": null,
+   "reason": "Yields text chunks from create and stream; stop_reason never checked."
+  },
+  "u0030": {
+   "label": "handled",
+   "lines": [
+    584,
+    629
+   ],
+   "check_line": 507,
+   "reason": "message_delta stop_reason refusal mapped to ResultBlocked exception yielded at stream end."
+  },
+  "u0031": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    281,
+    282
+   ],
+   "check_line": null,
+   "reason": "Empty content becomes empty walkthrough marked available; no stop_reason check."
+  },
+  "u0032": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Capability table only; no Messages call."
+  },
+  "u0033": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Gateway hands SSE to AnthropicRelay defined elsewhere; conversion not in file."
+  },
+  "u0034": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Fetch wrapper passes raw responses through to SDK."
+  },
+  "u0035": {
+   "label": "ignored_but_error",
+   "lines": [
+    44,
+    45
+   ],
+   "check_line": null,
+   "reason": "Empty content throws MalformedDecision; forced tool input read by strict external reader; no stop_reason check."
+  },
+  "u0036": {
+   "label": "handled",
+   "lines": [
+    951,
+    952
+   ],
+   "check_line": 949,
+   "reason": "Throws unless StopReason == end_turn (allowlist) before using text."
+  },
+  "u0037": {
+   "label": "handled",
+   "lines": [
+    1388,
+    1389
+   ],
+   "check_line": 1371,
+   "reason": "result() raises ContentFilteredError on stop_reason refusal before building message."
+  },
+  "u0038": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    444,
+    448
+   ],
+   "check_line": null,
+   "reason": "Non-tool_use stop takes joined text as final answer; refusal not distinguished."
+  },
+  "u0039": {
+   "label": "handled",
+   "lines": [
+    1090,
+    1091
+   ],
+   "check_line": 1087,
+   "reason": "Throws on stop_reason refusal before returning text block."
+  }
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "labeller": "separate blind verifier (census sample)",
+ "labelled_at": "2026-12-22T11:26:24+00:00",
+ "labels": {
+  "u0137": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Adapter maps refusal to FinishReason::ContentFilter and returns it next to the text parts; caller decides."
+  },
+  "u0159": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    406,
+    82
+   ],
+   "check_line": null,
+   "reason": "Empty content errors but cut-off text is returned as the LLM analysis with no stop_reason check."
+  },
+  "u0163": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    119,
+    131,
+    224
+   ],
+   "check_line": null,
+   "reason": "Text blocks joined into the search answer with no stop_reason check."
+  },
+  "u0185": {
+   "label": "unknown",
+   "lines": [
+    1704
+   ],
+   "check_line": null,
+   "reason": "Provider adapter returns content plus stopReason/rawResponse to its caller; deltas go to onEvent."
+  },
+  "u0187": {
+   "label": "ignored_but_error",
+   "lines": [
+    271,
+    281,
+    293
+   ],
+   "check_line": null,
+   "reason": "generateText/streamText forward finishReason (unknown), but generateObject strictly parses JSON and throws on empty or cut-off text."
+  },
+  "u0193": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    264,
+    289
+   ],
+   "check_line": null,
+   "reason": "Stream deltas sent to on_delta and Ok returned with no stop_reason check; only empty answer errors."
+  },
+  "u0213": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    995,
+    997,
+    1150
+   ],
+   "check_line": null,
+   "reason": "Text set as model_response.content with no stop_reason check (only tool_use is checked)."
+  },
+  "u0228": {
+   "label": "handled",
+   "lines": [
+    85,
+    89
+   ],
+   "check_line": 70,
+   "reason": "extract_text raises on stop_reason == refusal before reading text."
+  },
+  "u0240": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    339,
+    343
+   ],
+   "check_line": null,
+   "reason": "Any non-tool_use stop takes the text as result.answer, refusal included."
+  },
+  "u0244": {
+   "label": "handled",
+   "lines": [
+    198
+   ],
+   "check_line": 196,
+   "reason": "Refusal returns empty string before the text is read, which the caller turns into a parse error."
+  },
+  "u0264": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    66,
+    68
+   ],
+   "check_line": null,
+   "reason": "Text joined and returned with no stop_reason check."
+  },
+  "u0294": {
+   "label": "handled",
+   "lines": [
+    321,
+    331
+   ],
+   "check_line": 326,
+   "reason": "classifyStop maps refusal to a refused outcome; only end_turn/stop_sequence return text."
+  },
+  "u0311": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    199,
+    206
+   ],
+   "check_line": 135,
+   "reason": "send() checks refusal, but complete() returns cut-off text with only an empty check."
+  },
+  "u0318": {
+   "label": "unknown",
+   "lines": [
+    1453,
+    1739
+   ],
+   "check_line": null,
+   "reason": "Fantasy provider adapter forwards mapped FinishReason (refusal -> ContentFilter) to its caller."
+  },
+  "u0324": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    128,
+    201
+   ],
+   "check_line": null,
+   "reason": "Only max_tokens is checked; text returned and line-parsed into saved judgments."
+  },
+  "u0345": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    290,
+    326
+   ],
+   "check_line": null,
+   "reason": "Benchmark saves text as the answer; stop_reason only recorded in the record, never branched on."
+  },
+  "u0388": {
+   "label": "handled",
+   "lines": [
+    136,
+    143,
+    224
+   ],
+   "check_line": 123,
+   "reason": "Refusal checked before text in run() and in the text model (line 222)."
+  },
+  "u0406": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    183,
+    189
+   ],
+   "check_line": null,
+   "reason": "Search summary returned from text blocks; only zero sources errors, cut-off text with sources is used."
+  },
+  "u0422": {
+   "label": "ignored_but_error",
+   "lines": [
+    964,
+    965,
+    1016
+   ],
+   "check_line": null,
+   "reason": "No stop_reason check, but empty text throws and the text is strictly JSON-parsed with errors on failure."
+  },
+  "u0456": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    204,
+    218
+   ],
+   "check_line": 310,
+   "reason": "Non-stream llm_call returns first text block with no stop_reason check (stream path does check refusal)."
+  },
+  "u0459": {
+   "label": "handled",
+   "lines": [
+    375
+   ],
+   "check_line": 371,
+   "reason": "_response_text raises on refusal and on any stop_reason other than end_turn before returning text."
+  },
+  "u0471": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    760,
+    780,
+    803
+   ],
+   "check_line": null,
+   "reason": "LiteLLM handler returns text and maps unknown stop_reason (refusal) to finish_reason 'stop'."
+  },
+  "u0474": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Request builder only; the stream is handled by handle_anthropic_stream in another file."
+  },
+  "u0482": {
+   "label": "handled",
+   "lines": [
+    118,
+    119
+   ],
+   "check_line": 114,
+   "reason": "Raises on stop_reason refusal before reading text."
+  },
+  "u0493": {
+   "label": "handled",
+   "lines": [
+    163,
+    165
+   ],
+   "check_line": 164,
+   "reason": "JSON parsed only when stop_reason == end_turn; refusal flagged."
+  },
+  "u0495": {
+   "label": "handled",
+   "lines": [
+    511,
+    568,
+    621
+   ],
+   "check_line": 563,
+   "reason": "Refusal checked on the final message and in the non-stream path, replaced with refusal_message."
+  },
+  "u0501": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    34
+   ],
+   "check_line": null,
+   "reason": "Text joined and returned with no stop_reason check."
+  },
+  "u0504": {
+   "label": "ignored_but_error",
+   "lines": [
+    97,
+    99
+   ],
+   "check_line": null,
+   "reason": "No stop_reason check, but text is strictly json.loads'd and parse failure is recorded as a failed answer."
+  },
+  "u0505": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1364,
+    1365,
+    1594
+   ],
+   "check_line": null,
+   "reason": "Anthropic text forwarded to onTextDelta and used as step text with no stop_reason check."
+  },
+  "u0511": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    127,
+    131
+   ],
+   "check_line": null,
+   "reason": "Text blocks joined and returned with no stop_reason check."
+  },
+  "u0515": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    262
+   ],
+   "check_line": 1122,
+   "reason": "Agent loop allowlists end_turn, but the error-rewrite call returns its text with no stop_reason check."
+  },
+  "u0521": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    172
+   ],
+   "check_line": null,
+   "reason": "response.content[0].text used and appended to history with no stop_reason check."
+  },
+  "u0524": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    164,
+    178
+   ],
+   "check_line": null,
+   "reason": "Connection probe passes on any text delta plus message_stop, so a mid-stream refusal counts as success."
+  },
+  "u0528": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1103,
+    1107
+   ],
+   "check_line": null,
+   "reason": "Text joined and returned; only empty text raises, no stop_reason check."
+  },
+  "u0533": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    159,
+    160
+   ],
+   "check_line": null,
+   "reason": "Any non-tool_use stop prints the text as the final answer."
+  },
+  "u0579": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    161,
+    165
+   ],
+   "check_line": 100,
+   "reason": "Agent run checks refusal, but the grader call uses its verdict text with no stop_reason check."
+  },
+  "u0585": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    391,
+    417,
+    420
+   ],
+   "check_line": 416,
+   "reason": "Refusal check keeps cut-off text as the turn's reply (only replaced when no text)."
+  },
+  "u0586": {
+   "label": "handled",
+   "lines": [
+    464,
+    470
+   ],
+   "check_line": 459,
+   "reason": "Raises on stop_reason refusal before reading text."
+  },
+  "u0591": {
+   "label": "handled",
+   "lines": [
+    231,
+    251
+   ],
+   "check_line": 220,
+   "reason": "Throws on stop_reason refusal before text becomes finalMessage."
+  },
+  "u0607": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    289,
+    326,
+    369
+   ],
+   "check_line": null,
+   "reason": "LLM wrapper returns/yields text with no stop_reason check."
+  }
+ }
+}

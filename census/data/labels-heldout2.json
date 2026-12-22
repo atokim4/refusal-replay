@@ -1,0 +1,340 @@
+{
+ "labeller": "separate blind agent (held-out-2)",
+ "labelled_at": "2026-12-22T11:21:31+00:00",
+ "labels": {
+  "u0080": {
+   "label": "handled",
+   "lines": [
+    224,
+    225,
+    226,
+    229
+   ],
+   "check_line": 221,
+   "reason": "Raises on stop_reason == 'refusal' before joining and returning the text."
+  },
+  "u0081": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    386,
+    501,
+    502,
+    503,
+    504
+   ],
+   "check_line": null,
+   "reason": "Streams text_delta chunks to the consumer; only max_tokens/context-window stop reasons are checked, refusal ends the stream normally."
+  },
+  "u0082": {
+   "label": "handled",
+   "lines": [
+    101
+   ],
+   "check_line": 91,
+   "reason": "Raises AIProviderError on stop_reason 'refusal' before returning the first text block."
+  },
+  "u0083": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    88,
+    103,
+    106
+   ],
+   "check_line": null,
+   "reason": "Returns content[0].text with no stop_reason check; teacher answer is saved to the training set."
+  },
+  "u0084": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    552,
+    581
+   ],
+   "check_line": null,
+   "reason": "Non-streaming chat (parse_response) returns joined text in AssistantMessage and drops stop_reason entirely; streaming path forwards finish_reason."
+  },
+  "u0085": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Settings UI listing the Anthropic URL and model names; no Messages API call or response handling in the file."
+  },
+  "u0086": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Returns the whole raw response (incl. stop_reason) as rawOutput to other code; only a max-token warning here."
+  },
+  "u0087": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Quickstart code snippets stored as strings; the response is never used."
+  },
+  "u0088": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1399,
+    1402
+   ],
+   "check_line": null,
+   "reason": "message_text raises only when there is no text block; cut-off text is posted as the PR review comment."
+  },
+  "u0089": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    178
+   ],
+   "check_line": null,
+   "reason": "Joins content text and returns it with no stop_reason check."
+  },
+  "u0090": {
+   "label": "ignored_but_error",
+   "lines": [
+    75,
+    78,
+    91,
+    121
+   ],
+   "check_line": null,
+   "reason": "No stop_reason check, but text is strictly JSON-parsed (empty or truncated JSON throws) and per-claim labels are required."
+  },
+  "u0091": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Model catalogue / provider option definitions; no Messages response handling."
+  },
+  "u0092": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    352,
+    583
+   ],
+   "check_line": null,
+   "reason": "Stream deltas and parsed tool reply text are returned with no stop_reason check."
+  },
+  "u0093": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Settings UI component; no API call in the file."
+  },
+  "u0094": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    115,
+    116
+   ],
+   "check_line": null,
+   "reason": "Joins content text and returns success:true with no stop_reason check."
+  },
+  "u0095": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    113,
+    114
+   ],
+   "check_line": null,
+   "reason": "Prints content[0]?.text without checking stop_reason."
+  },
+  "u0096": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Provider adapter maps stop_reason (refusal -> ContentFilter) and hands finish_reason to the caller alongside text."
+  },
+  "u0097": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Connectivity probe with max_tokens 1; response body is not used as output."
+  },
+  "u0098": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Generated type definitions for API operations; no call site."
+  },
+  "u0099": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1327,
+    1448,
+    1453,
+    1454
+   ],
+   "check_line": null,
+   "reason": "Chat stream text and inline completion text are used with no stop_reason check."
+  },
+  "u0100": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Proxy request normalisation stage; /v1/messages only appears in test request fixtures."
+  },
+  "u0101": {
+   "label": "unknown",
+   "lines": [
+    1175,
+    1459,
+    1478
+   ],
+   "check_line": null,
+   "reason": "Adapter exposes stop_reason as finish_reason on the ModelResponse/Message for the caller to decide; refusal not checked here."
+  },
+  "u0102": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "API key probe with max_tokens 1; only the HTTP status is used."
+  },
+  "u0103": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Provider config table; the Messages adapter lives in another file."
+  },
+  "u0104": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1389
+   ],
+   "check_line": null,
+   "reason": "Joins text blocks and returns them as the rewritten text with no stop_reason check."
+  },
+  "u0105": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    1076,
+    1083,
+    1100
+   ],
+   "check_line": null,
+   "reason": "Non-streaming complete() joins text and returns it without stop_reason; streaming path forwards stop_reason."
+  },
+  "u0106": {
+   "label": "ignored_but_error",
+   "lines": [
+    369,
+    370,
+    371,
+    372,
+    373,
+    375,
+    512
+   ],
+   "check_line": null,
+   "reason": "No stop_reason check, but no-text content errors and the text is strictly parsed as JSON with serde (truncated JSON errors)."
+  },
+  "u0107": {
+   "label": "handled",
+   "lines": [
+    108,
+    110,
+    133
+   ],
+   "check_line": 106,
+   "reason": "Non-stream raises on refusal before using text; stream raises on refusal at message_delta (line 139)."
+  },
+  "u0108": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    409,
+    410,
+    411,
+    412
+   ],
+   "check_line": null,
+   "reason": "Streams text deltas to the queue with no stop_reason handling at all."
+  },
+  "u0109": {
+   "label": "ignored_text_accepted",
+   "lines": [
+    110,
+    111,
+    112
+   ],
+   "check_line": null,
+   "reason": "Joins text, stores it in history and parses it with no stop_reason check."
+  },
+  "u0110": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "i18n translation strings that mention API terms; no code call."
+  },
+  "u0111": {
+   "label": "handled",
+   "lines": [
+    170,
+    176
+   ],
+   "check_line": 177,
+   "reason": "After streaming, checks final.stop_reason: saves only on end_turn and appends a decline notice on refusal."
+  },
+  "u0112": {
+   "label": "handled",
+   "lines": [
+    188
+   ],
+   "check_line": 175,
+   "reason": "Raises BackendRefusal on stop_reason 'refusal' before returning the text."
+  },
+  "u0113": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Stream adapter normalizes stop_reason to finish_reason for the caller; refusal only logged here."
+  },
+  "u0114": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Streaming adapter returns RoundOutcome with stop_reason to the external tool loop, which decides."
+  },
+  "u0115": {
+   "label": "handled",
+   "lines": [
+    785,
+    793,
+    794,
+    795,
+    796,
+    797,
+    798
+   ],
+   "check_line": 787,
+   "reason": "Raises on stop_reason 'refusal' before the text becomes the ledger summary."
+  },
+  "u0116": {
+   "label": "handled",
+   "lines": [
+    151,
+    156
+   ],
+   "check_line": 147,
+   "reason": "Throws on refusal and on any stop_reason other than end_turn before parsing text."
+  },
+  "u0117": {
+   "label": "handled",
+   "lines": [
+    361,
+    364
+   ],
+   "check_line": 353,
+   "reason": "Returns Result{Refused:true} with no text on StopReasonRefusal before collecting text."
+  },
+  "u0118": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "Config editor for a gateway; no Messages API call."
+  },
+  "u0119": {
+   "label": "unknown",
+   "lines": [],
+   "check_line": null,
+   "reason": "The Messages call is in llm::stream_background in another file; only the streamed text is parsed here."
+  }
+ }
+}
