@@ -1,0 +1,52 @@
+# Schema-failure census protocol (frozen 2026-12-26 before any label was made)
+
+Question: in public code that asks Claude for schema-shaped output (JSON output format or strict tools), what happens
+when the answer comes back with `stop_reason: "schema_enforcement_failed"`?
+
+## What such an answer looks like (docs saved 2026-12-26; T = structured-outputs/troubleshooting, S = strict-tool-use)
+- HTTP 200, no exception. `stop_details` is null. On a stream the `message_delta` event carries the stop reason (T:384).
+- `content` can be EMPTY, and the JSON can be CUT SHORT or ABSENT (T:385). Content may hold only thinking blocks.
+- A strict tool call that does not match is left out, with the calls after it. EARLIER calls can stay (T:387).
+  On a stream its block can stay open: no `content_block_stop`, input cut short (S:477).
+- Python/TS `messages.parse()` (and stream helpers with an output format) raise if the JSON is cut short; with no text
+  block `parsed_output` is None/null and nothing is raised (T:402-403). The SDK does not retry.
+- Docs' rule: use JSON only at `end_turn`, run strict tools only at `tool_use`; else discard and resend.
+
+## Population
+Same 616 files as the refusal census (one per repo, pinned commits). A file is IN if its own non-test code builds a
+Messages API request to CLAUDE that can carry `output_config.format` / `output_format` with a JSON schema, or a tool with
+`strict: true`. OUT: the schema or strict flag goes only to another provider (OpenAI, Gemini, xAI...); ordinary
+non-strict tools; schema only pasted into the prompt; type declarations, catalogues, test-only code; the Agent SDK or
+Claude Code CLI; an AI framework that builds the request itself.
+
+## Two test answers
+- E: `content` is empty (or thinking only), stop_reason `schema_enforcement_failed`.
+- T: one text block with cut JSON, e.g. `{"items": [{"id": 1, "na`, same stop reason.
+- For strict tools: K: one complete, valid EARLIER tool_use block stays, same stop reason (a later call was left out).
+For each that applies, follow the code in this file to what the caller or user gets.
+
+## Classes
+| Label | Rule |
+|---|---|
+| `safe` | The bad answer is stopped on purpose: a stop_reason check that covers an unknown value (allowlist such as `!= "end_turn"` → error/retry; a check for only `refusal` or `max_tokens` does NOT cover it), or a parse/validation/empty check that raises a clear error, retries, or returns an explicit failure (status, error field, non-zero exit, null documented as failure) |
+| `bad_data_on` | Something that is not the model's valid answer goes on as if it were: raw or cut text returned/saved, partial JSON repaired and used, or an empty/default value (`{}`, `[]`, "", "no findings", "pass") that the caller cannot tell from a real answer |
+| `runs_tool` | A strict tool call left in the answer is executed or returned as the result although stop_reason is not `tool_use` and nothing checks it |
+| `crash_or_log` | Nobody planned for it, but no bad data goes on: an uncaught incidental exception (JSON.parse, content[0], None attribute), or it is caught, logged and the item skipped |
+| `unknown` | The file cannot decide it: stop_reason is handed to the caller next to the content, raw response returned, gateway/pass-through |
+
+Uncaught exception vs `safe`: a raise written for this purpose, or an exception caught and turned into a retry / explicit
+failure, is `safe`. A bare `json.loads(text)` with no handling in the file is `crash_or_log`.
+A whole-script `main().catch(e => { console.error; exit(1) })` around an incidental exception stays `crash_or_log`.
+If E, T and K differ, the unit gets the worst: `runs_tool` > `bad_data_on` > `crash_or_log` > `safe`; `unknown` only if
+none can be decided. Several Claude schema call sites: worst one.
+
+## Second number (same population)
+Would the request this file builds be rejected with a 400 by Claude Opus 5.6 / Sonnet 5.6 if only the model ID changed?
+Rejected (Opus 5.6 migration guide): `tool_choice` type `any`/`tool`; `temperature`/`top_p`/`top_k`; a last assistant
+message (prefill); `thinking` `disabled` or `enabled`+`budget_tokens`. `yes` = sent for a new or unrecognised Claude ID
+on a normal path; `no` = never sent, or gated by model so a 5.6 ID does not get it; `caller` = only if a caller passes it.
+
+## Procedure
+Read, no detector. All in-population files are labelled. A separate agent labels a seeded third (seed 20261226) blind.
+STOP: population under 25, or class agreement under 80% on units both call in-population: no post, no published share.
+Under 40: counts only, no percentage. Nothing here says how often Claude fails a schema: no API key, nothing measured.

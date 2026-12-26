@@ -1,9 +1,10 @@
-import type { Scenario } from './scenario.ts';
+import { type Scenario, ScenarioError } from './scenario.ts';
+import { type SchemaAsk, canFailSchema, cutJson, sample } from './schema.ts';
 import { CREDIT_BETAS, DEFAULT_ROUTES, EXPLANATIONS, NEVER_RETRIED_ON_5_6, isFiveSix } from './spec.ts';
 import type { FallbackMode } from './validate.ts';
 
 export type TextBlock = { type: 'text'; text: string };
-export type ToolUseBlock = { type: 'tool_use'; id: string; name: string; input: Record<string, unknown>; cutJson?: string };
+export type ToolUseBlock = { type: 'tool_use'; id: string; name: string; input: Record<string, unknown>; cutJson?: string; open?: boolean };
 export type FallbackBlock = {
   type: 'fallback';
   from: { model: string };
@@ -39,7 +40,7 @@ export type Outcome = {
   streamBlocks: Block[];
   /** Non-streaming content: a declined partial is left out once a fallback ran (R6). */
   blocks: Block[];
-  stopReason: 'end_turn' | 'refusal';
+  stopReason: 'end_turn' | 'refusal' | 'schema_enforcement_failed';
   stopDetails: StopDetails | null;
   inputTokens: number;
   outputTokens: number;
@@ -86,6 +87,39 @@ function candidates(model: string, category: string | null, fb: FallbackMode, sc
   return route ? [route] : []; // R5: one level deep, never invented
 }
 
+/** Blocks left in an answer that failed its schema: [streamed, non-streamed] (wire spec S1-S4). */
+function schemaFailBlocks(scenario: Extract<Scenario, { kind: 'schema_fail' }>, model: string, ask: SchemaAsk): [Block[], Block[]] {
+  if (!scenario.anyModel && !canFailSchema(model))
+    throw new ScenarioError(`${model} never returns schema_enforcement_failed (only models later than Claude 5.5 do); add ";models=any" to replay it anyway`);
+  if (!ask.format && ask.strictTools.length === 0)
+    throw new ScenarioError('schema_fail needs a request with output_config.format or a tool with strict: true');
+
+  const first = ask.strictTools[0];
+  const call = (n: number, tool: { name: string; schema: unknown }): ToolUseBlock => {
+    const input = sample(tool.schema);
+    return { type: 'tool_use', id: `toolu_replay_${n.toString().padStart(2, '0')}`, name: tool.name, input: (input ?? {}) as Record<string, unknown> };
+  };
+  switch (scenario.at) {
+    case 'empty':
+      return [[], []];
+    case 'cut': {
+      if (!ask.format) throw new ScenarioError('at=cut needs output_config.format (use at=in_tool for a strict tool)');
+      const blocks: Block[] = [{ type: 'text', text: cutJson(sample(ask.format)) }];
+      return [blocks, blocks];
+    }
+    case 'after_tool': {
+      if (!first) throw new ScenarioError('at=after_tool needs a tool with strict: true');
+      const blocks: Block[] = [call(1, first)]; // S3: the matching earlier call stays, the failed one is left out
+      return [blocks, blocks];
+    }
+    case 'in_tool': {
+      if (!first) throw new ScenarioError('at=in_tool needs a tool with strict: true');
+      const cut = call(1, first);
+      return [[{ ...cut, input: {}, cutJson: cutJson(cut.input), open: true }], []]; // S4 on a stream, S3 without
+    }
+  }
+}
+
 let tokenCounter = 0;
 
 export function plan(args: {
@@ -95,18 +129,21 @@ export function plan(args: {
   fallbacks: FallbackMode;
   betas: string[];
   inputChars: number;
+  ask: SchemaAsk;
 }): Outcome {
-  const { scenario, model, stream, fallbacks, betas } = args;
+  const { scenario, model, stream, fallbacks, betas, ask } = args;
   const inputTokens = tokensOf(args.inputChars);
 
-  if (scenario.kind === 'ok') {
-    const blocks: Block[] = [{ type: 'text', text: answerText(model) }];
+  if (scenario.kind !== 'refuse') {
+    const failed = scenario.kind === 'schema_fail';
+    const answer: Block[] = [{ type: 'text', text: ask.format ? JSON.stringify(sample(ask.format)) : answerText(model) }];
+    const [streamBlocks, blocks] = failed ? schemaFailBlocks(scenario, model, ask) : [answer, answer];
     return {
       startModel: model,
       model,
-      streamBlocks: blocks,
+      streamBlocks,
       blocks,
-      stopReason: 'end_turn',
+      stopReason: failed ? 'schema_enforcement_failed' : 'end_turn',
       stopDetails: null,
       inputTokens,
       outputTokens: blockTokens(blocks),

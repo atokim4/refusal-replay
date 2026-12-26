@@ -9,7 +9,9 @@ describe('parseScenario', () => {
     expect(parseScenario('refuse;at=mid;category=null;then=refuse,accept;to=claude-opus-5-5')).toEqual({
       kind: 'refuse', at: 'mid', category: null, then: ['refuse', 'accept'], to: 'claude-opus-5-5',
     }));
-  for (const bad of ['nope', 'ok;at=mid', 'refuse;at=late', 'refuse;then=maybe', 'refuse;category=Bad!', 'refuse;x=1', 'refuse;at', 'refuse;to=gpt-4'])
+  it('schema_fail defaults: empty, only models that can return it', () =>
+    expect(parseScenario('schema_fail')).toEqual({ kind: 'schema_fail', at: 'empty', anyModel: false }));
+  for (const bad of ['nope', 'ok;at=mid', 'refuse;at=late', 'refuse;then=maybe', 'refuse;category=Bad!', 'refuse;x=1', 'refuse;at', 'refuse;to=gpt-4', 'schema_fail;at=mid', 'schema_fail;models=some', 'schema_fail;x=1'])
     it(`rejects "${bad}"`, () => expect(() => parseScenario(bad)).toThrow(ScenarioError));
 });
 

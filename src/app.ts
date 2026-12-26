@@ -54,13 +54,13 @@ export function createApp(opts: AppOptions = {}) {
     if (body === undefined) return c.json(apiError('invalid_request_error', 'request body is not valid JSON'), 400);
 
     const betas = parseBetas(c.req.header('anthropic-beta'));
-    const v = validateRequest(body, betas);
+    const v = validateRequest(body, betas, c.req.header('anthropic-version'));
     if (!v.ok) return c.json(apiError('invalid_request_error', v.message), 400);
 
     const raw = c.req.header('x-replay-scenario') ?? queue.shift() ?? opts.defaultScenario ?? 'ok';
-    let scenario;
+    let outcome;
     try {
-      scenario = parseScenario(raw);
+      outcome = plan({ ...v, scenario: parseScenario(raw), betas });
     } catch (e) {
       if (e instanceof ScenarioError) return c.json(apiError('invalid_request_error', `x-replay-scenario: ${e.message}`), 400);
       throw e;
@@ -68,7 +68,6 @@ export function createApp(opts: AppOptions = {}) {
     log.push({ at: new Date().toISOString(), scenario: raw, betas, body });
     if (log.length > keep) log.shift();
 
-    const outcome = plan({ scenario, model: v.model, stream: v.stream, fallbacks: v.fallbacks, betas, inputChars: v.inputChars });
     if (!v.stream) return c.json(renderMessage(outcome, id));
 
     const events = renderStream(outcome, id);

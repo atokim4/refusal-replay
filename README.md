@@ -1,7 +1,8 @@
 # refusal-replay
 
 A local stand-in for the Anthropic Messages API that sends back classifier refusals and server-side fallbacks
-in the shapes the docs describe, streaming included. Point your app at it and you can see what your code does
+in the shapes the docs describe, streaming included. It also replays `schema_enforcement_failed`, the stop reason models
+later than Claude 5.5 use when an answer doesn't match your JSON schema. Point your app at it and you can see what your code does
 when Claude 5.x declines, without an API key and without trying to trigger a real refusal.
 
 Why bother: a refusal comes back as **HTTP 200**. Your error handler never sees it. Before any output the
@@ -34,12 +35,17 @@ curl localhost:4010/_replay/requests     # what your client actually sent (e.g. 
 
 | Scenario | What you get |
 |---|---|
-| `ok` | Normal answer, `stop_reason: "end_turn"` |
+| `ok` | Normal answer, `stop_reason: "end_turn"`. If the request has a JSON output format, the text is sample JSON that fits it |
 | `refuse` | Refusal before any output: `content: []`, category `cyber` |
 | `refuse;at=mid` | Part of an answer, then the refusal (on a stream: text deltas, then `message_delta` with `stop_reason: "refusal"`) |
 | `refuse;at=after_tool` | A complete `tool_use` block, then the refusal. A loop that runs tools by looking at `content` would run it |
 | `refuse;at=in_tool` | On a stream, the refusal cuts a `tool_use` block's JSON off. Server-side fallback doesn't retry this |
 | `refuse;category=null` | No named category: `category` and `explanation` are both `null` |
+| `schema_fail` | `stop_reason: "schema_enforcement_failed"` with empty `content`. Needs a request with a JSON output format or a `strict: true` tool |
+| `schema_fail;at=cut` | The start of a JSON answer, built from your own schema, cut so it can't parse |
+| `schema_fail;at=after_tool` | One valid strict tool call stays, a later one was dropped. Running the first one is the bug |
+| `schema_fail;at=in_tool` | On a stream, a strict call whose block never closes; without a stream, no call at all |
+| `schema_fail;models=any` | Also answer for Claude 5.5 and earlier, which never return this in reality |
 | `refuse;category=some_new_value` | A category your code has never seen (the docs say new values can appear) |
 
 With `fallbacks` and `anthropic-beta: server-side-fallback-2026-07-01` on the request, the server plays the
@@ -60,12 +66,14 @@ nothing and I had to pick, is listed with its doc line in [Wire spec](#wire-spec
 
 ## What the tests prove
 
-`npm run check` runs 37 Vitest tests with `@anthropic-ai/sdk` 1.24.0 and 9 pytest tests with `anthropic`
+`npm run check` runs 70 Vitest tests with `@anthropic-ai/sdk` 1.24.0 and 14 pytest tests with `anthropic`
 2.24.0, all over real HTTP. A few of the things they pin down:
 
 - A naive reader (`join text blocks`) returns the cut-off sentence; checking `stop_reason` first returns nothing.
 - On a stream with a mid-answer fallback, the wire `message_start` names the model that declined. The TS SDK's
   `finalMessage()` fixes `model` from the `fallback` block; a hand-written SSE parser doesn't.
+- `parse()` throws on JSON that was cut short, without naming the stop reason, and returns a null `parsed_output` when the
+  answer is empty. A check for `refusal` alone lets both through.
 - The SDK's client-side `betaRefusalFallbackMiddleware` retries on the fallback model with the credit token
   (sent in the `{token, mode}` form).
 
@@ -110,6 +118,26 @@ python3 census/report.py census/data/frame.json census/data/splits-v2.json \
   census/data/detector-v2-census.json census/data/files report.json                    # shares + Wilson CIs
 .venv/bin/python -m pytest -q census/tests                                             # detector rule tests
 ```
+
+### Second reading: schema failures (census/schema/)
+
+Same 616 files, a different question: if Claude 5.6 answers with `schema_enforcement_failed`, what does the code do? No detector
+here. The rules (`protocol.txt`) and the candidate list were committed first, then AI agents read every candidate, and a separate
+one labelled a seeded third blind (28/28 on class; it is the same model with the same rules, so shared mistakes are possible).
+
+86 files send Claude a JSON schema or a strict tool; 66 can be decided from the file:
+
+| Outcome | Files |
+|---|---|
+| Stops the bad answer on purpose (check, retry or clear error) | 40 |
+| Crashes on it by accident | 10 |
+| Passes it on: 5 act on it in the same file, 11 hand it to another file unmarked | 16 |
+
+22 of the 66 have a stop_reason check that covers a value they have never seen, and one more names this value. 30 check for
+`refusal` by name and miss this one; 12 of those still stop the bad answer later, because it fails to parse.
+`python3 census/schema/report.py` prints every count with its interval; `labels.json` has the line numbers. The `stop_check` and
+`where` fields were added after labelling, from those lines, and are not part of the blind agreement; another agent re-read all 66 files for
+them. Its corrections are marked `corrected`.
 
 Unit files are not committed; `fetch.py` downloads them again from the pinned commits.
 
@@ -207,6 +235,31 @@ fable-5, mythos-5, opus-5-6, opus-5-5, opus-5, sonnet-5-6, sonnet-5-5, haiku-5-5
   beta (`reference__responses.md:44`); both server-side-fallback betas count as credit betas (`requests.md:85`).
 - Haiku 5.5 has no fallback credit (`reference__fallback-models.md:48`) → replay emits `fallback_credit_token: null`.
 - ASSUMPTION: token format is opaque; replay emits `fct_replay_<hex>`.
+
+### Schema failures (`schema_enforcement_failed`)
+
+Pages fetched again on 2026-12-26, saved under `docs/sources/1226/`; T = `build-with-claude_structured-outputs_troubleshooting.md`,
+S = `agents-and-tools_tool-use_strict-tool-use.md`, E = `build-with-claude_structured-outputs_earlier-models.md`,
+M = `models_opus-5-6_migration-guide.md`, C = `build-with-claude_thinking_reference_configuration.md`.
+
+- **S1.** HTTP 200, `stop_reason: "schema_enforcement_failed"`, `stop_details: null`; on a stream `message_delta` carries it (T:384).
+  The docs call it rare (T:101).
+- **S2.** `content` can be empty, and the JSON can be cut short or absent (T:385). The docs' own test schema
+  gives only thinking or nothing (T:422); `at=empty` replays the second. ASSUMPTION: on a stream a cut *text* block still gets its `content_block_stop`; the docs only describe an
+  open block for strict tools.
+- **S3.** A strict call that doesn't match is left out, with the calls after it; earlier calls can stay (T:387).
+- **S4.** On a stream that call's block can stay open: no `content_block_stop`, input cut short, no block after it (S:477).
+  Not replayed: the variant where the stream ends in an `error` event (S:477), Amazon Bedrock's 400 (T:393) and batches (T:395).
+- **S5.** Python and TypeScript `parse()` raise on cut JSON and the error doesn't name the stop reason; with no text block
+  `parsed_output` is `None`/`null` (T:402-403). Tested with both SDKs.
+- **S6.** The rule to follow: JSON only at `end_turn`, strict tools only at `tool_use` (T:41), otherwise discard and send again (T:103).
+- **S7.** ASSUMPTION: the replayed JSON is a small sample built from your request's schema, cut at about 60%.
+- **S8.** Claude 5.5 and every earlier model never return it (E:41,47), so the replay answers 400 for those unless you add `models=any`.
+- **S9.** Requests Opus 5.6 rejects with a 400, checked by the replay for the two 5.6 models: `tool_choice` `any`/`tool` (M:1051),
+  `thinking` `disabled`/`enabled`/`between_tools` (M:362,594,624), a prefilled assistant turn (M:1409), sampling parameters
+  (C:168-175: on API version 2023-06-01 only `temperature: 1` or `top_p: 0.99` pass; on 2026-10-21 none do).
+  Most of these already fail on other models newer than 4.6. Sonnet 5.6 has the same rules
+  (`models_sonnet-5-6_migration-guide.md:102-106`). ASSUMPTION: the wording of the sampling and prefill errors is ours.
 
 ### What the census checks (derived from R1, R2, R6)
 

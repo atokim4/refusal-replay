@@ -5,8 +5,17 @@ export type RefuseAt = 'pre' | 'mid' | 'after_tool' | 'in_tool';
 /** What each fallback attempt does, in order. */
 export type FallbackOutcome = 'accept' | 'refuse' | 'overloaded';
 
+/** What is left of an answer that failed its schema (wire spec S1-S4). */
+export type SchemaFailAt = 'empty' | 'cut' | 'after_tool' | 'in_tool';
+
 export type Scenario =
   | { kind: 'ok' }
+  | {
+      kind: 'schema_fail';
+      at: SchemaFailAt;
+      /** Also answer for models that the docs say never return this stop reason (5.5 and earlier). */
+      anyModel: boolean;
+    }
   | {
       kind: 'refuse';
       at: RefuseAt;
@@ -20,10 +29,30 @@ export type Scenario =
 export class ScenarioError extends Error {}
 
 const AT = new Set<RefuseAt>(['pre', 'mid', 'after_tool', 'in_tool']);
+const SCHEMA_AT = new Set<SchemaFailAt>(['empty', 'cut', 'after_tool', 'in_tool']);
 const OUTCOMES = new Set<FallbackOutcome>(['accept', 'refuse', 'overloaded']);
 
+function pairsOf(pairs: string[]): [string, string][] {
+  return pairs.map((pair) => {
+    const eq = pair.indexOf('=');
+    if (eq < 1) throw new ScenarioError(`expected key=value, got "${pair}"`);
+    return [pair.slice(0, eq), pair.slice(eq + 1)];
+  });
+}
+
+function parseSchemaFail(pairs: string[]): Scenario {
+  const s: Extract<Scenario, { kind: 'schema_fail' }> = { kind: 'schema_fail', at: 'empty', anyModel: false };
+  for (const [key, value] of pairsOf(pairs)) {
+    if (key === 'at' && SCHEMA_AT.has(value as SchemaFailAt)) s.at = value as SchemaFailAt;
+    else if (key === 'at') throw new ScenarioError(`at must be one of ${[...SCHEMA_AT].join(', ')}`);
+    else if (key === 'models' && value === 'any') s.anyModel = true;
+    else throw new ScenarioError(`unknown option "${key}=${value}"`);
+  }
+  return s;
+}
+
 /**
- * Parse `ok` or `refuse;at=mid;category=cyber;then=refuse,accept;to=claude-opus-5-5`.
+ * Parse `ok`, `schema_fail;at=cut` or `refuse;at=mid;category=cyber;then=refuse,accept;to=claude-opus-5-5`.
  * category=null gives a refusal with no named category. Unknown categories are allowed on purpose
  * (the docs say more values can be added), so clients can be tested against one they have never seen.
  */
@@ -34,14 +63,11 @@ export function parseScenario(raw: string | undefined | null): Scenario {
     if (pairs.length) throw new ScenarioError(`"ok" takes no options, got "${pairs.join(';')}"`);
     return { kind: 'ok' };
   }
-  if (kind !== 'refuse') throw new ScenarioError(`unknown scenario "${kind}" (use "ok" or "refuse;...")`);
+  if (kind === 'schema_fail') return parseSchemaFail(pairs);
+  if (kind !== 'refuse') throw new ScenarioError(`unknown scenario "${kind}" (use "ok", "refuse;..." or "schema_fail;...")`);
 
   const s: Extract<Scenario, { kind: 'refuse' }> = { kind: 'refuse', at: 'pre', category: 'cyber', then: [] };
-  for (const pair of pairs) {
-    const eq = pair.indexOf('=');
-    if (eq < 1) throw new ScenarioError(`expected key=value, got "${pair}"`);
-    const key = pair.slice(0, eq);
-    const value = pair.slice(eq + 1);
+  for (const [key, value] of pairsOf(pairs)) {
     switch (key) {
       case 'at':
         if (!AT.has(value as RefuseAt)) throw new ScenarioError(`at must be one of ${[...AT].join(', ')}`);

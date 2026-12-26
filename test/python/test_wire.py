@@ -8,6 +8,7 @@ import urllib.request
 from pathlib import Path
 
 import anthropic
+import pydantic
 import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -125,3 +126,53 @@ def test_raw_stream_tail(base_url):
     assert events[-3:] == ["content_block_stop", "message_delta", "message_stop"]
     delta = json.loads([l for l in body.splitlines() if '"message_delta"' in l][0][6:])
     assert delta["delta"]["stop_reason"] == "refusal"
+
+
+# --- schema_enforcement_failed (wire spec S1-S4) ---
+
+class Contact(pydantic.BaseModel):
+    name: str
+    tags: list[str]
+
+
+ASK = {"model": "claude-opus-5-6", "max_tokens": 256, "messages": [{"role": "user", "content": "Extract the name: John Smith"}]}
+FORMAT = {"format": {"type": "json_schema", "schema": {
+    "type": "object", "properties": {"name": {"type": "string"}, "tags": {"type": "array", "items": {"type": "string"}}},
+    "required": ["name", "tags"], "additionalProperties": False}}}
+
+
+def scenario(base_url, name):
+    return anthropic.Anthropic(api_key="replay", base_url=base_url, max_retries=0, default_headers={"x-replay-scenario": name})
+
+
+def test_schema_ok_baseline_parses(base_url):
+    m = scenario(base_url, "ok").messages.parse(**ASK, output_format=Contact)
+    assert m.parsed_output == Contact(name="sample text", tags=["sample text"])
+
+
+def test_schema_fail_cut_text_is_not_json(base_url):
+    m = scenario(base_url, "schema_fail;at=cut").messages.create(**ASK, output_config=FORMAT)
+    assert m.stop_reason == "schema_enforcement_failed" and m.stop_details is None
+    with pytest.raises(json.JSONDecodeError):
+        json.loads(m.content[0].text)
+
+
+def test_schema_fail_parse_raises_on_cut_and_returns_none_on_empty(base_url):
+    with pytest.raises(pydantic.ValidationError) as e:
+        scenario(base_url, "schema_fail;at=cut").messages.parse(**ASK, output_format=Contact)
+    assert "schema_enforcement_failed" not in str(e.value)
+    m = scenario(base_url, "schema_fail").messages.parse(**ASK, output_format=Contact)
+    assert m.parsed_output is None and m.content == []
+
+
+def test_schema_fail_stream_reports_it_at_the_end(base_url):
+    with scenario(base_url, "schema_fail;at=cut").messages.stream(**ASK, output_config=FORMAT) as s:
+        shown = "".join(s.text_stream)
+        assert shown.startswith('{"name"')
+        assert s.get_final_message().stop_reason == "schema_enforcement_failed"
+
+
+def test_schema_fail_keeps_an_earlier_strict_call(base_url):
+    tool = {"name": "refund", "strict": True, "input_schema": FORMAT["format"]["schema"]}
+    m = scenario(base_url, "schema_fail;at=after_tool").messages.create(**ASK, tools=[tool])
+    assert [b.type for b in m.content] == ["tool_use"] and m.stop_reason != "tool_use"

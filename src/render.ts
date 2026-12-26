@@ -85,7 +85,8 @@ export function renderStream(o: Outcome, id: string): SseEvent[] {
       // R6: a fallback block is a start + stop pair with no deltas.
       ev.push({ event: 'content_block_start', data: { type: 'content_block_start', index, content_block: { ...b } } });
     }
-    ev.push({ event: 'content_block_stop', data: { type: 'content_block_stop', index } });
+    // S4: a strict call that fails partway stays open, so the client never gets its content_block_stop.
+    if (!(b.type === 'tool_use' && b.open)) ev.push({ event: 'content_block_stop', data: { type: 'content_block_stop', index } });
   });
 
   const streamedOut = o.streamBlocks.reduce((n, b) => n + (b.type === 'text' ? tokensOf(b.text.length) : 0), 0);

@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 census/data/files/
 docs/sources/*.md
+docs/sources/1226/*.md
